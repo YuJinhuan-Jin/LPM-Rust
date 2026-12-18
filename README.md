@@ -1,7 +1,6 @@
 # lpm-rs
 
-> **Linux Packages Manager** —— 包管理器统一翻译层前端（Rust 主线实现）
-
+> **Linux Packages Manager** —— 包管理器统一CLI前端
 一套命令，跨发行版。`lpm` 不做包管理，只做**翻译**：把统一的动词翻译成当前发行版的包管理器原生调用，把原生的错误、警告与交互原样交还给你。
 
 ```console
