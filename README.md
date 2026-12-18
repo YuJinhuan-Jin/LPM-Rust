@@ -66,10 +66,12 @@ $ lpm search ripgrep
 ```bash
 sudo rpm -Uvh lpm-rs-*.x86_64.rpm
 ```
+
 ### Arch系
 
 ```bash
 sudo pacman -U lpm-rs-*.pkg.tar.zst
+```
 
 卸载时 `config.toml` 会保存为 `config.toml.packsave`，重装自动恢复；彻底清理需手动执行：
 
