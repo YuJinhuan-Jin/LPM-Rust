@@ -154,8 +154,8 @@ lpm [--backend <name>] [--choose|-c] [--dry-run] [--yes|-y] <command> [args...]
 | `info X` | `zypper info X` | `pacman -Si X` |
 | `up`（fixed 模型） | `zypper up` | 不支持（滚动模型） |
 | `rol`（rolling 模型） | `zypper dup` | `pacman -Syu` |
-| `rol -u` | `zypper dup`（Leap 改好源后） | 等价常规滚动更新 |
-| `refresh` | `zypper ref` | `pacman -Sy`（附带 partial upgrade 警告） |
+| `rol -u` | `zypper dup`（Leap 大版本更新） | 等价常规滚动更新 |
+| `refresh` | `zypper ref` | `pacman -Sy` |
 | `native <args>` | `zypper <args>` | `pacman <args>` |
 
 ### 退出码
