@@ -1,1 +1,27 @@
-Ly8hIGBscG0tc2VhcmNoYCDmqKHlnZfvvJrCpzIuMSBzZWFyY2ggLyBzZe+8iOaQnOe0oui9r+S7tuWMhe+8iQoKdXNlIGxwbV9jb3JlOjpvcHM7CnVzZSBscG1fbW9kdWxlczo6e2FwcGx5X2ZsYWdzLCBwYXJzZV9hcmdzLCBydW5fbW9kdWxlfTsKCmZuIG1haW4oKSB7CiAgICBydW5fbW9kdWxlKHxjdHh8IHsKICAgICAgICBsZXQgYXJndjogVmVjPFN0cmluZz4gPSBzdGQ6OmVudjo6YXJncygpLnNraXAoMSkuY29sbGVjdCgpOwogICAgICAgIGxldCBhcmdzID0gcGFyc2VfYXJncygmYXJndik/OwogICAgICAgIGlmIGFyZ3MuZmxhZ3MuaGVscCB7CiAgICAgICAgICAgIGxwbV9jb3JlOjpvdXQ6OnJhdygi55So5rOVOiBscG0gc2VhcmNoIDzlhbPplK7lrZc+Iik7CiAgICAgICAgICAgIGxwbV9jb3JlOjpvdXQ6OnJhdygiICAgIOaQnOe0oui9r+S7tuWMheOAguetieS7t+WOn+eUn+WRveS7pDoiKTsKICAgICAgICAgICAgbHBtX2NvcmU6Om91dDo6cmF3KCIgICAgICB6eXBwZXIgc2UgPOWFs+mUruWtlz4gICAvICAgcGFjbWFuIC1TcyA85YWz6ZSu5a2XPiIpOwogICAgICAgICAgICByZXR1cm4gT2soKCkpOwogICAgICAgIH0KICAgICAgICBsZXQgbXV0IGN0eCA9IGN0eC5jbG9uZSgpOwogICAgICAgIGFwcGx5X2ZsYWdzKCZtdXQgY3R4LCAmYXJncy5mbGFncyk7CiAgICAgICAgaWYgYXJncy5wb3NpdGlvbmFsLmxlbigpID4gMSB7CiAgICAgICAgICAgIHJldHVybiBFcnIobHBtX2NvcmU6OmVycm9yOjp1c2FnZSgKICAgICAgICAgICAgICAgICJzZWFyY2gg5Y+q5o6l5Y+X5LiA5Liq5YWz6ZSu5a2X44CCIiwKICAgICAgICAgICAgICAgICLnlKjms5U6IGxwbSBzZWFyY2ggPOWFs+mUruWtlz4iLAogICAgICAgICAgICApKTsKICAgICAgICB9CiAgICAgICAgbGV0IGt3ID0gYXJncy5wb3NpdGlvbmFsLmZpcnN0KCkuY2xvbmVkKCkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBvcHM6OnNlYXJjaCgmY3R4LCAma3cpCiAgICB9KTsKfQo=
+//! `lpm-search` 模块：§2.1 search / se（搜索软件包）
+
+use lpm_core::ops;
+use lpm_modules::{apply_flags, parse_args, run_module};
+
+fn main() {
+    run_module(|ctx| {
+        let argv: Vec<String> = std::env::args().skip(1).collect();
+        let args = parse_args(&argv)?;
+        if args.flags.help {
+            lpm_core::out::raw("用法: lpm search <关键字>");
+            lpm_core::out::raw("    搜索软件包。等价原生命令:");
+            lpm_core::out::raw("      zypper se <关键字>   /   pacman -Ss <关键字>");
+            return Ok(());
+        }
+        let mut ctx = ctx.clone();
+        apply_flags(&mut ctx, &args.flags);
+        if args.positional.len() > 1 {
+            return Err(lpm_core::error::usage(
+                "search 只接受一个关键字。",
+                "用法: lpm search <关键字>",
+            ));
+        }
+        let kw = args.positional.first().cloned().unwrap_or_default();
+        ops::search(&ctx, &kw)
+    });
+}

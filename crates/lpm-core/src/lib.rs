@@ -1,1 +1,134 @@
-Ly8hIGxwbS1ycyDmoLjlv4PlupMKLy8hCi8vISDop4TmoLzkuabkvp3mja46IGBscG0gKExpbnV4IFBhY2thZ2VzIE1hbmFnZXIpIOmhueebruaAu+inhOagvOS5piB2MC4xLXNwZWMtbWVyZ2VkYCAoMjAyNi0xMi0xNSkKLy8hCi8vISDmnKwgY3JhdGUg5om/6L29IGxwbS1ycyDkuLvnqIvluo/kuI7lhajpg6jlip/og73mqKHlnZflhbHkuqvnmoTku6PnoIHvvJoKLy8hCi8vISAtIFtgZGV0ZWN0YF0gLyBbYG9zaW5mb2BdIOKAlOKAlCDCpzMg5o6i5rWL5bGC5LiO57O757uf55S75YOPCi8vISAtIFtgY29uZmlnYF0g4oCU4oCUIMKnMy41IGAvZXRjL2xwbS5kL2NvbmZpZy50b21sYCDor7vlhpnvvIjljp/lrZDmm7/mjaIgKyBmbG9ja++8iQovLyEgLSBbYGV4ZWNgXSDigJTigJQgwqc1LjEg5LiJ5bGC5omn6KGM5qih5Z6L77yI5YmN5Y+w55u0IGV4ZWMgLyDljZXlkJHnrqHpgZMgLyDkuovlkI7op6PmnpDvvIkKLy8hIC0gW2BwdHlgXSDigJTigJQg5bGCMSDnmoQgUFRZIOahpe+8iOWOn+eUnyBVSSDpnaLlr7nnnJ/nu4jnq6/vvIzovpPlh7rlkIzml7bnlZnmoaPvvIkKLy8hIC0gW2Bsb2dnaW5nYF0g4oCU4oCUIMKnMi4xIOaTjeS9nOaXpeW/l++8iGAvdmFyL2xwbS9sb2cvYO+8iQovLyEgLSBbYGJhY2tlbmRgXSDigJTigJQgwqc0IOivreS5ieefqemYteeahCB6eXBwZXIg5LiOIHBhY21hbiDlrp7njrAKLy8hIC0gW2BvcHNgXSDigJTigJQgwqcyLjEg5qC45b+D5Yqo6K+N55qE6Leo5ZCO56uv57yW5o6SCi8vISAtIFtgaGVscGBdIOKAlOKAlCDCpzcuMyDliqjmgIEgSEVMUCDkuI7og73lipvmo4DmtYsKLy8hIC0gW2BtYW5pZmVzdGBdIOKAlOKAlCDCpzcuNCDniYjmnKzmuIXljZXvvIhgbWFuaWZlc3QudG9tbGAg55qE55Sf5oiQ5LiO57y65aSx5qih5Z2X5omr5o+P77yJCi8vISAtIFtgc2hhMjU2YF0g4oCU4oCUIOaWh+S7tuagoemqjOeUqOeahCBTSEEtMjU2Ci8vIQovLyEg5Zub5p2h5a6q5rOV77yIwqcw77yJ5Zyo5Luj56CB5Lit55qE6JC954K577yaCi8vISAxLiDnroDljJbkvYbkuI3pga7olL0g4oCU4oCUIOmUmeivr+aPkOekuuWxleekuuetieS7t+WOn+eUn+WRveS7pAovLyEgMi4g5a6B5Y+v5ouS57ud77yM5LiN5Y+v6Z2Z6buY6ZmN57qnIOKAlOKAlCDor63kuYnkuI3ljLnphY3kuIDlvovmlZnogrLlvI/mi5Lnu50KLy8hIDMuIOWIoOmZpC/ns7vnu5/nuqfmk43kvZzpu5jorqTkv53lrogg4oCU4oCUIOWNsemZqeaTjeS9nOaYvuW8j+aXl+aghyArIOS6jOasoeehruiupAovLyEgNC4g57+76K+R5YyF566h55CG5Yqo6K+N77yM5LiN57+76K+R57O757uf566h55CG5ZOy5a2mCgpwdWIgbW9kIGJhY2tlbmQ7CnB1YiBtb2QgY29uZmlnOwpwdWIgbW9kIGNvbmZpcm07CnB1YiBtb2QgY3R4OwpwdWIgbW9kIGRldGVjdDsKcHViIG1vZCBlcnJvcjsKcHViIG1vZCBleGVjOwpwdWIgbW9kIGhlbHA7CnB1YiBtb2QgbG9nZ2luZzsKcHViIG1vZCBtYW5pZmVzdDsKcHViIG1vZCBvcHM7CnB1YiBtb2Qgb3NpbmZvOwpwdWIgbW9kIG91dDsKcHViIG1vZCBwYWdlcjsKcHViIG1vZCBwdHk7CnB1YiBtb2Qgc2hhMjU2OwpwdWIgbW9kIHRlcm07CgovLy8gbHBtLXJzIOeJiOacrOWPt++8iOe8luivkeacn+azqOWFpe+8jMKnOS4zIOeJiOacrOWPt+WNleS4gOadpea6kO+8iQovLy8KLy8vICoq6L2v5Lu25YaF54mI5pys5Y+3KirvvJpgPOWJjee8gD48Y2FyZ28g54mI5pysPmAKLy8vIC0gUkMgLyDlvIDlj5HniYjvvJpgcmMtMC4xLjBgCi8vLyAtIOato+W8j+eJiO+8mmAwLjEuMGAKLy8vCi8vLyDnn63lk4jluIzlsZ7kuo4qKuaehOW7uuagh+ivhioq77yIYHJjLTAuMS4wLTznn63lk4jluIw+YO+8ie+8jOWPquWHuueOsOWcqOaehOW7uuS6p+eJqeaWh+S7tuWQjQovLy8g5LiOIFtgYnVpbGRfaWRgXSDph4zvvIzkuI3ov5vova/ku7blhoXniYjmnKzlj7fjgIIKcHViIGZuIHZlcnNpb24oKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgdXNlIHN0ZDo6c3luYzo6T25jZUxvY2s7CiAgICBzdGF0aWMgVjogT25jZUxvY2s8U3RyaW5nPiA9IE9uY2VMb2NrOjpuZXcoKTsKICAgIFYuZ2V0X29yX2luaXQofHwgewogICAgICAgIGxldCBiYXNlID0gZW52ISgiQ0FSR09fUEtHX1ZFUlNJT04iKTsKICAgICAgICAvLyDlubTku73niYjmnKzliLbvvIjCpzEuM++8ie+8mmAyNi4xLjBgIOKGkiBgMjYuMWDvvJvooaXkuIHkvY0gYDI2LjEuMWAg5Y6f5qC35L+d55WZCiAgICAgICAgbGV0IHRyaW1tZWQgPSBtYXRjaCBvcHRpb25fZW52ISgiTFBNX1ZFUlNJT05fU1RZTEUiKSB7CiAgICAgICAgICAgIFNvbWUoInllYXIiKSA9PiBiYXNlLnN0cmlwX3N1ZmZpeCgiLjAiKS51bndyYXBfb3IoYmFzZSksCiAgICAgICAgICAgIF8gPT4gYmFzZSwKICAgICAgICB9OwogICAgICAgIGxldCBwcmVmaXggPSBvcHRpb25fZW52ISgiTFBNX1ZFUlNJT05fUFJFRklYIikudW53cmFwX29yKCJyYy0iKTsKICAgICAgICBmb3JtYXQhKCJ7cHJlZml4fXt0cmltbWVkfSIpCiAgICB9KQp9CgovLy8g5a6M5pW05p6E5bu65qCH6K+G77yaYDzniYjmnKzlj7c+LTznn63lk4jluIw+YO+8jOS+i+WmgiBgcmMtMC4xLjAtYTFiMmMzZDRgCi8vLwovLy8g5rKh5pyJ5rOo5YWl55+t5ZOI5biM5pe277yI5byA5Y+R5p6E5bu677yJ6YCA5YyW5Li654mI5pys5Y+35pys6Lqr44CCCnB1YiBmbiBidWlsZF9pZCgpIC0+ICYnc3RhdGljIHN0ciB7CiAgICB1c2Ugc3RkOjpzeW5jOjpPbmNlTG9jazsKICAgIHN0YXRpYyBWOiBPbmNlTG9jazxTdHJpbmc+ID0gT25jZUxvY2s6Om5ldygpOwogICAgVi5nZXRfb3JfaW5pdCh8fCBtYXRjaCBCVUlMRF9DT01NSVQgewogICAgICAgICJ1bmtub3duIiB8ICIiID0+IHZlcnNpb24oKS50b19zdHJpbmcoKSwKICAgICAgICBoID0+IGZvcm1hdCEoInt9LXt9IiwgdmVyc2lvbigpLCBoKSwKICAgIH0pCn0KCi8vLyBDYXJnbyDljp/lp4vniYjmnKzlj7fvvIjlrozmlbQgc2VtdmVy77yJCnB1YiBjb25zdCBWRVJTSU9OX0NBUkdPOiAmc3RyID0gZW52ISgiQ0FSR09fUEtHX1ZFUlNJT04iKTsKCi8vLyDmnoTlu7rmj5DkuqTlj7cgLyDnn63lk4jluIzvvIjnlLHmiZPljIXohJrmnKzpgJrov4cgYExQTV9CVUlMRF9DT01NSVRgIOazqOWFpe+8iQpwdWIgY29uc3QgQlVJTERfQ09NTUlUOiAmc3RyID0gbWF0Y2ggb3B0aW9uX2VudiEoIkxQTV9CVUlMRF9DT01NSVQiKSB7CiAgICBTb21lKGMpID0+IGMsCiAgICBOb25lID0+ICJ1bmtub3duIiwKfTsKCi8vLyDljIXlkI3vvIhSQyDpmLbmrrXkuLogYGxwbS1ycy1yY2DvvIzkuI7mraPlvI/niYggYGxwbS1yc2Ag5LqS5pal77yJCnB1YiBjb25zdCBQQUNLQUdFX05BTUU6ICZzdHIgPSBtYXRjaCBvcHRpb25fZW52ISgiTFBNX1BBQ0tBR0VfTkFNRSIpIHsKICAgIFNvbWUoYykgPT4gYywKICAgIE5vbmUgPT4gImxwbS1ycy1yYyIsCn07CgovLy8gwqc3LjIg5qC45b+D5qih5Z2X5a6J6KOF55uu5b2V77yI5qih5Z2X6LCD55So5L2/55So57ud5a+56Lev5b6E77yM56aB5q2i6YCa6L+HIFBBVEgg5p+l5om+77yJCi8vLwovLy8gUkMg5YyF55So54us56uL55uu5b2VIGAvdXNyL2xpYi9scG0tcnMtcmNg77yM5LiO5q2j5byP54mIIGAvdXNyL2xpYi9scG0tcnNgIOmalOemu++8mwovLy8g55Sx5omT5YyF6ISa5pys6YCa6L+HIGBMUE1fTElCX0RJUl9ERUZBVUxUYCDms6jlhaXjgIIKcHViIGNvbnN0IExJQl9ESVJfREVGQVVMVDogJnN0ciA9IG1hdGNoIG9wdGlvbl9lbnYhKCJMUE1fTElCX0RJUl9ERUZBVUxUIikgewogICAgU29tZShjKSA9PiBjLAogICAgTm9uZSA9PiAiL3Vzci9saWIvbHBtLXJzIiwKfTsKCi8vLyDCpzMuNSDns7vnu5/phY3nva7mlofku7bot6/lvoQKcHViIGNvbnN0IENPTkZJR19QQVRIX0RFRkFVTFQ6ICZzdHIgPSAiL2V0Yy9scG0uZC9jb25maWcudG9tbCI7CgovLy8gwqczLjUg57O757uf6YWN572u55uu5b2VCnB1YiBjb25zdCBDT05GSUdfRElSX0RFRkFVTFQ6ICZzdHIgPSAiL2V0Yy9scG0uZCI7CgovLy8gwqczLjUg5Y246L295Lqk5o6l5paH5Lu277yIYC5wYWNrc2F2ZWDvvIkKcHViIGNvbnN0IENPTkZJR19QQUNLU0FWRV9TVUZGSVg6ICZzdHIgPSAiLnBhY2tzYXZlIjsKCi8vLyDCpzcuNCDmgaLlpI3mupDvvIhHaXRIdWIg5LuT5bqTIGAvZXhlc2Ag55uu5b2V77yJ44CC6buY6K6k5Li656m677yMCi8vLyDlv4XpobvnlLEgYC9ldGMvbHBtLmQvY29uZmlnLnRvbWxgIOeahCBgW3JlY292ZXJ5XS5zb3VyY2VgIOaPkOS+myDigJTigJQgwqc3LjQg5piO5LukCi8vLyDigJznpoHmraLnoaznvJbnoIEgR2l0SHViIOebtOi/nuKAneOAggpwdWIgY29uc3QgUkVDT1ZFUllfU09VUkNFX0RFRkFVTFQ6ICZzdHIgPSAiIjsKCi8vLyDlvZPliY3mmK/lkKbku6Ugcm9vdCDov5DooYzvvIjCpzIuNSDmnYPpmZDnn6npmLXliKTlrprvvIkKcHViIGZuIGlzX3Jvb3QoKSAtPiBib29sIHsKICAgIHVuc2FmZSB7IGxpYmM6OmdldGV1aWQoKSA9PSAwIH0KfQoKLy8vIOivu+WPluaooeWdl+WuieijheebruW9le+8iOW8gOWPkeaooeW8j+WPr+eUqCBgTFBNX0xJQl9ESVJgIOimhueblu+8iQpwdWIgZm4gbGliX2RpcigpIC0+IHN0ZDo6cGF0aDo6UGF0aEJ1ZiB7CiAgICBtYXRjaCBzdGQ6OmVudjo6dmFyX29zKCJMUE1fTElCX0RJUiIpIHsKICAgICAgICBTb21lKHYpIGlmICF2LmlzX2VtcHR5KCkgPT4gc3RkOjpwYXRoOjpQYXRoQnVmOjpmcm9tKHYpLAogICAgICAgIF8gPT4gc3RkOjpwYXRoOjpQYXRoQnVmOjpmcm9tKExJQl9ESVJfREVGQVVMVCksCiAgICB9Cn0KCi8vLyDor7vlj5bns7vnu5/phY3nva7mlofku7bot6/lvoTvvIjlvIDlj5HmqKHlvI/lj6/nlKggYExQTV9DT05GSUdgIOimhueblu+8iQpwdWIgZm4gY29uZmlnX3BhdGgoKSAtPiBzdGQ6OnBhdGg6OlBhdGhCdWYgewogICAgbWF0Y2ggc3RkOjplbnY6OnZhcl9vcygiTFBNX0NPTkZJRyIpIHsKICAgICAgICBTb21lKHYpIGlmICF2LmlzX2VtcHR5KCkgPT4gc3RkOjpwYXRoOjpQYXRoQnVmOjpmcm9tKHYpLAogICAgICAgIF8gPT4gc3RkOjpwYXRoOjpQYXRoQnVmOjpmcm9tKENPTkZJR19QQVRIX0RFRkFVTFQpLAogICAgfQp9Cg==
+//! lpm-rs 核心库
+//!
+//! 规格书依据: `lpm (Linux Packages Manager) 项目总规格书 v0.1-spec-merged` (2026-12-15)
+//!
+//! 本 crate 承载 lpm-rs 主程序与全部功能模块共享的代码：
+//!
+//! - [`detect`] / [`osinfo`] —— §3 探测层与系统画像
+//! - [`config`] —— §3.5 `/etc/lpm.d/config.toml` 读写（原子替换 + flock）
+//! - [`exec`] —— §5.1 三层执行模型（前台直 exec / 单向管道 / 事后解析）
+//! - [`pty`] —— 层1 的 PTY 桥（原生 UI 面对真终端，输出同时留档）
+//! - [`logging`] —— §2.1 操作日志（`/var/lpm/log/`）
+//! - [`backend`] —— §4 语义矩阵的 zypper 与 pacman 实现
+//! - [`ops`] —— §2.1 核心动词的跨后端编排
+//! - [`help`] —— §7.3 动态 HELP 与能力检测
+//! - [`manifest`] —— §7.4 版本清单（`manifest.toml` 的生成与缺失模块扫描）
+//! - [`sha256`] —— 文件校验用的 SHA-256
+//!
+//! 四条宪法（§0）在代码中的落点：
+//! 1. 简化但不遮蔽 —— 错误提示展示等价原生命令
+//! 2. 宁可拒绝，不可静默降级 —— 语义不匹配一律教育式拒绝
+//! 3. 删除/系统级操作默认保守 —— 危险操作显式旗标 + 二次确认
+//! 4. 翻译包管理动词，不翻译系统管理哲学
+
+pub mod backend;
+pub mod config;
+pub mod confirm;
+pub mod ctx;
+pub mod detect;
+pub mod error;
+pub mod exec;
+pub mod help;
+pub mod logging;
+pub mod manifest;
+pub mod ops;
+pub mod osinfo;
+pub mod out;
+pub mod pager;
+pub mod pty;
+pub mod sha256;
+pub mod term;
+
+/// lpm-rs 版本号（编译期注入，§9.3 版本号单一来源）
+///
+/// **软件内版本号**：`<前缀><cargo 版本>`
+/// - RC / 开发版：`rc-0.1.0`
+/// - 正式版：`0.1.0`
+///
+/// 短哈希属于**构建标识**（`rc-0.1.0-<短哈希>`），只出现在构建产物文件名
+/// 与 [`build_id`] 里，不进软件内版本号。
+pub fn version() -> &'static str {
+    use std::sync::OnceLock;
+    static V: OnceLock<String> = OnceLock::new();
+    V.get_or_init(|| {
+        let base = env!("CARGO_PKG_VERSION");
+        // 年份版本制（§1.3）：`26.1.0` → `26.1`；补丁位 `26.1.1` 原样保留
+        let trimmed = match option_env!("LPM_VERSION_STYLE") {
+            Some("year") => base.strip_suffix(".0").unwrap_or(base),
+            _ => base,
+        };
+        let prefix = option_env!("LPM_VERSION_PREFIX").unwrap_or("rc-");
+        format!("{prefix}{trimmed}")
+    })
+}
+
+/// 完整构建标识：`<版本号>-<短哈希>`，例如 `rc-0.1.0-a1b2c3d4`
+///
+/// 没有注入短哈希时（开发构建）退化为版本号本身。
+pub fn build_id() -> &'static str {
+    use std::sync::OnceLock;
+    static V: OnceLock<String> = OnceLock::new();
+    V.get_or_init(|| match BUILD_COMMIT {
+        "unknown" | "" => version().to_string(),
+        h => format!("{}-{}", version(), h),
+    })
+}
+
+/// Cargo 原始版本号（完整 semver）
+pub const VERSION_CARGO: &str = env!("CARGO_PKG_VERSION");
+
+/// 构建提交号 / 短哈希（由打包脚本通过 `LPM_BUILD_COMMIT` 注入）
+pub const BUILD_COMMIT: &str = match option_env!("LPM_BUILD_COMMIT") {
+    Some(c) => c,
+    None => "unknown",
+};
+
+/// 包名（RC 阶段为 `lpm-rs-rc`，与正式版 `lpm-rs` 互斥）
+pub const PACKAGE_NAME: &str = match option_env!("LPM_PACKAGE_NAME") {
+    Some(c) => c,
+    None => "lpm-rs-rc",
+};
+
+/// §7.2 核心模块安装目录（模块调用使用绝对路径，禁止通过 PATH 查找）
+///
+/// RC 包用独立目录 `/usr/lib/lpm-rs-rc`，与正式版 `/usr/lib/lpm-rs` 隔离；
+/// 由打包脚本通过 `LPM_LIB_DIR_DEFAULT` 注入。
+pub const LIB_DIR_DEFAULT: &str = match option_env!("LPM_LIB_DIR_DEFAULT") {
+    Some(c) => c,
+    None => "/usr/lib/lpm-rs",
+};
+
+/// §3.5 系统配置文件路径
+pub const CONFIG_PATH_DEFAULT: &str = "/etc/lpm.d/config.toml";
+
+/// §3.5 系统配置目录
+pub const CONFIG_DIR_DEFAULT: &str = "/etc/lpm.d";
+
+/// §3.5 卸载交接文件（`.packsave`）
+pub const CONFIG_PACKSAVE_SUFFIX: &str = ".packsave";
+
+/// §7.4 恢复源（GitHub 仓库 `/exes` 目录）。默认为空，
+/// 必须由 `/etc/lpm.d/config.toml` 的 `[recovery].source` 提供 —— §7.4 明令
+/// “禁止硬编码 GitHub 直连”。
+pub const RECOVERY_SOURCE_DEFAULT: &str = "";
+
+/// 当前是否以 root 运行（§2.5 权限矩阵判定）
+pub fn is_root() -> bool {
+    unsafe { libc::geteuid() == 0 }
+}
+
+/// 读取模块安装目录（开发模式可用 `LPM_LIB_DIR` 覆盖）
+pub fn lib_dir() -> std::path::PathBuf {
+    match std::env::var_os("LPM_LIB_DIR") {
+        Some(v) if !v.is_empty() => std::path::PathBuf::from(v),
+        _ => std::path::PathBuf::from(LIB_DIR_DEFAULT),
+    }
+}
+
+/// 读取系统配置文件路径（开发模式可用 `LPM_CONFIG` 覆盖）
+pub fn config_path() -> std::path::PathBuf {
+    match std::env::var_os("LPM_CONFIG") {
+        Some(v) if !v.is_empty() => std::path::PathBuf::from(v),
+        _ => std::path::PathBuf::from(CONFIG_PATH_DEFAULT),
+    }
+}

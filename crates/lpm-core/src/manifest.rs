@@ -1,1 +1,172 @@
-Ly8hIMKnNy40IOeJiOacrOa4heWNle+8muaguOW/g+aooeWdl+WQjeWNlSArIOagoemqjOa4heWNleaWh+S7tgovLyEKLy8hIOa4heWNleaWh+S7tiBgbWFuaWZlc3QudG9tbGAg55SxIGBscG0tbWFuaWZlc3RgIOW3peWFt+WcqOaJk+WMhemYtuauteeUn+aIkO+8mgovLyEKLy8hIGBgYHRleHQKLy8hIHZlcnNpb24gPSAiMjYuMSIKLy8hIGFyY2ggPSAieDg2XzY0LWdudSIKLy8hIGZpbGUgPSAibHBtLWluc3RhbGwgM2YyYS4uLiAxMjM0NSIKLy8hIGBgYAovLyEKLy8hIOayoeaciea4heWNleaWh+S7tuaXtu+8jOaooeWdl+e8uuWkseS7jeiDveiiq+aJq+WHuuadpe+8iOeUqOWGhee9ruWQjeWNle+8ie+8jAovLyEg5Y+q5piv5peg5rOV5YGaIFNIQTI1NiDmoKHpqowg4oCU4oCUIOatpOaXtuaMiSDCpzcuNCDnmoTigJzmoKHpqozlvIDlhbPigJ3mmI7noa7lkYrnn6XnlKjmiLfjgIIKCnVzZSBjcmF0ZTo6c2hhMjU2OjpzaGEyNTZfZmlsZTsKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9OwoKLy8vIMKnNy4yIOaguOW/g+WKn+iDveaooeWdlyBFTEYg5ZCN5Y2VCnB1YiBjb25zdCBDT1JFX01PRFVMRVM6IFsmc3RyOyA4XSA9IFsKICAgICJscG0taW5zdGFsbCIsCiAgICAibHBtLXJlbW92ZSIsCiAgICAibHBtLXVwZGF0ZS1zeXN0ZW0iLAogICAgImxwbS1yb2xsaW5nIiwKICAgICJscG0tcmVmcmVzaCIsCiAgICAibHBtLWluZm8iLAogICAgImxwbS1zZWFyY2giLAogICAgImxwbS1uYXRpdmUiLApdOwoKLy8vIOa4heWNleaWh+S7tuWQjQpwdWIgY29uc3QgTUFOSUZFU1RfRklMRTogJnN0ciA9ICJtYW5pZmVzdC50b21sIjsKCi8vLyDmuIXljZXph4znmoTkuIDkuKrmlofku7bmnaHnm64KI1tkZXJpdmUoRGVidWcsIENsb25lKV0KcHViIHN0cnVjdCBGaWxlRW50cnkgewogICAgcHViIG5hbWU6IFN0cmluZywKICAgIHB1YiBzaGEyNTY6IFN0cmluZywKICAgIHB1YiBzaXplOiB1NjQsCn0KCi8vLyDniYjmnKzmuIXljZUKI1tkZXJpdmUoRGVidWcsIENsb25lLCBEZWZhdWx0KV0KcHViIHN0cnVjdCBNYW5pZmVzdCB7CiAgICBwdWIgdmVyc2lvbjogU3RyaW5nLAogICAgcHViIGFyY2g6IFN0cmluZywKICAgIHB1YiBmaWxlczogVmVjPEZpbGVFbnRyeT4sCn0KCmltcGwgTWFuaWZlc3QgewogICAgLy8vIOaMieWQjeWtl+afpeaJvuadoeebrgogICAgcHViIGZuIGZpbmQoJnNlbGYsIG5hbWU6ICZzdHIpIC0+IE9wdGlvbjwmRmlsZUVudHJ5PiB7CiAgICAgICAgc2VsZi5maWxlcy5pdGVyKCkuZmluZCh8ZnwgZi5uYW1lID09IG5hbWUpCiAgICB9Cn0KCi8vLyDmuIXljZXmlofku7bot6/lvoQKcHViIGZuIG1hbmlmZXN0X3BhdGgobGliX2RpcjogJlBhdGgpIC0+IFBhdGhCdWYgewogICAgbGliX2Rpci5qb2luKE1BTklGRVNUX0ZJTEUpCn0KCi8vLyDor7vlj5bmuIXljZXvvJvmlofku7bkuI3lrZjlnKjov5Tlm54gYE5vbmVgCnB1YiBmbiBsb2FkKGxpYl9kaXI6ICZQYXRoKSAtPiBPcHRpb248TWFuaWZlc3Q+IHsKICAgIGxldCB0ZXh0ID0gc3RkOjpmczo6cmVhZF90b19zdHJpbmcobWFuaWZlc3RfcGF0aChsaWJfZGlyKSkub2soKT87CiAgICBTb21lKHBhcnNlKCZ0ZXh0KSkKfQoKLy8vIOino+aekOa4heWNleaWh+acrApwdWIgZm4gcGFyc2UodGV4dDogJnN0cikgLT4gTWFuaWZlc3QgewogICAgbGV0IG11dCBtID0gTWFuaWZlc3Q6OmRlZmF1bHQoKTsKICAgIGZvciByYXcgaW4gdGV4dC5saW5lcygpIHsKICAgICAgICBsZXQgbGluZSA9IHJhdy50cmltKCk7CiAgICAgICAgaWYgbGluZS5pc19lbXB0eSgpIHx8IGxpbmUuc3RhcnRzX3dpdGgoJyMnKSB7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH0KICAgICAgICBsZXQgU29tZSgoaywgdikpID0gbGluZS5zcGxpdF9vbmNlKCc9JykgZWxzZSB7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH07CiAgICAgICAgbGV0IGtleSA9IGsudHJpbSgpOwogICAgICAgIGxldCB2YWwgPSB2LnRyaW0oKS50cmltX21hdGNoZXMoJyInKTsKICAgICAgICBtYXRjaCBrZXkgewogICAgICAgICAgICAidmVyc2lvbiIgPT4gbS52ZXJzaW9uID0gdmFsLnRvX3N0cmluZygpLAogICAgICAgICAgICAiYXJjaCIgPT4gbS5hcmNoID0gdmFsLnRvX3N0cmluZygpLAogICAgICAgICAgICAiZmlsZSIgPT4gewogICAgICAgICAgICAgICAgbGV0IG11dCBpdCA9IHZhbC5zcGxpdF93aGl0ZXNwYWNlKCk7CiAgICAgICAgICAgICAgICBsZXQgKFNvbWUobmFtZSksIFNvbWUoc2hhKSkgPSAoaXQubmV4dCgpLCBpdC5uZXh0KCkpIGVsc2UgewogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgIGxldCBzaXplID0gaXQubmV4dCgpLmFuZF90aGVuKHxzfCBzLnBhcnNlOjo8dTY0PigpLm9rKCkpLnVud3JhcF9vcigwKTsKICAgICAgICAgICAgICAgIG0uZmlsZXMucHVzaChGaWxlRW50cnkgewogICAgICAgICAgICAgICAgICAgIG5hbWU6IG5hbWUudG9fc3RyaW5nKCksCiAgICAgICAgICAgICAgICAgICAgc2hhMjU2OiBzaGEudG9fc3RyaW5nKCksCiAgICAgICAgICAgICAgICAgICAgc2l6ZSwKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICB9CiAgICAgICAgICAgIF8gPT4ge30KICAgICAgICB9CiAgICB9CiAgICBtCn0KCi8vLyDmnrbmnoTnm67lvZXlkI3vvIjCpzcuNCDnmoQgYGV4ZXMveDg2XzY0LWdudS8yNi4xLy4uLmDvvIkKLy8vCi8vLyDkuI7mgaLlpI3mupDnmoTnm67lvZXnu5PmnoTkuIDkuIDlr7nlupTvvJtgbHBtLW1hbmlmZXN0YCDnlJ/miJDmuIXljZXml7bkuZ/nlKjlroPjgIIKcHViIGZuIGFyY2hfbmFtZSgpIC0+ICYnc3RhdGljIHN0ciB7CiAgICBpZiBjZmchKHRhcmdldF9hcmNoID0gIng4Nl82NCIpIHsKICAgICAgICAieDg2XzY0LWdudSIKICAgIH0gZWxzZSBpZiBjZmchKHRhcmdldF9hcmNoID0gImFhcmNoNjQiKSB7CiAgICAgICAgImFhcmNoNjQtZ251IgogICAgfSBlbHNlIGlmIGNmZyEodGFyZ2V0X2FyY2ggPSAiYXJtIikgewogICAgICAgICJhcm0tZ251ZWFiaWhmIgogICAgfSBlbHNlIHsKICAgICAgICAidW5rbm93biIKICAgIH0KfQoKLy8vIOaJq+aPj+aooeWdl+ebruW9le+8jOaJvuWHuioq57y65aSxKirnmoTmoLjlv4PmqKHlnZcKLy8vCi8vLyDov5Tlm54gYCjnvLrlpLHmqKHlnZflkI0sIOW3suWtmOWcqOaooeWdl+WQjSlgCnB1YiBmbiBzY2FuX21pc3NpbmcobGliX2RpcjogJlBhdGgpIC0+IChWZWM8U3RyaW5nPiwgVmVjPFN0cmluZz4pIHsKICAgIGxldCBtdXQgbWlzc2luZyA9IFZlYzo6bmV3KCk7CiAgICBsZXQgbXV0IHByZXNlbnQgPSBWZWM6Om5ldygpOwogICAgZm9yIG0gaW4gQ09SRV9NT0RVTEVTIHsKICAgICAgICBsZXQgcCA9IGxpYl9kaXIuam9pbihtKTsKICAgICAgICBpZiBwLmlzX2ZpbGUoKSB7CiAgICAgICAgICAgIHByZXNlbnQucHVzaChtLnRvX3N0cmluZygpKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtaXNzaW5nLnB1c2gobS50b19zdHJpbmcoKSk7CiAgICAgICAgfQogICAgfQogICAgKG1pc3NpbmcsIHByZXNlbnQpCn0KCi8vLyDmoKHpqozmlofku7bnmoQgU0hBMjU2CnB1YiBmbiB2ZXJpZnkocGF0aDogJlBhdGgsIGV4cGVjdGVkOiAmc3RyKSAtPiBib29sIHsKICAgIG1hdGNoIHNoYTI1Nl9maWxlKHBhdGgpIHsKICAgICAgICBPayhhY3R1YWwpID0+IGFjdHVhbC5lcV9pZ25vcmVfYXNjaWlfY2FzZShleHBlY3RlZCksCiAgICAgICAgRXJyKF8pID0+IGZhbHNlLAogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBwYXJzZXNfbWFuaWZlc3RfdGV4dCgpIHsKICAgICAgICBsZXQgdGV4dCA9CiAgICAgICAgICAgICJ2ZXJzaW9uID0gXCIyNi4xXCJcbmFyY2ggPSBcIng4Nl82NC1nbnVcIlxuZmlsZSA9IFwibHBtLWluc3RhbGwgYWJjMTIzIDQwOTZcIlxuIjsKICAgICAgICBsZXQgbSA9IHBhcnNlKHRleHQpOwogICAgICAgIGFzc2VydF9lcSEobS52ZXJzaW9uLCAiMjYuMSIpOwogICAgICAgIGFzc2VydF9lcSEobS5hcmNoLCAieDg2XzY0LWdudSIpOwogICAgICAgIGFzc2VydF9lcSEobS5maWxlcy5sZW4oKSwgMSk7CiAgICAgICAgYXNzZXJ0X2VxIShtLmZpbmQoImxwbS1pbnN0YWxsIikudW53cmFwKCkuc2l6ZSwgNDA5Nik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY29yZV9tb2R1bGVfbGlzdF9tYXRjaGVzX3NwZWNfbGF5b3V0KCkgewogICAgICAgIC8vIMKnNy4yIOebruW9leW4g+WxgOmHjOeahOaguOW/g+aooeWdlwogICAgICAgIGZvciBtIGluIFsKICAgICAgICAgICAgImxwbS1pbnN0YWxsIiwKICAgICAgICAgICAgImxwbS1yZW1vdmUiLAogICAgICAgICAgICAibHBtLXVwZGF0ZS1zeXN0ZW0iLAogICAgICAgICAgICAibHBtLXJvbGxpbmciLAogICAgICAgICAgICAibHBtLXJlZnJlc2giLAogICAgICAgICAgICAibHBtLWluZm8iLAogICAgICAgICAgICAibHBtLXNlYXJjaCIsCiAgICAgICAgICAgICJscG0tbmF0aXZlIiwKICAgICAgICBdIHsKICAgICAgICAgICAgYXNzZXJ0IShDT1JFX01PRFVMRVMuY29udGFpbnMoJm0pLCAi57y65bCR5qih5Z2XIHttfSIpOwogICAgICAgIH0KICAgICAgICBhc3NlcnRfZXEhKENPUkVfTU9EVUxFUy5sZW4oKSwgOCk7CiAgICB9Cn0K
+//! §7.4 版本清单：核心模块名单 + 校验清单文件
+//!
+//! 清单文件 `manifest.toml` 由 `lpm-manifest` 工具在打包阶段生成：
+//!
+//! ```text
+//! version = "26.1"
+//! arch = "x86_64-gnu"
+//! file = "lpm-install 3f2a... 12345"
+//! ```
+//!
+//! 没有清单文件时，模块缺失仍能被扫出来（用内置名单），
+//! 只是无法做 SHA256 校验 —— 此时按 §7.4 的“校验开关”明确告知用户。
+
+use crate::sha256::sha256_file;
+use std::path::{Path, PathBuf};
+
+/// §7.2 核心功能模块 ELF 名单
+pub const CORE_MODULES: [&str; 8] = [
+    "lpm-install",
+    "lpm-remove",
+    "lpm-update-system",
+    "lpm-rolling",
+    "lpm-refresh",
+    "lpm-info",
+    "lpm-search",
+    "lpm-native",
+];
+
+/// 清单文件名
+pub const MANIFEST_FILE: &str = "manifest.toml";
+
+/// 清单里的一个文件条目
+#[derive(Debug, Clone)]
+pub struct FileEntry {
+    pub name: String,
+    pub sha256: String,
+    pub size: u64,
+}
+
+/// 版本清单
+#[derive(Debug, Clone, Default)]
+pub struct Manifest {
+    pub version: String,
+    pub arch: String,
+    pub files: Vec<FileEntry>,
+}
+
+impl Manifest {
+    /// 按名字查找条目
+    pub fn find(&self, name: &str) -> Option<&FileEntry> {
+        self.files.iter().find(|f| f.name == name)
+    }
+}
+
+/// 清单文件路径
+pub fn manifest_path(lib_dir: &Path) -> PathBuf {
+    lib_dir.join(MANIFEST_FILE)
+}
+
+/// 读取清单；文件不存在返回 `None`
+pub fn load(lib_dir: &Path) -> Option<Manifest> {
+    let text = std::fs::read_to_string(manifest_path(lib_dir)).ok()?;
+    Some(parse(&text))
+}
+
+/// 解析清单文本
+pub fn parse(text: &str) -> Manifest {
+    let mut m = Manifest::default();
+    for raw in text.lines() {
+        let line = raw.trim();
+        if line.is_empty() || line.starts_with('#') {
+            continue;
+        }
+        let Some((k, v)) = line.split_once('=') else {
+            continue;
+        };
+        let key = k.trim();
+        let val = v.trim().trim_matches('"');
+        match key {
+            "version" => m.version = val.to_string(),
+            "arch" => m.arch = val.to_string(),
+            "file" => {
+                let mut it = val.split_whitespace();
+                let (Some(name), Some(sha)) = (it.next(), it.next()) else {
+                    continue;
+                };
+                let size = it.next().and_then(|s| s.parse::<u64>().ok()).unwrap_or(0);
+                m.files.push(FileEntry {
+                    name: name.to_string(),
+                    sha256: sha.to_string(),
+                    size,
+                });
+            }
+            _ => {}
+        }
+    }
+    m
+}
+
+/// 架构目录名（§7.4 的 `exes/x86_64-gnu/26.1/...`）
+///
+/// 与恢复源的目录结构一一对应；`lpm-manifest` 生成清单时也用它。
+pub fn arch_name() -> &'static str {
+    if cfg!(target_arch = "x86_64") {
+        "x86_64-gnu"
+    } else if cfg!(target_arch = "aarch64") {
+        "aarch64-gnu"
+    } else if cfg!(target_arch = "arm") {
+        "arm-gnueabihf"
+    } else {
+        "unknown"
+    }
+}
+
+/// 扫描模块目录，找出**缺失**的核心模块
+///
+/// 返回 `(缺失模块名, 已存在模块名)`
+pub fn scan_missing(lib_dir: &Path) -> (Vec<String>, Vec<String>) {
+    let mut missing = Vec::new();
+    let mut present = Vec::new();
+    for m in CORE_MODULES {
+        let p = lib_dir.join(m);
+        if p.is_file() {
+            present.push(m.to_string());
+        } else {
+            missing.push(m.to_string());
+        }
+    }
+    (missing, present)
+}
+
+/// 校验文件的 SHA256
+pub fn verify(path: &Path, expected: &str) -> bool {
+    match sha256_file(path) {
+        Ok(actual) => actual.eq_ignore_ascii_case(expected),
+        Err(_) => false,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parses_manifest_text() {
+        let text =
+            "version = \"26.1\"\narch = \"x86_64-gnu\"\nfile = \"lpm-install abc123 4096\"\n";
+        let m = parse(text);
+        assert_eq!(m.version, "26.1");
+        assert_eq!(m.arch, "x86_64-gnu");
+        assert_eq!(m.files.len(), 1);
+        assert_eq!(m.find("lpm-install").unwrap().size, 4096);
+    }
+
+    #[test]
+    fn core_module_list_matches_spec_layout() {
+        // §7.2 目录布局里的核心模块
+        for m in [
+            "lpm-install",
+            "lpm-remove",
+            "lpm-update-system",
+            "lpm-rolling",
+            "lpm-refresh",
+            "lpm-info",
+            "lpm-search",
+            "lpm-native",
+        ] {
+            assert!(CORE_MODULES.contains(&m), "缺少模块 {m}");
+        }
+        assert_eq!(CORE_MODULES.len(), 8);
+    }
+}

@@ -1,1 +1,322 @@
-Ly8hIOaTjeS9nOaXpeW/l++8iMKnMi4xIOWKqOivjeaJp+ihjOeVmeeXle+8iQovLyEKLy8hIOiQveebmOS9jee9ru+8mmAvdmFyL2xwbS9sb2cvYO+8iOWPr+eUqCBgTFBNX0xPR19ESVJgIOimhueblu+8jOS+v+S6juW8gOWPkeS4juiHqua1i++8ieOAggovLyEg5paH5Lu25ZCN77yaYDzlkb3ku6Q+LTxZWVlZbW1kZC1ISE1NU1M+LmxvZ2DjgIIKLy8hCi8vISDnuqblrprvvJoKLy8hIC0g5pel5b+X5pivKirnlZnnl5UqKu+8jOS4jeaYr+aOp+WItumAmumBk++8muWGmeS4jei/m+WOu+WPqumZjee6p+aPkOekuu+8jOe7neS4jeW9seWTjeaTjeS9nOacrOi6q++8mwovLyEgLSDnm67lvZXkuI3lj6/lhpnvvIjkvovlpoLpnZ4gcm9vdO+8ieKGkiDmnKzmrKHmk43kvZzkuI3okL3nm5jvvIzlubblnKjnu4jnq6/mmI7noa7lkYrnn6XvvJsKLy8hIC0g5pel5b+X5q2j5paH5Y675o6JIEFOU0kg6L2s5LmJ5LiOIGBccmDvvIzkv53or4Hlj6/or7vjgIHlj68gZ3JlcO+8mwovLyEgLSDlpLTpg6jorrDlvZXlkb3ku6QgLyDnrYnku7fljp/nlJ/lkb3ku6QgLyDlkI7nq68gLyDns7vnu58gLyDmqKHlnosgLyDml7bpl7QgLyDov5DooYznlKjmiLfvvIwKLy8hICAg5bC+6YOo6K6w5b2V6YCA5Ye656CB5LiO6ICX5pe2IOKAlOKAlCDkuIDku73ml6Xlv5fog73ni6znq4vov5jljp/jgIzlvZPml7blj5HnlJ/kuobku4DkuYjjgI3jgIIKCnVzZSBjcmF0ZTo6Y3R4OjpDdHg7CnVzZSBjcmF0ZTo6ZXhlYzo6Y2xlYW5fbG9nOwp1c2UgY3JhdGU6Om91dDsKdXNlIHN0ZDo6ZnM6OntGaWxlLCBPcGVuT3B0aW9uc307CnVzZSBzdGQ6OmlvOjpXcml0ZTsKdXNlIHN0ZDo6b3M6OnVuaXg6OmZzOjp7RGlyQnVpbGRlckV4dCwgT3Blbk9wdGlvbnNFeHR9Owp1c2Ugc3RkOjpwYXRoOjp7UGF0aCwgUGF0aEJ1Zn07CnVzZSBzdGQ6OnRpbWU6OntJbnN0YW50LCBTeXN0ZW1UaW1lLCBVTklYX0VQT0NIfTsKCi8vLyDpu5jorqTml6Xlv5fnm67lvZUKcHViIGNvbnN0IExPR19ESVJfREVGQVVMVDogJnN0ciA9ICIvdmFyL2xwbS9sb2ciOwoKLy8vIOaXpeW/l+ebruW9le+8iGBMUE1fTE9HX0RJUmAg5Y+v6KaG55uW77yJCnB1YiBmbiBsb2dfZGlyKCkgLT4gUGF0aEJ1ZiB7CiAgICBtYXRjaCBzdGQ6OmVudjo6dmFyX29zKCJMUE1fTE9HX0RJUiIpIHsKICAgICAgICBTb21lKHYpIGlmICF2LmlzX2VtcHR5KCkgPT4gUGF0aEJ1Zjo6ZnJvbSh2KSwKICAgICAgICBfID0+IFBhdGhCdWY6OmZyb20oTE9HX0RJUl9ERUZBVUxUKSwKICAgIH0KfQoKLy8vIOacrOWcsOaXtumXtO+8iOeyvuW6puWIsOenku+8iQojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEpXQpwdWIgc3RydWN0IExvY2FsVGltZSB7CiAgICBwdWIgeWVhcjogaTMyLAogICAgcHViIG1vbnRoOiB1MzIsCiAgICBwdWIgZGF5OiB1MzIsCiAgICBwdWIgaG91cjogdTMyLAogICAgcHViIG1pbjogdTMyLAogICAgcHViIHNlYzogdTMyLAp9CgovLy8g5Y+W5b2T5YmN5pys5Zyw5pe26Ze0CnB1YiBmbiBsb2NhbF9ub3coKSAtPiBMb2NhbFRpbWUgewogICAgbGV0IHNlY3MgPSBTeXN0ZW1UaW1lOjpub3coKQogICAgICAgIC5kdXJhdGlvbl9zaW5jZShVTklYX0VQT0NIKQogICAgICAgIC5tYXAofGR8IGQuYXNfc2VjcygpIGFzIGxpYmM6OnRpbWVfdCkKICAgICAgICAudW53cmFwX29yKDApOwogICAgbGV0IG11dCB0bTogbGliYzo6dG0gPSB1bnNhZmUgeyBzdGQ6Om1lbTo6emVyb2VkKCkgfTsKICAgIC8vIFNBRkVUWTogdG0g5piv5pyJ5pWI55qE6L6T5Ye657yT5Yay77yMbG9jYWx0aW1lX3Ig5piv57q/56iL5a6J5YWo55qECiAgICBsZXQgb2sgPSB1bnNhZmUgeyAhbGliYzo6bG9jYWx0aW1lX3IoJnNlY3MsICZtdXQgdG0pLmlzX251bGwoKSB9OwogICAgaWYgIW9rIHsKICAgICAgICByZXR1cm4gTG9jYWxUaW1lIHsKICAgICAgICAgICAgeWVhcjogMTk3MCwKICAgICAgICAgICAgbW9udGg6IDEsCiAgICAgICAgICAgIGRheTogMSwKICAgICAgICAgICAgaG91cjogMCwKICAgICAgICAgICAgbWluOiAwLAogICAgICAgICAgICBzZWM6IDAsCiAgICAgICAgfTsKICAgIH0KICAgIExvY2FsVGltZSB7CiAgICAgICAgeWVhcjogdG0udG1feWVhciBhcyBpMzIgKyAxOTAwLAogICAgICAgIG1vbnRoOiB0bS50bV9tb24gYXMgdTMyICsgMSwKICAgICAgICBkYXk6IHRtLnRtX21kYXkgYXMgdTMyLAogICAgICAgIGhvdXI6IHRtLnRtX2hvdXIgYXMgdTMyLAogICAgICAgIG1pbjogdG0udG1fbWluIGFzIHUzMiwKICAgICAgICBzZWM6IHRtLnRtX3NlYyBhcyB1MzIsCiAgICB9Cn0KCmltcGwgTG9jYWxUaW1lIHsKICAgIC8vLyBgMjAyNi0xMi0xNSAyMTo0NTowM2AKICAgIHB1YiBmbiBzdGFtcCgmc2VsZikgLT4gU3RyaW5nIHsKICAgICAgICBmb3JtYXQhKAogICAgICAgICAgICAiezowNH0tezowMn0tezowMn0gezowMn06ezowMn06ezowMn0iLAogICAgICAgICAgICBzZWxmLnllYXIsIHNlbGYubW9udGgsIHNlbGYuZGF5LCBzZWxmLmhvdXIsIHNlbGYubWluLCBzZWxmLnNlYwogICAgICAgICkKICAgIH0KCiAgICAvLy8gYDIwMjYxMjE1LTIxNDUwM2AKICAgIHB1YiBmbiBjb21wYWN0KCZzZWxmKSAtPiBTdHJpbmcgewogICAgICAgIGZvcm1hdCEoCiAgICAgICAgICAgICJ7OjA0fXs6MDJ9ezowMn0tezowMn17OjAyfXs6MDJ9IiwKICAgICAgICAgICAgc2VsZi55ZWFyLCBzZWxmLm1vbnRoLCBzZWxmLmRheSwgc2VsZi5ob3VyLCBzZWxmLm1pbiwgc2VsZi5zZWMKICAgICAgICApCiAgICB9Cn0KCi8vLyDkuIDmrKHmk43kvZznmoTml6Xlv5fkvJror50KcHViIHN0cnVjdCBMb2dTZXNzaW9uIHsKICAgIHBhdGg6IFBhdGhCdWYsCiAgICBmaWxlOiBGaWxlLAogICAgc3RhcnRlZDogSW5zdGFudCwKICAgIHJjOiBPcHRpb248aTMyPiwKICAgIGNsb3NlZDogYm9vbCwKfQoKaW1wbCBMb2dTZXNzaW9uIHsKICAgIC8vLyDlvIDlkK/kuIDmrKHml6Xlv5fkvJror50KICAgIC8vLwogICAgLy8vIOebruW9leS4jeWPr+WGmSAvIOaWh+S7tuaJk+S4jeW8gOaXtui/lOWbniBgTm9uZWDvvIjosIPnlKjmlrnotJ/otKPpmY3nuqfmj5DnpLrvvInjgIIKICAgIHB1YiBmbiBzdGFydChjb21tYW5kOiAmc3RyLCBjdHg6ICZDdHgsIG5hdGl2ZV9jbWQ6ICZzdHIpIC0+IE9wdGlvbjxMb2dTZXNzaW9uPiB7CiAgICAgICAgbGV0IGRpciA9IGxvZ19kaXIoKTsKICAgICAgICBpZiBsZXQgRXJyKGUpID0gZW5zdXJlX2RpcigmZGlyKSB7CiAgICAgICAgICAgIG91dDo6d2Fybihmb3JtYXQhKAogICAgICAgICAgICAgICAgIuaXoOazleWHhuWkh+aXpeW/l+ebruW9lSB7fe+8iHtlfe+8ie+8m+acrOasoeaTjeS9nOS4jeiQveebmOOAgiIsCiAgICAgICAgICAgICAgICBkaXIuZGlzcGxheSgpCiAgICAgICAgICAgICkpOwogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICAgICAgbGV0IG5vdyA9IGxvY2FsX25vdygpOwogICAgICAgIGxldCBiYXNlID0gZm9ybWF0ISgie2NvbW1hbmR9LXt9Iiwgbm93LmNvbXBhY3QoKSk7CiAgICAgICAgbGV0IG11dCBwYXRoID0gZGlyLmpvaW4oZm9ybWF0ISgie2Jhc2V9LmxvZyIpKTsKICAgICAgICBsZXQgbXV0IG4gPSAxOwogICAgICAgIHdoaWxlIHBhdGguZXhpc3RzKCkgJiYgbiA8PSAxMDAgewogICAgICAgICAgICBwYXRoID0gZGlyLmpvaW4oZm9ybWF0ISgie2Jhc2V9LntufS5sb2ciKSk7CiAgICAgICAgICAgIG4gKz0gMTsKICAgICAgICB9CiAgICAgICAgbGV0IGZpbGUgPSBtYXRjaCBPcGVuT3B0aW9uczo6bmV3KCkKICAgICAgICAgICAgLmNyZWF0ZV9uZXcodHJ1ZSkKICAgICAgICAgICAgLndyaXRlKHRydWUpCiAgICAgICAgICAgIC5tb2RlKDBvNjAwKQogICAgICAgICAgICAub3BlbigmcGF0aCkKICAgICAgICB7CiAgICAgICAgICAgIE9rKGYpID0+IGYsCiAgICAgICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgICAgICBvdXQ6Ondhcm4oZm9ybWF0ISgKICAgICAgICAgICAgICAgICAgICAi5peg5rOV5Yib5bu65pel5b+X5paH5Lu2IHt977yIe2V977yJ77yb5pys5qyh5pON5L2c5LiN6JC955uY44CCIiwKICAgICAgICAgICAgICAgICAgICBwYXRoLmRpc3BsYXkoKQogICAgICAgICAgICAgICAgKSk7CiAgICAgICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICAgICAgfQogICAgICAgIH07CiAgICAgICAgbGV0IG11dCBzID0gTG9nU2Vzc2lvbiB7CiAgICAgICAgICAgIHBhdGgsCiAgICAgICAgICAgIGZpbGUsCiAgICAgICAgICAgIHN0YXJ0ZWQ6IEluc3RhbnQ6Om5vdygpLAogICAgICAgICAgICByYzogTm9uZSwKICAgICAgICAgICAgY2xvc2VkOiBmYWxzZSwKICAgICAgICB9OwogICAgICAgIHMud3JpdGVfaGVhZGVyKGNvbW1hbmQsIGN0eCwgbmF0aXZlX2NtZCwgJm5vdyk7CiAgICAgICAgU29tZShzKQogICAgfQoKICAgIC8vLyDml6Xlv5fmlofku7bot6/lvoQKICAgIHB1YiBmbiBwYXRoKCZzZWxmKSAtPiAmUGF0aCB7CiAgICAgICAgJnNlbGYucGF0aAogICAgfQoKICAgIC8vLyDov73liqDkuIDmrrXovpPlh7rvvIjoh6rliqjljrvmjokgQU5TSSDkuI4gYFxyYO+8iQogICAgcHViIGZuIGFwcGVuZCgmbXV0IHNlbGYsIHRleHQ6ICZzdHIpIHsKICAgICAgICBpZiB0ZXh0LmlzX2VtcHR5KCkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGxldCBjbGVhbmVkID0gY2xlYW5fbG9nKHRleHQpOwogICAgICAgIGxldCBfID0gc2VsZi5maWxlLndyaXRlX2FsbChjbGVhbmVkLmFzX2J5dGVzKCkpOwogICAgICAgIGxldCBfID0gc2VsZi5maWxlLmZsdXNoKCk7CiAgICB9CgogICAgLy8vIOi/veWKoOWOn+Wni+Wtl+iKgu+8iFBUWSDlrp7ml7bovpPlh7rnlKjvvIkKICAgIHB1YiBmbiBhcHBlbmRfYnl0ZXMoJm11dCBzZWxmLCBieXRlczogJlt1OF0pIHsKICAgICAgICBpZiBieXRlcy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBsZXQgdGV4dCA9IFN0cmluZzo6ZnJvbV91dGY4X2xvc3N5KGJ5dGVzKTsKICAgICAgICBzZWxmLmFwcGVuZCgmdGV4dCk7CiAgICB9CgogICAgLy8vIOiusOW9leWQjuerr+mAgOWHuueggQogICAgcHViIGZuIG5vdGVfcmMoJm11dCBzZWxmLCByYzogaTMyKSB7CiAgICAgICAgc2VsZi5yYyA9IFNvbWUocmMpOwogICAgfQoKICAgIC8vLyDlhpnmlLblsL7vvIjluYLnrYnvvIkKICAgIHB1YiBmbiBmaW5pc2gobXV0IHNlbGYpIHsKICAgICAgICBzZWxmLmNsb3NlKCk7CiAgICB9CgogICAgZm4gd3JpdGVfaGVhZGVyKCZtdXQgc2VsZiwgY29tbWFuZDogJnN0ciwgY3R4OiAmQ3R4LCBuYXRpdmVfY21kOiAmc3RyLCBub3c6ICZMb2NhbFRpbWUpIHsKICAgICAgICBsZXQgdWlkID0gdW5zYWZlIHsgbGliYzo6Z2V0ZXVpZCgpIH07CiAgICAgICAgbGV0IHVzZXIgPSB1bnNhZmUgeyBsaWJjOjpnZXRwd3VpZCh1aWQpIH07CiAgICAgICAgbGV0IHVzZXJfbmFtZSA9IGlmIHVzZXIuaXNfbnVsbCgpIHsKICAgICAgICAgICAgZm9ybWF0ISgidWlkPXt1aWR9IikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAvLyBTQUZFVFk6IGdldHB3dWlkIOi/lOWbnueahOmdmeaAgee7k+aehOWcqOacieaViOacn+WGheWPquivuwogICAgICAgICAgICBsZXQgbmFtZSA9IHVuc2FmZSB7IHN0ZDo6ZmZpOjpDU3RyOjpmcm9tX3B0cigoKnVzZXIpLnB3X25hbWUpIH07CiAgICAgICAgICAgIGZvcm1hdCEoInt9ICh1aWQ9e3VpZH0pIiwgbmFtZS50b19zdHJpbmdfbG9zc3koKSkKICAgICAgICB9OwogICAgICAgIGxldCBoZWFkZXIgPSBmb3JtYXQhKAogICAgICAgICAgICAiIyBscG0tcnMge30g5pON5L2c5pel5b+XXG5cCiAgICAgICAgICAgICAjIOWRveS7pDoge2NvbW1hbmR9XG5cCiAgICAgICAgICAgICAjIOetieS7t+WOn+eUn+WRveS7pDoge25hdGl2ZV9jbWR9XG5cCiAgICAgICAgICAgICAjIOWQjuerrzoge31cblwKICAgICAgICAgICAgICMg57O757ufOiB7fSAoe30pXG5cCiAgICAgICAgICAgICAjIOaooeWeizoge31cblwKICAgICAgICAgICAgICMg5byA5aeL5pe26Ze0OiB7fVxuXAogICAgICAgICAgICAgIyDov5DooYznlKjmiLc6IHt1c2VyX25hbWV9XG5cCiAgICAgICAgICAgICAjIOaXpeW/l+aWh+S7tjoge31cblwKICAgICAgICAgICAgIHt9XG4iLAogICAgICAgICAgICBjcmF0ZTo6dmVyc2lvbigpLAogICAgICAgICAgICBjdHguYmFja2VuZC5uYW1lKCksCiAgICAgICAgICAgIGN0eC5wcm9maWxlLmRpc3BsYXlfbmFtZSgpLAogICAgICAgICAgICBjdHgucHJvZmlsZS5kaXN0cm9faWQsCiAgICAgICAgICAgIGN0eC5tb2RlbCgpLm5hbWUoKSwKICAgICAgICAgICAgbm93LnN0YW1wKCksCiAgICAgICAgICAgIHNlbGYucGF0aC5kaXNwbGF5KCksCiAgICAgICAgICAgIFNFUEFSQVRPUiwKICAgICAgICApOwogICAgICAgIGxldCBfID0gc2VsZi5maWxlLndyaXRlX2FsbChoZWFkZXIuYXNfYnl0ZXMoKSk7CiAgICAgICAgbGV0IF8gPSBzZWxmLmZpbGUuZmx1c2goKTsKICAgIH0KCiAgICBmbiBjbG9zZSgmbXV0IHNlbGYpIHsKICAgICAgICBpZiBzZWxmLmNsb3NlZCB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgc2VsZi5jbG9zZWQgPSB0cnVlOwogICAgICAgIGxldCBlbGFwc2VkID0gc2VsZi5zdGFydGVkLmVsYXBzZWQoKS5hc19zZWNzX2Y2NCgpOwogICAgICAgIGxldCBmb290ZXIgPSBmb3JtYXQhKAogICAgICAgICAgICAie1NFUEFSQVRPUn1cblwKICAgICAgICAgICAgICMg57uT5p2f5pe26Ze0OiB7fVxuXAogICAgICAgICAgICAgIyDpgIDlh7rnoIE6IHt9XG5cCiAgICAgICAgICAgICAjIOiAl+aXtjoge2VsYXBzZWQ6LjJ9IOenklxuIiwKICAgICAgICAgICAgbG9jYWxfbm93KCkuc3RhbXAoKSwKICAgICAgICAgICAgc2VsZi5yYwogICAgICAgICAgICAgICAgLm1hcCh8Y3wgYy50b19zdHJpbmcoKSkKICAgICAgICAgICAgICAgIC51bndyYXBfb3JfZWxzZSh8fCAi5pyq6K6w5b2VIi50b19zdHJpbmcoKSksCiAgICAgICAgKTsKICAgICAgICBsZXQgXyA9IHNlbGYuZmlsZS53cml0ZV9hbGwoZm9vdGVyLmFzX2J5dGVzKCkpOwogICAgICAgIGxldCBfID0gc2VsZi5maWxlLmZsdXNoKCk7CiAgICB9Cn0KCmltcGwgRHJvcCBmb3IgTG9nU2Vzc2lvbiB7CiAgICBmbiBkcm9wKCZtdXQgc2VsZikgewogICAgICAgIHNlbGYuY2xvc2UoKTsKICAgIH0KfQoKLy8vIOWIhumalOe6vwpjb25zdCBTRVBBUkFUT1I6ICZzdHIgPSAiLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIjsKCi8vLyDnoa7kv53ml6Xlv5fnm67lvZXlrZjlnKjvvIgwNzAw77ya5pel5b+X5Y+q5pyJIHJvb3Qg6IO955yL77yJCmZuIGVuc3VyZV9kaXIoZGlyOiAmUGF0aCkgLT4gc3RkOjppbzo6UmVzdWx0PCgpPiB7CiAgICBpZiBkaXIuaXNfZGlyKCkgewogICAgICAgIHJldHVybiBPaygoKSk7CiAgICB9CiAgICBzdGQ6OmZzOjpEaXJCdWlsZGVyOjpuZXcoKQogICAgICAgIC5yZWN1cnNpdmUodHJ1ZSkKICAgICAgICAubW9kZSgwbzcwMCkKICAgICAgICAuY3JlYXRlKGRpcikKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gbG9jYWxfdGltZV9mb3JtYXRzKCkgewogICAgICAgIGxldCB0ID0gTG9jYWxUaW1lIHsKICAgICAgICAgICAgeWVhcjogMjAyNiwKICAgICAgICAgICAgbW9udGg6IDEyLAogICAgICAgICAgICBkYXk6IDE1LAogICAgICAgICAgICBob3VyOiAyMSwKICAgICAgICAgICAgbWluOiA0NSwKICAgICAgICAgICAgc2VjOiAzLAogICAgICAgIH07CiAgICAgICAgYXNzZXJ0X2VxISh0LnN0YW1wKCksICIyMDI2LTEyLTE1IDIxOjQ1OjAzIik7CiAgICAgICAgYXNzZXJ0X2VxISh0LmNvbXBhY3QoKSwgIjIwMjYxMjE1LTIxNDUwMyIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGxvY2FsX25vd19pc19zYW5lKCkgewogICAgICAgIGxldCB0ID0gbG9jYWxfbm93KCk7CiAgICAgICAgYXNzZXJ0ISh0LnllYXIgPj0gMjAyMCwgIuW5tOS7veW8guW4uDoge3Q6P30iKTsKICAgICAgICBhc3NlcnQhKCgxLi49MTIpLmNvbnRhaW5zKCZ0Lm1vbnRoKSk7CiAgICAgICAgYXNzZXJ0ISgoMS4uPTMxKS5jb250YWlucygmdC5kYXkpKTsKICAgICAgICBhc3NlcnQhKHQuaG91ciA8IDI0ICYmIHQubWluIDwgNjAgJiYgdC5zZWMgPCA2MCk7CiAgICB9CgogICAgLy8vIOa2ieWPiiBgTFBNX0xPR19ESVJgIOeahOa1i+ivleW/hemhu+S4suihjCDigJTigJQg546v5aKD5Y+Y6YeP5piv6L+b56iL5YWo5bGA55qECiAgICBzdGF0aWMgRU5WX0xPQ0s6IHN0ZDo6c3luYzo6TXV0ZXg8KCk+ID0gc3RkOjpzeW5jOjpNdXRleDo6bmV3KCgpKTsKCiAgICAjW3Rlc3RdCiAgICBmbiBsb2dfZGlyX2hvbm91cnNfZW52X292ZXJyaWRlKCkgewogICAgICAgIGxldCBfZ3VhcmQgPSBFTlZfTE9DSy5sb2NrKCkudW53cmFwX29yX2Vsc2UofGV8IGUuaW50b19pbm5lcigpKTsKICAgICAgICAvLyDmtYvor5Xnjq/looPkuIvnlKjkuLTml7bnm67lvZXvvIzpgb/lhY3msaHmn5PnnJ/lrp4gL3Zhci9scG0vbG9nCiAgICAgICAgbGV0IGRpciA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oImxwbS1sb2ctdGVzdCIpOwogICAgICAgIHN0ZDo6ZW52OjpzZXRfdmFyKCJMUE1fTE9HX0RJUiIsICZkaXIpOwogICAgICAgIGFzc2VydF9lcSEobG9nX2RpcigpLCBkaXIpOwogICAgICAgIHN0ZDo6ZW52OjpyZW1vdmVfdmFyKCJMUE1fTE9HX0RJUiIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNlc3Npb25fd3JpdGVzX2hlYWRlcl9hbmRfZm9vdGVyKCkgewogICAgICAgIGxldCBfZ3VhcmQgPSBFTlZfTE9DSy5sb2NrKCkudW53cmFwX29yX2Vsc2UofGV8IGUuaW50b19pbm5lcigpKTsKICAgICAgICBsZXQgZGlyID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJscG0tbG9nLXRlc3Qte30iLCBzdGQ6OnByb2Nlc3M6OmlkKCkpKTsKICAgICAgICBzdGQ6OmVudjo6c2V0X3ZhcigiTFBNX0xPR19ESVIiLCAmZGlyKTsKICAgICAgICBsZXQgY3R4ID0gQ3R4Ojpmb3JfdGVzdCgKICAgICAgICAgICAgY3JhdGU6OmRldGVjdDo6QmFja2VuZEtpbmQ6Olp5cHBlciwKICAgICAgICAgICAgY3JhdGU6OmRldGVjdDo6TW9kZWw6OkZpeGVkLAogICAgICAgICk7CiAgICAgICAgbGV0IHNlc3Npb24gPSBMb2dTZXNzaW9uOjpzdGFydCgidW5pdC10ZXN0IiwgJmN0eCwgInp5cHBlciB1cCIpLmV4cGVjdCgi5pel5b+X5Lya6K+d5bqU5Y+v5Yib5bu6Iik7CiAgICAgICAgbGV0IG11dCBzZXNzaW9uID0gc2Vzc2lvbjsKICAgICAgICBzZXNzaW9uLmFwcGVuZCgiaGVsbG8gXHgxYlszMW13b3JsZFx4MWJbMG1cclxuIik7CiAgICAgICAgc2Vzc2lvbi5ub3RlX3JjKDApOwogICAgICAgIGxldCBwYXRoID0gc2Vzc2lvbi5wYXRoKCkudG9fcGF0aF9idWYoKTsKICAgICAgICBzZXNzaW9uLmZpbmlzaCgpOwoKICAgICAgICBsZXQgdGV4dCA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKCZwYXRoKS5leHBlY3QoIuaXpeW/l+W6lOWPr+ivuyIpOwogICAgICAgIGFzc2VydCEodGV4dC5jb250YWlucygiIyDlkb3ku6Q6IHVuaXQtdGVzdCIpKTsKICAgICAgICBhc3NlcnQhKHRleHQuY29udGFpbnMoInp5cHBlciB1cCIpKTsKICAgICAgICBhc3NlcnQhKHRleHQuY29udGFpbnMoImhlbGxvIHdvcmxkIikpOwogICAgICAgIGFzc2VydCEoIXRleHQuY29udGFpbnMoJ1x4MWInKSwgIkFOU0kg6L2s5LmJ5bqU6KKr5Yml5o6JIik7CiAgICAgICAgYXNzZXJ0ISh0ZXh0LmNvbnRhaW5zKCIjIOmAgOWHuueggTogMCIpKTsKCiAgICAgICAgbGV0IF8gPSBzdGQ6OmZzOjpyZW1vdmVfZGlyX2FsbCgmZGlyKTsKICAgICAgICBzdGQ6OmVudjo6cmVtb3ZlX3ZhcigiTFBNX0xPR19ESVIiKTsKICAgIH0KfQo=
+//! 操作日志（§2.1 动词执行留痕）
+//!
+//! 落盘位置：`/var/lpm/log/`（可用 `LPM_LOG_DIR` 覆盖，便于开发与自测）。
+//! 文件名：`<命令>-<YYYYmmdd-HHMMSS>.log`。
+//!
+//! 约定：
+//! - 日志是**留痕**，不是控制通道：写不进去只降级提示，绝不影响操作本身；
+//! - 目录不可写（例如非 root）→ 本次操作不落盘，并在终端明确告知；
+//! - 日志正文去掉 ANSI 转义与 `\r`，保证可读、可 grep；
+//! - 头部记录命令 / 等价原生命令 / 后端 / 系统 / 模型 / 时间 / 运行用户，
+//!   尾部记录退出码与耗时 —— 一份日志能独立还原「当时发生了什么」。
+
+use crate::ctx::Ctx;
+use crate::exec::clean_log;
+use crate::out;
+use std::fs::{File, OpenOptions};
+use std::io::Write;
+use std::os::unix::fs::{DirBuilderExt, OpenOptionsExt};
+use std::path::{Path, PathBuf};
+use std::time::{Instant, SystemTime, UNIX_EPOCH};
+
+/// 默认日志目录
+pub const LOG_DIR_DEFAULT: &str = "/var/lpm/log";
+
+/// 日志目录（`LPM_LOG_DIR` 可覆盖）
+pub fn log_dir() -> PathBuf {
+    match std::env::var_os("LPM_LOG_DIR") {
+        Some(v) if !v.is_empty() => PathBuf::from(v),
+        _ => PathBuf::from(LOG_DIR_DEFAULT),
+    }
+}
+
+/// 本地时间（精度到秒）
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct LocalTime {
+    pub year: i32,
+    pub month: u32,
+    pub day: u32,
+    pub hour: u32,
+    pub min: u32,
+    pub sec: u32,
+}
+
+/// 取当前本地时间
+pub fn local_now() -> LocalTime {
+    let secs = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_secs() as libc::time_t)
+        .unwrap_or(0);
+    let mut tm: libc::tm = unsafe { std::mem::zeroed() };
+    // SAFETY: tm 是有效的输出缓冲，localtime_r 是线程安全的
+    let ok = unsafe { !libc::localtime_r(&secs, &mut tm).is_null() };
+    if !ok {
+        return LocalTime {
+            year: 1970,
+            month: 1,
+            day: 1,
+            hour: 0,
+            min: 0,
+            sec: 0,
+        };
+    }
+    LocalTime {
+        year: tm.tm_year as i32 + 1900,
+        month: tm.tm_mon as u32 + 1,
+        day: tm.tm_mday as u32,
+        hour: tm.tm_hour as u32,
+        min: tm.tm_min as u32,
+        sec: tm.tm_sec as u32,
+    }
+}
+
+impl LocalTime {
+    /// `2026-12-15 21:45:03`
+    pub fn stamp(&self) -> String {
+        format!(
+            "{:04}-{:02}-{:02} {:02}:{:02}:{:02}",
+            self.year, self.month, self.day, self.hour, self.min, self.sec
+        )
+    }
+
+    /// `20261215-214503`
+    pub fn compact(&self) -> String {
+        format!(
+            "{:04}{:02}{:02}-{:02}{:02}{:02}",
+            self.year, self.month, self.day, self.hour, self.min, self.sec
+        )
+    }
+}
+
+/// 一次操作的日志会话
+pub struct LogSession {
+    path: PathBuf,
+    file: File,
+    started: Instant,
+    rc: Option<i32>,
+    closed: bool,
+}
+
+impl LogSession {
+    /// 开启一次日志会话
+    ///
+    /// 目录不可写 / 文件打不开时返回 `None`（调用方负责降级提示）。
+    pub fn start(command: &str, ctx: &Ctx, native_cmd: &str) -> Option<LogSession> {
+        let dir = log_dir();
+        if let Err(e) = ensure_dir(&dir) {
+            out::warn(format!(
+                "无法准备日志目录 {}（{e}）；本次操作不落盘。",
+                dir.display()
+            ));
+            return None;
+        }
+        let now = local_now();
+        let base = format!("{command}-{}", now.compact());
+        let mut path = dir.join(format!("{base}.log"));
+        let mut n = 1;
+        while path.exists() && n <= 100 {
+            path = dir.join(format!("{base}.{n}.log"));
+            n += 1;
+        }
+        let file = match OpenOptions::new()
+            .create_new(true)
+            .write(true)
+            .mode(0o600)
+            .open(&path)
+        {
+            Ok(f) => f,
+            Err(e) => {
+                out::warn(format!(
+                    "无法创建日志文件 {}（{e}）；本次操作不落盘。",
+                    path.display()
+                ));
+                return None;
+            }
+        };
+        let mut s = LogSession {
+            path,
+            file,
+            started: Instant::now(),
+            rc: None,
+            closed: false,
+        };
+        s.write_header(command, ctx, native_cmd, &now);
+        Some(s)
+    }
+
+    /// 日志文件路径
+    pub fn path(&self) -> &Path {
+        &self.path
+    }
+
+    /// 追加一段输出（自动去掉 ANSI 与 `\r`）
+    pub fn append(&mut self, text: &str) {
+        if text.is_empty() {
+            return;
+        }
+        let cleaned = clean_log(text);
+        let _ = self.file.write_all(cleaned.as_bytes());
+        let _ = self.file.flush();
+    }
+
+    /// 追加原始字节（PTY 实时输出用）
+    pub fn append_bytes(&mut self, bytes: &[u8]) {
+        if bytes.is_empty() {
+            return;
+        }
+        let text = String::from_utf8_lossy(bytes);
+        self.append(&text);
+    }
+
+    /// 记录后端退出码
+    pub fn note_rc(&mut self, rc: i32) {
+        self.rc = Some(rc);
+    }
+
+    /// 写收尾（幂等）
+    pub fn finish(mut self) {
+        self.close();
+    }
+
+    fn write_header(&mut self, command: &str, ctx: &Ctx, native_cmd: &str, now: &LocalTime) {
+        let uid = unsafe { libc::geteuid() };
+        let user = unsafe { libc::getpwuid(uid) };
+        let user_name = if user.is_null() {
+            format!("uid={uid}")
+        } else {
+            // SAFETY: getpwuid 返回的静态结构在有效期内只读
+            let name = unsafe { std::ffi::CStr::from_ptr((*user).pw_name) };
+            format!("{} (uid={uid})", name.to_string_lossy())
+        };
+        let header = format!(
+            "# lpm-rs {} 操作日志\n\
+             # 命令: {command}\n\
+             # 等价原生命令: {native_cmd}\n\
+             # 后端: {}\n\
+             # 系统: {} ({})\n\
+             # 模型: {}\n\
+             # 开始时间: {}\n\
+             # 运行用户: {user_name}\n\
+             # 日志文件: {}\n\
+             {}\n",
+            crate::version(),
+            ctx.backend.name(),
+            ctx.profile.display_name(),
+            ctx.profile.distro_id,
+            ctx.model().name(),
+            now.stamp(),
+            self.path.display(),
+            SEPARATOR,
+        );
+        let _ = self.file.write_all(header.as_bytes());
+        let _ = self.file.flush();
+    }
+
+    fn close(&mut self) {
+        if self.closed {
+            return;
+        }
+        self.closed = true;
+        let elapsed = self.started.elapsed().as_secs_f64();
+        let footer = format!(
+            "{SEPARATOR}\n\
+             # 结束时间: {}\n\
+             # 退出码: {}\n\
+             # 耗时: {elapsed:.2} 秒\n",
+            local_now().stamp(),
+            self.rc
+                .map(|c| c.to_string())
+                .unwrap_or_else(|| "未记录".to_string()),
+        );
+        let _ = self.file.write_all(footer.as_bytes());
+        let _ = self.file.flush();
+    }
+}
+
+impl Drop for LogSession {
+    fn drop(&mut self) {
+        self.close();
+    }
+}
+
+/// 分隔线
+const SEPARATOR: &str = "------------------------------------------------------------";
+
+/// 确保日志目录存在（0700：日志只有 root 能看）
+fn ensure_dir(dir: &Path) -> std::io::Result<()> {
+    if dir.is_dir() {
+        return Ok(());
+    }
+    std::fs::DirBuilder::new()
+        .recursive(true)
+        .mode(0o700)
+        .create(dir)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn local_time_formats() {
+        let t = LocalTime {
+            year: 2026,
+            month: 12,
+            day: 15,
+            hour: 21,
+            min: 45,
+            sec: 3,
+        };
+        assert_eq!(t.stamp(), "2026-12-15 21:45:03");
+        assert_eq!(t.compact(), "20261215-214503");
+    }
+
+    #[test]
+    fn local_now_is_sane() {
+        let t = local_now();
+        assert!(t.year >= 2020, "年份异常: {t:?}");
+        assert!((1..=12).contains(&t.month));
+        assert!((1..=31).contains(&t.day));
+        assert!(t.hour < 24 && t.min < 60 && t.sec < 60);
+    }
+
+    /// 涉及 `LPM_LOG_DIR` 的测试必须串行 —— 环境变量是进程全局的
+    static ENV_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
+
+    #[test]
+    fn log_dir_honours_env_override() {
+        let _guard = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        // 测试环境下用临时目录，避免污染真实 /var/lpm/log
+        let dir = std::env::temp_dir().join("lpm-log-test");
+        std::env::set_var("LPM_LOG_DIR", &dir);
+        assert_eq!(log_dir(), dir);
+        std::env::remove_var("LPM_LOG_DIR");
+    }
+
+    #[test]
+    fn session_writes_header_and_footer() {
+        let _guard = ENV_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        let dir = std::env::temp_dir().join(format!("lpm-log-test-{}", std::process::id()));
+        std::env::set_var("LPM_LOG_DIR", &dir);
+        let ctx = Ctx::for_test(
+            crate::detect::BackendKind::Zypper,
+            crate::detect::Model::Fixed,
+        );
+        let session = LogSession::start("unit-test", &ctx, "zypper up").expect("日志会话应可创建");
+        let mut session = session;
+        session.append("hello \x1b[31mworld\x1b[0m\r\n");
+        session.note_rc(0);
+        let path = session.path().to_path_buf();
+        session.finish();
+
+        let text = std::fs::read_to_string(&path).expect("日志应可读");
+        assert!(text.contains("# 命令: unit-test"));
+        assert!(text.contains("zypper up"));
+        assert!(text.contains("hello world"));
+        assert!(!text.contains('\x1b'), "ANSI 转义应被剥掉");
+        assert!(text.contains("# 退出码: 0"));
+
+        let _ = std::fs::remove_dir_all(&dir);
+        std::env::remove_var("LPM_LOG_DIR");
+    }
+}

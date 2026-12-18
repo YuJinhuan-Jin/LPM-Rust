@@ -1,1 +1,36 @@
-Ly8hIOaehOW7uuacn+eOr+Wig+azqOWFpQovLyEKLy8hIOaJk+WMheiEmuacrOWcqCBgY2FyZ28gYnVpbGRgIOWJjeiuvue9ruS4i+mdouWHoOS4quWPmOmHj++8jOi/memHjOaKiuWug+S7rOWPmOaIkAovLyEg57yW6K+R5pyf5bi46YeP77yIYGNhcmdvOnJ1c3RjLWVudmDvvInvvIzlubblo7DmmI4gYHJlcnVuLWlmLWVudi1jaGFuZ2VkYO+8jAovLyEg5L+d6K+B5Y+Y6YeP5LiA5Y+Y5bCx6YeN5paw57yW6K+R77yI5ZCm5YiZIGBvcHRpb25fZW52IWAg5Lya6K+75Yiw5pen5YC877yJ44CCCi8vIQovLyEgfCDlj5jph48gfCDkvZznlKggfCDmnKznm67lvZXpu5jorqTlgLwgfAovLyEgfC0tLXwtLS18LS0tfAovLyEgfCBgTFBNX0JVSUxEX0NPTU1JVGAgfCDnn63lk4jluIzvvIjmnoTlu7rmoIfor4bvvIkgfCDml6DvvIjmnKrms6jlhaXml7bmmL7npLogYHVua25vd25g77yJIHwKLy8hIHwgYExQTV9WRVJTSU9OX1BSRUZJWGAgfCDniYjmnKzliY3nvIAgfCBgcmMtYCB8Ci8vISB8IGBMUE1fVkVSU0lPTl9TVFlMRWAgfCDniYjmnKzlsZXnpLrlvaLmgIEgfCBgc2VtdmVyYO+8iOWujOaVtOaYvuekuiBgMC4xLjBg77yJIHwKLy8hIHwgYExQTV9QQUNLQUdFX05BTUVgIHwg5YyF5ZCNIHwgYGxwbS1ycy1yY2AgfAovLyEgfCBgTFBNX0xJQl9ESVJfREVGQVVMVGAgfCDmqKHlnZflronoo4Xnm67lvZUgfCBgL3Vzci9saWIvbHBtLXJzLXJjYCB8CgovLy8g5pys55uu5b2V77yIUkMgLyDlvIDlj5HniYjvvInnmoTpu5jorqTlgLwKY29uc3QgREVGQVVMVFM6IFsoJnN0ciwgJnN0cik7IDRdID0gWwogICAgKCJMUE1fVkVSU0lPTl9QUkVGSVgiLCAicmMtIiksCiAgICAoIkxQTV9WRVJTSU9OX1NUWUxFIiwgInNlbXZlciIpLAogICAgKCJMUE1fUEFDS0FHRV9OQU1FIiwgImxwbS1ycy1yYyIpLAogICAgKCJMUE1fTElCX0RJUl9ERUZBVUxUIiwgIi91c3IvbGliL2xwbS1ycy1yYyIpLApdOwoKZm4gbWFpbigpIHsKICAgIGZvciAoa2V5LCBkZWZhdWx0KSBpbiBERUZBVUxUUyB7CiAgICAgICAgcHJpbnRsbiEoImNhcmdvOnJlcnVuLWlmLWVudi1jaGFuZ2VkPXtrZXl9Iik7CiAgICAgICAgbGV0IHZhbHVlID0gc3RkOjplbnY6OnZhcihrZXkpLnVud3JhcF9vcl9lbHNlKHxffCBkZWZhdWx0LnRvX3N0cmluZygpKTsKICAgICAgICAvLyDnqbrlgLzkuZ/opoHms6jlhaXvvIjmraPlvI/niYjnmoTliY3nvIDlsLHmmK/nqbrkuLLvvIkKICAgICAgICBwcmludGxuISgiY2FyZ286cnVzdGMtZW52PXtrZXl9PXt2YWx1ZX0iKTsKICAgIH0KICAgIHByaW50bG4hKCJjYXJnbzpyZXJ1bi1pZi1lbnYtY2hhbmdlZD1MUE1fQlVJTERfQ09NTUlUIik7CiAgICBpZiBsZXQgT2sodikgPSBzdGQ6OmVudjo6dmFyKCJMUE1fQlVJTERfQ09NTUlUIikgewogICAgICAgIGlmICF2LmlzX2VtcHR5KCkgewogICAgICAgICAgICBwcmludGxuISgiY2FyZ286cnVzdGMtZW52PUxQTV9CVUlMRF9DT01NSVQ9e3Z9Iik7CiAgICAgICAgfQogICAgfQp9Cg==
+//! 构建期环境注入
+//!
+//! 打包脚本在 `cargo build` 前设置下面几个变量，这里把它们变成
+//! 编译期常量（`cargo:rustc-env`），并声明 `rerun-if-env-changed`，
+//! 保证变量一变就重新编译（否则 `option_env!` 会读到旧值）。
+//!
+//! | 变量 | 作用 | 本目录默认值 |
+//! |---|---|---|
+//! | `LPM_BUILD_COMMIT` | 短哈希（构建标识） | 无（未注入时显示 `unknown`） |
+//! | `LPM_VERSION_PREFIX` | 版本前缀 | `rc-` |
+//! | `LPM_VERSION_STYLE` | 版本展示形态 | `semver`（完整显示 `0.1.0`） |
+//! | `LPM_PACKAGE_NAME` | 包名 | `lpm-rs-rc` |
+//! | `LPM_LIB_DIR_DEFAULT` | 模块安装目录 | `/usr/lib/lpm-rs-rc` |
+
+/// 本目录（RC / 开发版）的默认值
+const DEFAULTS: [(&str, &str); 4] = [
+    ("LPM_VERSION_PREFIX", "rc-"),
+    ("LPM_VERSION_STYLE", "semver"),
+    ("LPM_PACKAGE_NAME", "lpm-rs-rc"),
+    ("LPM_LIB_DIR_DEFAULT", "/usr/lib/lpm-rs-rc"),
+];
+
+fn main() {
+    for (key, default) in DEFAULTS {
+        println!("cargo:rerun-if-env-changed={key}");
+        let value = std::env::var(key).unwrap_or_else(|_| default.to_string());
+        // 空值也要注入（正式版的前缀就是空串）
+        println!("cargo:rustc-env={key}={value}");
+    }
+    println!("cargo:rerun-if-env-changed=LPM_BUILD_COMMIT");
+    if let Ok(v) = std::env::var("LPM_BUILD_COMMIT") {
+        if !v.is_empty() {
+            println!("cargo:rustc-env=LPM_BUILD_COMMIT={v}");
+        }
+    }
+}

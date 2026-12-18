@@ -1,1 +1,83 @@
-Ly8hIGBscG0tbWFuaWZlc3Rg77ya5omr5o+P5qih5Z2X55uu5b2V77yM55Sf5oiQIMKnNy40IOaWh+S7tuaBouWkjeeUqOeahOeJiOacrOa4heWNlQovLyEKLy8hIGBgYHRleHQKLy8hIGxwbS1tYW5pZmVzdCA85qih5Z2X55uu5b2VPiBbLS1vdXRwdXQgPOa4heWNleaWh+S7tj5dCi8vISBgYGAKLy8hCi8vISDnlJ/miJDmoLzlvI/vvJoKLy8hIGBgYHRleHQKLy8hIHZlcnNpb24gPSAiMjYuMSIKLy8hIGFyY2ggPSAieDg2XzY0LWdudSIKLy8hIGZpbGUgPSAibHBtLWluc3RhbGwgM2YyYS4uLiAxMjM0NSIKLy8hIGBgYAoKdXNlIGxwbV9jb3JlOjptYW5pZmVzdDsKdXNlIGxwbV9jb3JlOjpzaGEyNTY6OnNoYTI1Nl9maWxlOwp1c2Ugc3RkOjpwYXRoOjpQYXRoQnVmOwoKZm4gbWFpbigpIHsKICAgIGxldCBhcmd2OiBWZWM8U3RyaW5nPiA9IHN0ZDo6ZW52OjphcmdzKCkuc2tpcCgxKS5jb2xsZWN0KCk7CiAgICBsZXQgbXV0IGRpcjogT3B0aW9uPFBhdGhCdWY+ID0gTm9uZTsKICAgIGxldCBtdXQgb3V0cHV0OiBPcHRpb248UGF0aEJ1Zj4gPSBOb25lOwogICAgbGV0IG11dCBpID0gMDsKICAgIHdoaWxlIGkgPCBhcmd2LmxlbigpIHsKICAgICAgICBtYXRjaCBhcmd2W2ldLmFzX3N0cigpIHsKICAgICAgICAgICAgIi0tb3V0cHV0IiB8ICItbyIgPT4gewogICAgICAgICAgICAgICAgb3V0cHV0ID0gYXJndi5nZXQoaSArIDEpLm1hcChQYXRoQnVmOjpmcm9tKTsKICAgICAgICAgICAgICAgIGkgKz0gMjsKICAgICAgICAgICAgfQogICAgICAgICAgICAiLWgiIHwgIi0taGVscCIgPT4gewogICAgICAgICAgICAgICAgcHJpbnRsbiEoIueUqOazlTogbHBtLW1hbmlmZXN0IDzmqKHlnZfnm67lvZU+IFstLW91dHB1dCA85riF5Y2V5paH5Lu2Pl0iKTsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgICAgICBvdGhlciA9PiB7CiAgICAgICAgICAgICAgICBkaXIgPSBTb21lKFBhdGhCdWY6OmZyb20ob3RoZXIpKTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBsZXQgU29tZShkaXIpID0gZGlyIGVsc2UgewogICAgICAgIGVwcmludGxuISgi55So5rOVOiBscG0tbWFuaWZlc3QgPOaooeWdl+ebruW9lT4gWy0tb3V0cHV0IDzmuIXljZXmlofku7Y+XSIpOwogICAgICAgIHN0ZDo6cHJvY2Vzczo6ZXhpdCgyKTsKICAgIH07CgogICAgbGV0IG5hbWVzOiBWZWM8U3RyaW5nPiA9IG1hbmlmZXN0OjpDT1JFX01PRFVMRVMKICAgICAgICAuaXRlcigpCiAgICAgICAgLm1hcCh8c3wgcy50b19zdHJpbmcoKSkKICAgICAgICAuY29sbGVjdCgpOwoKICAgIGxldCBtdXQgb3V0ID0gU3RyaW5nOjpuZXcoKTsKICAgIG91dC5wdXNoX3N0cigmZm9ybWF0ISgidmVyc2lvbiA9IFwie31cIlxuIiwgbHBtX2NvcmU6OnZlcnNpb24oKSkpOwogICAgb3V0LnB1c2hfc3RyKCZmb3JtYXQhKCJhcmNoID0gXCJ7fVwiXG4iLCBscG1fY29yZTo6bWFuaWZlc3Q6OmFyY2hfbmFtZSgpKSk7CiAgICBsZXQgbXV0IG1pc3NpbmcgPSAwOwogICAgZm9yIG5hbWUgaW4gJm5hbWVzIHsKICAgICAgICBsZXQgcGF0aCA9IGRpci5qb2luKG5hbWUpOwogICAgICAgIGlmICFwYXRoLmlzX2ZpbGUoKSB7CiAgICAgICAgICAgIGVwcmludGxuISgi6Lez6L+H77yI5LiN5a2Y5Zyo77yJOiB7bmFtZX0iKTsKICAgICAgICAgICAgbWlzc2luZyArPSAxOwogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgbWF0Y2ggc2hhMjU2X2ZpbGUoJnBhdGgpIHsKICAgICAgICAgICAgT2soc2hhKSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgc2l6ZSA9IHN0ZDo6ZnM6Om1ldGFkYXRhKCZwYXRoKS5tYXAofG18IG0ubGVuKCkpLnVud3JhcF9vcigwKTsKICAgICAgICAgICAgICAgIG91dC5wdXNoX3N0cigmZm9ybWF0ISgiZmlsZSA9IFwie25hbWV9IHtzaGF9IHtzaXplfVwiXG4iKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgRXJyKGUpID0+IGVwcmludGxuISgi6Lez6L+H77yI6K+75Y+W5aSx6LSl77yJOiB7bmFtZX06IHtlfSIpLAogICAgICAgIH0KICAgIH0KCiAgICBtYXRjaCBvdXRwdXQgewogICAgICAgIFNvbWUocCkgPT4gewogICAgICAgICAgICBpZiBsZXQgRXJyKGUpID0gc3RkOjpmczo6d3JpdGUoJnAsICZvdXQpIHsKICAgICAgICAgICAgICAgIGVwcmludGxuISgi5YaZ5YWlIHt9IOWksei0pToge2V9IiwgcC5kaXNwbGF5KCkpOwogICAgICAgICAgICAgICAgc3RkOjpwcm9jZXNzOjpleGl0KDEpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHByaW50bG4hKCLlt7LnlJ/miJDmuIXljZU6IHt9IiwgcC5kaXNwbGF5KCkpOwogICAgICAgIH0KICAgICAgICBOb25lID0+IHByaW50ISgie291dH0iKSwKICAgIH0KICAgIGlmIG1pc3NpbmcgPiAwIHsKICAgICAgICBlcHJpbnRsbiEoIuaPkOekujoge21pc3Npbmd9IOS4quaooeWdl+e8uuWkse+8jOa4heWNlemHjOayoeacieWug+S7rOeahOadoeebruOAgiIpOwogICAgfQp9Cg==
+//! `lpm-manifest`：扫描模块目录，生成 §7.4 文件恢复用的版本清单
+//!
+//! ```text
+//! lpm-manifest <模块目录> [--output <清单文件>]
+//! ```
+//!
+//! 生成格式：
+//! ```text
+//! version = "26.1"
+//! arch = "x86_64-gnu"
+//! file = "lpm-install 3f2a... 12345"
+//! ```
+
+use lpm_core::manifest;
+use lpm_core::sha256::sha256_file;
+use std::path::PathBuf;
+
+fn main() {
+    let argv: Vec<String> = std::env::args().skip(1).collect();
+    let mut dir: Option<PathBuf> = None;
+    let mut output: Option<PathBuf> = None;
+    let mut i = 0;
+    while i < argv.len() {
+        match argv[i].as_str() {
+            "--output" | "-o" => {
+                output = argv.get(i + 1).map(PathBuf::from);
+                i += 2;
+            }
+            "-h" | "--help" => {
+                println!("用法: lpm-manifest <模块目录> [--output <清单文件>]");
+                return;
+            }
+            other => {
+                dir = Some(PathBuf::from(other));
+                i += 1;
+            }
+        }
+    }
+
+    let Some(dir) = dir else {
+        eprintln!("用法: lpm-manifest <模块目录> [--output <清单文件>]");
+        std::process::exit(2);
+    };
+
+    let names: Vec<String> = manifest::CORE_MODULES
+        .iter()
+        .map(|s| s.to_string())
+        .collect();
+
+    let mut out = String::new();
+    out.push_str(&format!("version = \"{}\"\n", lpm_core::version()));
+    out.push_str(&format!("arch = \"{}\"\n", lpm_core::manifest::arch_name()));
+    let mut missing = 0;
+    for name in &names {
+        let path = dir.join(name);
+        if !path.is_file() {
+            eprintln!("跳过（不存在）: {name}");
+            missing += 1;
+            continue;
+        }
+        match sha256_file(&path) {
+            Ok(sha) => {
+                let size = std::fs::metadata(&path).map(|m| m.len()).unwrap_or(0);
+                out.push_str(&format!("file = \"{name} {sha} {size}\"\n"));
+            }
+            Err(e) => eprintln!("跳过（读取失败）: {name}: {e}"),
+        }
+    }
+
+    match output {
+        Some(p) => {
+            if let Err(e) = std::fs::write(&p, &out) {
+                eprintln!("写入 {} 失败: {e}", p.display());
+                std::process::exit(1);
+            }
+            println!("已生成清单: {}", p.display());
+        }
+        None => print!("{out}"),
+    }
+    if missing > 0 {
+        eprintln!("提示: {missing} 个模块缺失，清单里没有它们的条目。");
+    }
+}

@@ -1,1 +1,20 @@
-W3BhY2thZ2VdCm5hbWUgPSAibHBtLXJzIgpkZXNjcmlwdGlvbiA9ICJscG0tcnPvvJrljIXnrqHnkIblmajnu5/kuIDnv7vor5HlsYLliY3nq6/vvIhSdXN0IOS4u+e6v+WunueOsO+8iSIKdmVyc2lvbi53b3Jrc3BhY2UgPSB0cnVlCmVkaXRpb24ud29ya3NwYWNlID0gdHJ1ZQpydXN0LXZlcnNpb24ud29ya3NwYWNlID0gdHJ1ZQpsaWNlbnNlLndvcmtzcGFjZSA9IHRydWUKYXV0aG9ycy53b3Jrc3BhY2UgPSB0cnVlCnJlcG9zaXRvcnkud29ya3NwYWNlID0gdHJ1ZQoKW1tiaW5dXQpuYW1lID0gImxwbSIKcGF0aCA9ICJzcmMvbWFpbi5ycyIKCltbYmluXV0KbmFtZSA9ICJscG0tcnMiCnBhdGggPSAic3JjL2Jpbi9scG0tcnMucnMiCgpbZGVwZW5kZW5jaWVzXQpscG0tY29yZSA9IHsgd29ya3NwYWNlID0gdHJ1ZSB9Cg==
+[package]
+name = "lpm-rs"
+description = "lpm-rs：包管理器统一翻译层前端（Rust 主线实现）"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "lpm"
+path = "src/main.rs"
+
+[[bin]]
+name = "lpm-rs"
+path = "src/bin/lpm-rs.rs"
+
+[dependencies]
+lpm-core = { workspace = true }

@@ -1,1 +1,288 @@
-Ly8hIMKnNCDor63kuYnnn6npmLXnmoTlpZHnuqbmtYvor5UKLy8hCi8vISDov5nlpZfmtYvor5XmmK/op4TmoLzkuaYgwqc0LjEgLyDCpzQuMiAvIMKnNC4zIOeahOWPr+aJp+ihjOeJiOacrO+8muS7u+S9leS4gOadoeaYoOWwhOiiq+aUueWKqO+8jAovLyEg5rWL6K+V56uL5Yi75aSx6LSl44CCCgp1c2UgY3JhdGU6OmJhY2tlbmQ6OntiYWNrZW5kX2ZvciwgQmFja2VuZCwgUm9sbE9wdHN9Owp1c2UgY3JhdGU6OmN0eDo6Q3R4Owp1c2UgY3JhdGU6OmRldGVjdDo6e0JhY2tlbmRLaW5kLCBNb2RlbH07CgpmbiBwa2dzKG5hbWVzOiAmWyZzdHJdKSAtPiBWZWM8U3RyaW5nPiB7CiAgICBuYW1lcy5pdGVyKCkubWFwKHxzfCBzLnRvX3N0cmluZygpKS5jb2xsZWN0KCkKfQoKZm4geigpIC0+IEJveDxkeW4gQmFja2VuZD4gewogICAgYmFja2VuZF9mb3IoQmFja2VuZEtpbmQ6Olp5cHBlcikKfQoKZm4gcCgpIC0+IEJveDxkeW4gQmFja2VuZD4gewogICAgYmFja2VuZF9mb3IoQmFja2VuZEtpbmQ6OlBhY21hbikKfQoKZm4gY3R4X3ooKSAtPiBDdHggewogICAgQ3R4Ojpmb3JfdGVzdChCYWNrZW5kS2luZDo6WnlwcGVyLCBNb2RlbDo6Rml4ZWQpCn0KCmZuIGN0eF9wKCkgLT4gQ3R4IHsKICAgIEN0eDo6Zm9yX3Rlc3QoQmFja2VuZEtpbmQ6OlBhY21hbiwgTW9kZWw6OlJvbGxpbmcpCn0KCi8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQovLyDCpzQuMSBpbnN0YWxsIC8gcmVtb3ZlIC8gc2VhcmNoIC8gaW5mbwovLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCiNbdGVzdF0KZm4genlwcGVyX2luc3RhbGxfbWFwc190b19pbigpIHsKICAgIGxldCBjdHggPSBjdHhfeigpOwogICAgYXNzZXJ0X2VxISh6KCkuaW5zdGFsbF9hcmdzKCZjdHgsICZwa2dzKCZbInZpbSJdKSksIHZlYyFbImluIiwgInZpbSJdKTsKICAgIGFzc2VydF9lcSEoCiAgICAgICAgeigpLmluc3RhbGxfYXJncygmY3R4LCAmcGtncygmWyJ2aW0iLCAiZ2l0Il0pKSwKICAgICAgICB2ZWMhWyJpbiIsICJ2aW0iLCAiZ2l0Il0KICAgICk7Cn0KCiNbdGVzdF0KZm4genlwcGVyX3JlbW92ZV9mb3JjZXNfbm9fZm9yY2VfcmVzb2x1dGlvbigpIHsKICAgIC8vIMKnNC4x77yaenlwcGVyIHJtIOm7mOiupCBmb3JjZS1yZXNvbHV0aW9uIOS8mui/nuW4puWIoOS+nei1luaWreijgueahOWMhSDihpIg5b+F6aG75by65Yi2IC1SCiAgICBsZXQgY3R4ID0gY3R4X3ooKTsKICAgIGxldCBhcmdzID0geigpLnJlbW92ZV9hcmdzKCZjdHgsICZwa2dzKCZbInZpbSJdKSk7CiAgICBhc3NlcnRfZXEhKGFyZ3MsIHZlYyFbInJtIiwgIi1SIiwgInZpbSJdKTsKICAgIGFzc2VydCEoYXJncy5jb250YWlucygmIi1SIi50b19zdHJpbmcoKSkpOwp9CgojW3Rlc3RdCmZuIHBhY21hbl9yZW1vdmVfbmV2ZXJfdXNlc19yZWN1cnNpdmVfY2xlYW51cCgpIHsKICAgIC8vIMKnNC4x77yacGFjbWFuIOeUqCAtUiDkuI3nlKggLVJz77yI5a2k5YS/5L6d6LWW55WZ57uZ5bCG5p2l55qEIGxwbSBjbGVhbu+8iQogICAgbGV0IGN0eCA9IGN0eF9wKCk7CiAgICBsZXQgYXJncyA9IHAoKS5yZW1vdmVfYXJncygmY3R4LCAmcGtncygmWyJ2aW0iXSkpOwogICAgYXNzZXJ0X2VxIShhcmdzLCB2ZWMhWyItUiIsICJ2aW0iXSk7CiAgICBhc3NlcnQhKCFhcmdzCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5hbnkofGF8IGEuY29udGFpbnMoJ3MnKSAmJiBhLnN0YXJ0c193aXRoKCctJykgJiYgYS5sZW4oKSA+IDEpKTsKfQoKI1t0ZXN0XQpmbiBwYWNtYW5faW5zdGFsbF9tYXBzX3RvX3MoKSB7CiAgICBsZXQgY3R4ID0gY3R4X3AoKTsKICAgIGFzc2VydF9lcSEocCgpLmluc3RhbGxfYXJncygmY3R4LCAmcGtncygmWyJ2aW0iXSkpLCB2ZWMhWyItUyIsICJ2aW0iXSk7Cn0KCiNbdGVzdF0KZm4gc2VhcmNoX2FuZF9pbmZvX21hdHJpeCgpIHsKICAgIGFzc2VydF9lcSEoeigpLnNlYXJjaF9hcmdzKCJ2aW0iKSwgdmVjIVsic2UiLCAidmltIl0pOwogICAgYXNzZXJ0X2VxISh6KCkuaW5mb19hcmdzKCJ2aW0iKSwgdmVjIVsiaW5mbyIsICJ2aW0iXSk7CgogICAgbGV0IF9jdHggPSBjdHhfcCgpOwogICAgYXNzZXJ0X2VxIShwKCkuc2VhcmNoX2FyZ3MoInZpbSIpLCB2ZWMhWyItU3MiLCAidmltIl0pOwogICAgYXNzZXJ0X2VxIShwKCkuaW5mb19hcmdzKCJ2aW0iKSwgdmVjIVsiLVNpIiwgInZpbSJdKTsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIMKnNC4yIHVwIC8gcm9sCi8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKI1t0ZXN0XQpmbiB1cF9hbmRfcm9sbGluZ19jb21tYW5kc19wZXJfYmFja2VuZCgpIHsKICAgIGxldCBjdHggPSBjdHhfeigpOwogICAgYXNzZXJ0X2VxISh6KCkudXBkYXRlX2FyZ3MoJmN0eCksIHZlYyFbInVwIl0pOwogICAgYXNzZXJ0X2VxISh6KCkucm9sbGluZ19hcmdzKCZjdHgsICZSb2xsT3B0czo6ZGVmYXVsdCgpKSwgdmVjIVsiZHVwIl0pOwoKICAgIGxldCBjdHggPSBjdHhfcCgpOwogICAgYXNzZXJ0X2VxIShwKCkucm9sbGluZ19hcmdzKCZjdHgsICZSb2xsT3B0czo6ZGVmYXVsdCgpKSwgdmVjIVsiLVN5dSJdKTsKfQoKI1t0ZXN0XQpmbiBkcnlfcnVuX2FkZHNfYmFja2VuZF9zcGVjaWZpY19wcmV2aWV3X2ZsYWdzKCkgewogICAgbGV0IGN0eCA9IEN0eDo6Zm9yX3Rlc3RfZHJ5X3J1bihCYWNrZW5kS2luZDo6WnlwcGVyLCBNb2RlbDo6Rml4ZWQpOwogICAgYXNzZXJ0X2VxISgKICAgICAgICB6KCkuaW5zdGFsbF9hcmdzKCZjdHgsICZwa2dzKCZbInZpbSJdKSksCiAgICAgICAgdmVjIVsiaW4iLCAiLS1kcnktcnVuIiwgInZpbSJdCiAgICApOwogICAgYXNzZXJ0X2VxISgKICAgICAgICB6KCkucmVtb3ZlX2FyZ3MoJmN0eCwgJnBrZ3MoJlsidmltIl0pKSwKICAgICAgICB2ZWMhWyJybSIsICItUiIsICItLWRyeS1ydW4iLCAidmltIl0KICAgICk7CiAgICBhc3NlcnRfZXEhKHooKS51cGRhdGVfYXJncygmY3R4KSwgdmVjIVsidXAiLCAiLS1kcnktcnVuIl0pOwogICAgYXNzZXJ0X2VxISgKICAgICAgICB6KCkucm9sbGluZ19hcmdzKCZjdHgsICZSb2xsT3B0czo6ZGVmYXVsdCgpKSwKICAgICAgICB2ZWMhWyJkdXAiLCAiLS1kcnktcnVuIl0KICAgICk7CiAgICAvLyB6eXBwZXIgcmVmIOS4jeaOpeWPlyAtLWRyeS1ydW4KICAgIGFzc2VydF9lcSEoeigpLnJlZnJlc2hfYXJncygmY3R4KSwgdmVjIVsicmVmIl0pOwoKICAgIGxldCBjdHggPSBDdHg6OmZvcl90ZXN0X2RyeV9ydW4oQmFja2VuZEtpbmQ6OlBhY21hbiwgTW9kZWw6OlJvbGxpbmcpOwogICAgYXNzZXJ0X2VxIShwKCkuaW5zdGFsbF9hcmdzKCZjdHgsICZwa2dzKCZbInZpbSJdKSksIHZlYyFbIi1TcCIsICJ2aW0iXSk7CiAgICBhc3NlcnRfZXEhKHAoKS5yZW1vdmVfYXJncygmY3R4LCAmcGtncygmWyJ2aW0iXSkpLCB2ZWMhWyItUnAiLCAidmltIl0pOwogICAgYXNzZXJ0X2VxISgKICAgICAgICBwKCkucm9sbGluZ19hcmdzKCZjdHgsICZSb2xsT3B0czo6ZGVmYXVsdCgpKSwKICAgICAgICB2ZWMhWyItU3l1IiwgIi0tcHJpbnQiXQogICAgKTsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIMKnNC4zIHJlZnJlc2gKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgojW3Rlc3RdCmZuIHJlZnJlc2hfY29tbWFuZHNfcGVyX2JhY2tlbmQoKSB7CiAgICBsZXQgY3R4ID0gY3R4X3ooKTsKICAgIGFzc2VydF9lcSEoeigpLnJlZnJlc2hfYXJncygmY3R4KSwgdmVjIVsicmVmIl0pOwogICAgbGV0IGN0eCA9IGN0eF9wKCk7CiAgICBhc3NlcnRfZXEhKHAoKS5yZWZyZXNoX2FyZ3MoJmN0eCksIHZlYyFbIi1TeSJdKTsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIMKnNi4xIHp5cHBlciByYyDihpIg6K+t5LmJCi8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKI1t0ZXN0XQpmbiB6eXBwZXJfcmNfbWFwcGluZ19mb2xsb3dzX3NwZWNfdGFibGUoKSB7CiAgICB1c2UgY3JhdGU6OmVycm9yOjpMcG1FcnJvcjsKICAgIGxldCBjdHggPSBjdHhfeigpOwogICAgbGV0IGIgPSB6KCk7CgogICAgLy8gcmM9NCDmmK8gWllQUCDlupPplJnor6/vvIznu53kuI3og73or6/liKTkuLrjgIzljIXkuI3lrZjlnKjjgI0KICAgIGxldCBlID0gYi5jbGFzc2lmeSgmY3R4LCA0LCAiIik7CiAgICBhc3NlcnRfZXEhKGUuZXhpdF9jb2RlKCksIGNyYXRlOjplcnJvcjo6ZXhpdDo6RVhfRVJST1IpOwogICAgYXNzZXJ0ISghbWF0Y2hlcyEoZSwgTHBtRXJyb3I6Ok5vdEZvdW5kIHsgLi4gfSkpOwoKICAgIC8vIHJjPTEwNCDihpIgTk9UX0ZPVU5ECiAgICBhc3NlcnRfZXEhKAogICAgICAgIGIuY2xhc3NpZnkoJmN0eCwgMTA0LCAiIikuZXhpdF9jb2RlKCksCiAgICAgICAgY3JhdGU6OmVycm9yOjpleGl0OjpFWF9OT1RfRk9VTkQKICAgICk7CgogICAgLy8gcmM9MTA1IOKGkiBJTlRFUlJVUFRFRCAoMTMwKQogICAgYXNzZXJ0X2VxISgKICAgICAgICBiLmNsYXNzaWZ5KCZjdHgsIDEwNSwgIiIpLmV4aXRfY29kZSgpLAogICAgICAgIGNyYXRlOjplcnJvcjo6ZXhpdDo6RVhfSU5URVJSVVBURUQKICAgICk7CgogICAgLy8gcmM9MTA2IOKGkiBQQVJUSUFMCiAgICBhc3NlcnRfZXEhKAogICAgICAgIGIuY2xhc3NpZnkoJmN0eCwgMTA2LCAiIikuZXhpdF9jb2RlKCksCiAgICAgICAgY3JhdGU6OmVycm9yOjpleGl0OjpFWF9QQVJUSUFMCiAgICApOwoKICAgIC8vIHJjPTEwNyDihpIgRVJST1LvvIglcG9zdCDohJrmnKzlpLHotKXvvIkKICAgIGFzc2VydF9lcSEoCiAgICAgICAgYi5jbGFzc2lmeSgmY3R4LCAxMDcsICIiKS5leGl0X2NvZGUoKSwKICAgICAgICBjcmF0ZTo6ZXJyb3I6OmV4aXQ6OkVYX0VSUk9SCiAgICApOwoKICAgIC8vIHJjPTUg4oaSIOadg+mZkOS4jei2swogICAgYXNzZXJ0X2VxISgKICAgICAgICBiLmNsYXNzaWZ5KCZjdHgsIDUsICIiKS5leGl0X2NvZGUoKSwKICAgICAgICBjcmF0ZTo6ZXJyb3I6OmV4aXQ6OkVYX0VSUk9SCiAgICApOwp9CgovLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KLy8gwqc2LjQg5LiJ5YiG5pSv5a2Y5Zyo5oCn6K+t5LmJ77yI55So5YGH5pWw5o2u6aqM6K+B5YiG57G76YC76L6R77yM5LiN6Kem56Kw55yf5a6e5ZCO56uv77yJCi8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKI1t0ZXN0XQpmbiBleGlzdHNfaXNfdGhyZWVfd2F5KCkgewogICAgdXNlIGNyYXRlOjpiYWNrZW5kOjpFeGlzdHM7CiAgICBhc3NlcnRfbmUhKEV4aXN0czo6WWVzLCBFeGlzdHM6Ok5vKTsKICAgIGFzc2VydF9uZSEoRXhpc3RzOjpObywgRXhpc3RzOjpFcnJvcik7CiAgICBhc3NlcnRfbmUhKEV4aXN0czo6WWVzLCBFeGlzdHM6OkVycm9yKTsKfQoKI1t0ZXN0XQpmbiB6eXBwZXJfbG9ja19yYzdfb2ZmZXJzX2V4YWN0bHlfb25lX3JldHJ5KCkgewogICAgLy8gwqc2LjEgLyDCpzEwLjIgIzEw77yacmM9N++8iFpZUFAg6KKr6ZSB77yJ4oaSIOaPkOekuuWNoOeUqCArIOS4gOasoeetieW+hemHjeivleacuuS8mgogICAgbGV0IGN0eCA9IGN0eF96KCk7CiAgICBsZXQgYiA9IHooKTsKICAgIGxldCByZXRyeSA9IGIubG9ja19yZXRyeSg3KS5leHBlY3QoInJjPTcg5bqU5b2T5o+Q5L6b5LiA5qyh562J5b6F6YeN6K+VIik7CiAgICBhc3NlcnQhKHJldHJ5LmRlbGF5X3NlY3MgPiAwKTsKICAgIGFzc2VydCEocmV0cnkubWVzc2FnZS5jb250YWlucygi6KKr6ZSBIikpOwogICAgLy8g5YW25a6D6YCA5Ye656CB5LiN6YeN6K+VCiAgICBhc3NlcnQhKGIubG9ja19yZXRyeSgxMDQpLmlzX25vbmUoKSk7CiAgICBhc3NlcnQhKGIubG9ja19yZXRyeSg0KS5pc19ub25lKCkpOwogICAgYXNzZXJ0IShiLmxvY2tfcmV0cnkoMCkuaXNfbm9uZSgpKTsKICAgIC8vIHBhY21hbiDkuI3lj4LkuI7or6XnrZbnlaXvvIjCpzYuMSDlj6rop4TlrpogenlwcGVyIOeahCByYz0377yJCiAgICBhc3NlcnQhKHAoKS5sb2NrX3JldHJ5KDEpLmlzX25vbmUoKSk7CiAgICBsZXQgXyA9IGN0eDsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIMKnMi40IOmAj+S8oOanvQovLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCiNbdGVzdF0KZm4gbmF0aXZlX3Bhc3N0aHJvdWdoX2lzX3ZlcmJhdGltKCkgewogICAgbGV0IGFyZ3MgPSBwa2dzKCZbIi1TeXUiLCAiLS1kYmFzZSIsICIvdG1wL3giXSk7CiAgICBhc3NlcnRfZXEhKHooKS5uYXRpdmVfYXJncygmYXJncyksIGFyZ3MpOwogICAgYXNzZXJ0X2VxIShwKCkubmF0aXZlX2FyZ3MoJmFyZ3MpLCBhcmdzKTsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIMKnNC4zIHBhY21hbiByZWZyZXNoIOeahCBwYXJ0aWFsIHVwZ3JhZGUg6K+t5LmJCi8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKI1t0ZXN0XQpmbiBwYWNtYW5fbmV2ZXJfZ2V0c19hdXRvX3llc19mbGFncygpIHsKICAgIC8vIMKnMi4yIOe6oue6v++8muS7u+S9leWQjuerr+WRveS7pOmDveS4jeW+l+W4piAteS8tLW5vY29uZmlybS8tLW5vbi1pbnRlcmFjdGl2ZQogICAgbGV0IGN0eCA9IGN0eF9wKCk7CiAgICBsZXQgbXV0IGFsbDogVmVjPFZlYzxTdHJpbmc+PiA9IHZlYyFbCiAgICAgICAgcCgpLmluc3RhbGxfYXJncygmY3R4LCAmcGtncygmWyJ2aW0iXSkpLAogICAgICAgIHAoKS5yZW1vdmVfYXJncygmY3R4LCAmcGtncygmWyJ2aW0iXSkpLAogICAgICAgIHAoKS51cGRhdGVfYXJncygmY3R4KSwKICAgICAgICBwKCkucm9sbGluZ19hcmdzKCZjdHgsICZSb2xsT3B0czo6ZGVmYXVsdCgpKSwKICAgICAgICBwKCkucmVmcmVzaF9hcmdzKCZjdHgpLAogICAgXTsKICAgIGxldCB6Y3R4ID0gY3R4X3ooKTsKICAgIGFsbC5wdXNoKHooKS5pbnN0YWxsX2FyZ3MoJnpjdHgsICZwa2dzKCZbInZpbSJdKSkpOwogICAgYWxsLnB1c2goeigpLnJlbW92ZV9hcmdzKCZ6Y3R4LCAmcGtncygmWyJ2aW0iXSkpKTsKICAgIGFsbC5wdXNoKHooKS51cGRhdGVfYXJncygmemN0eCkpOwogICAgYWxsLnB1c2goeigpLnJvbGxpbmdfYXJncygmemN0eCwgJlJvbGxPcHRzOjpkZWZhdWx0KCkpKTsKICAgIGFsbC5wdXNoKHooKS5yZWZyZXNoX2FyZ3MoJnpjdHgpKTsKCiAgICBmb3IgY21kIGluICZhbGwgewogICAgICAgIGZvciBhIGluIGNtZCB7CiAgICAgICAgICAgIGFzc2VydCEoCiAgICAgICAgICAgICAgICAhbWF0Y2hlcyEoCiAgICAgICAgICAgICAgICAgICAgYS5hc19zdHIoKSwKICAgICAgICAgICAgICAgICAgICAiLXkiIHwgIi0teWVzIgogICAgICAgICAgICAgICAgICAgICAgICB8ICItLW5vY29uZmlybSIKICAgICAgICAgICAgICAgICAgICAgICAgfCAiLS1uby1jb25maXJtIgogICAgICAgICAgICAgICAgICAgICAgICB8ICItLW5vbi1pbnRlcmFjdGl2ZSIKICAgICAgICAgICAgICAgICAgICAgICAgfCAiLS1hc3N1bWVubyIKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAi5pyq5bimIC0teWVzIOaXtuWQjuerr+WRveS7pOmHjOS4jeW6lOWHuueOsOiHquWKqOWQjOaEj+aXl+aghzoge2E6P30gaW4ge2NtZDo/fSIKICAgICAgICAgICAgKTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyDCpzMuMiAvIMKnNy4077yaYC0teWVzYCAvIGAteWAgKirnm7TmjqXmmKDlsIQqKuS4uuWQjuerr+mdnuS6pOS6kuWPguaVsAojW3Rlc3RdCmZuIHllc19tYXBzX3RvX2JhY2tlbmRfbm9uX2ludGVyYWN0aXZlX2ZsYWcoKSB7CiAgICBsZXQgbXV0IHpjdHggPSBjdHhfeigpOwogICAgemN0eC55ZXMgPSB0cnVlOwogICAgYXNzZXJ0ISgKICAgICAgICB6KCkuaW5zdGFsbF9hcmdzKCZ6Y3R4LCAmcGtncygmWyJ2aW0iXSkpCiAgICAgICAgICAgIC5jb250YWlucygmIi15Ii50b19zdHJpbmcoKSksCiAgICAgICAgInp5cHBlcjogLS15ZXMg5bqU5pig5bCE5Li6IC15IgogICAgKTsKICAgIGFzc2VydCEoeigpCiAgICAgICAgLnJlbW92ZV9hcmdzKCZ6Y3R4LCAmcGtncygmWyJ2aW0iXSkpCiAgICAgICAgLmNvbnRhaW5zKCYiLXkiLnRvX3N0cmluZygpKSk7CiAgICBhc3NlcnQhKHooKS51cGRhdGVfYXJncygmemN0eCkuY29udGFpbnMoJiIteSIudG9fc3RyaW5nKCkpKTsKCiAgICBsZXQgbXV0IHBjdHggPSBjdHhfcCgpOwogICAgcGN0eC55ZXMgPSB0cnVlOwogICAgYXNzZXJ0ISgKICAgICAgICBwKCkuaW5zdGFsbF9hcmdzKCZwY3R4LCAmcGtncygmWyJ2aW0iXSkpCiAgICAgICAgICAgIC5jb250YWlucygmIi0tbm9jb25maXJtIi50b19zdHJpbmcoKSksCiAgICAgICAgInBhY21hbjogLS15ZXMg5bqU5pig5bCE5Li6IC0tbm9jb25maXJtIgogICAgKTsKICAgIGFzc2VydCEocCgpCiAgICAgICAgLnJlbW92ZV9hcmdzKCZwY3R4LCAmcGtncygmWyJ2aW0iXSkpCiAgICAgICAgLmNvbnRhaW5zKCYiLS1ub2NvbmZpcm0iLnRvX3N0cmluZygpKSk7CiAgICBhc3NlcnQhKHAoKQogICAgICAgIC5yb2xsaW5nX2FyZ3MoJnBjdHgsICZSb2xsT3B0czo6ZGVmYXVsdCgpKQogICAgICAgIC5jb250YWlucygmIi0tbm9jb25maXJtIi50b19zdHJpbmcoKSkpOwogICAgYXNzZXJ0IShwKCkucmVmcmVzaF9hcmdzKCZwY3R4KS5jb250YWlucygmIi0tbm9jb25maXJtIi50b19zdHJpbmcoKSkpOwp9Cg==
+//! §4 语义矩阵的契约测试
+//!
+//! 这套测试是规格书 §4.1 / §4.2 / §4.3 的可执行版本：任何一条映射被改动，
+//! 测试立刻失败。
+
+use crate::backend::{backend_for, Backend, RollOpts};
+use crate::ctx::Ctx;
+use crate::detect::{BackendKind, Model};
+
+fn pkgs(names: &[&str]) -> Vec<String> {
+    names.iter().map(|s| s.to_string()).collect()
+}
+
+fn z() -> Box<dyn Backend> {
+    backend_for(BackendKind::Zypper)
+}
+
+fn p() -> Box<dyn Backend> {
+    backend_for(BackendKind::Pacman)
+}
+
+fn ctx_z() -> Ctx {
+    Ctx::for_test(BackendKind::Zypper, Model::Fixed)
+}
+
+fn ctx_p() -> Ctx {
+    Ctx::for_test(BackendKind::Pacman, Model::Rolling)
+}
+
+// ---------------------------------------------------------------------------
+// §4.1 install / remove / search / info
+// ---------------------------------------------------------------------------
+
+#[test]
+fn zypper_install_maps_to_in() {
+    let ctx = ctx_z();
+    assert_eq!(z().install_args(&ctx, &pkgs(&["vim"])), vec!["in", "vim"]);
+    assert_eq!(
+        z().install_args(&ctx, &pkgs(&["vim", "git"])),
+        vec!["in", "vim", "git"]
+    );
+}
+
+#[test]
+fn zypper_remove_forces_no_force_resolution() {
+    // §4.1：zypper rm 默认 force-resolution 会连带删依赖断裂的包 → 必须强制 -R
+    let ctx = ctx_z();
+    let args = z().remove_args(&ctx, &pkgs(&["vim"]));
+    assert_eq!(args, vec!["rm", "-R", "vim"]);
+    assert!(args.contains(&"-R".to_string()));
+}
+
+#[test]
+fn pacman_remove_never_uses_recursive_cleanup() {
+    // §4.1：pacman 用 -R 不用 -Rs（孤儿依赖留给将来的 lpm clean）
+    let ctx = ctx_p();
+    let args = p().remove_args(&ctx, &pkgs(&["vim"]));
+    assert_eq!(args, vec!["-R", "vim"]);
+    assert!(!args
+        .iter()
+        .any(|a| a.contains('s') && a.starts_with('-') && a.len() > 1));
+}
+
+#[test]
+fn pacman_install_maps_to_s() {
+    let ctx = ctx_p();
+    assert_eq!(p().install_args(&ctx, &pkgs(&["vim"])), vec!["-S", "vim"]);
+}
+
+#[test]
+fn search_and_info_matrix() {
+    assert_eq!(z().search_args("vim"), vec!["se", "vim"]);
+    assert_eq!(z().info_args("vim"), vec!["info", "vim"]);
+
+    let _ctx = ctx_p();
+    assert_eq!(p().search_args("vim"), vec!["-Ss", "vim"]);
+    assert_eq!(p().info_args("vim"), vec!["-Si", "vim"]);
+}
+
+// ---------------------------------------------------------------------------
+// §4.2 up / rol
+// ---------------------------------------------------------------------------
+
+#[test]
+fn up_and_rolling_commands_per_backend() {
+    let ctx = ctx_z();
+    assert_eq!(z().update_args(&ctx), vec!["up"]);
+    assert_eq!(z().rolling_args(&ctx, &RollOpts::default()), vec!["dup"]);
+
+    let ctx = ctx_p();
+    assert_eq!(p().rolling_args(&ctx, &RollOpts::default()), vec!["-Syu"]);
+}
+
+#[test]
+fn dry_run_adds_backend_specific_preview_flags() {
+    let ctx = Ctx::for_test_dry_run(BackendKind::Zypper, Model::Fixed);
+    assert_eq!(
+        z().install_args(&ctx, &pkgs(&["vim"])),
+        vec!["in", "--dry-run", "vim"]
+    );
+    assert_eq!(
+        z().remove_args(&ctx, &pkgs(&["vim"])),
+        vec!["rm", "-R", "--dry-run", "vim"]
+    );
+    assert_eq!(z().update_args(&ctx), vec!["up", "--dry-run"]);
+    assert_eq!(
+        z().rolling_args(&ctx, &RollOpts::default()),
+        vec!["dup", "--dry-run"]
+    );
+    // zypper ref 不接受 --dry-run
+    assert_eq!(z().refresh_args(&ctx), vec!["ref"]);
+
+    let ctx = Ctx::for_test_dry_run(BackendKind::Pacman, Model::Rolling);
+    assert_eq!(p().install_args(&ctx, &pkgs(&["vim"])), vec!["-Sp", "vim"]);
+    assert_eq!(p().remove_args(&ctx, &pkgs(&["vim"])), vec!["-Rp", "vim"]);
+    assert_eq!(
+        p().rolling_args(&ctx, &RollOpts::default()),
+        vec!["-Syu", "--print"]
+    );
+}
+
+// ---------------------------------------------------------------------------
+// §4.3 refresh
+// ---------------------------------------------------------------------------
+
+#[test]
+fn refresh_commands_per_backend() {
+    let ctx = ctx_z();
+    assert_eq!(z().refresh_args(&ctx), vec!["ref"]);
+    let ctx = ctx_p();
+    assert_eq!(p().refresh_args(&ctx), vec!["-Sy"]);
+}
+
+// ---------------------------------------------------------------------------
+// §6.1 zypper rc → 语义
+// ---------------------------------------------------------------------------
+
+#[test]
+fn zypper_rc_mapping_follows_spec_table() {
+    use crate::error::LpmError;
+    let ctx = ctx_z();
+    let b = z();
+
+    // rc=4 是 ZYPP 库错误，绝不能误判为「包不存在」
+    let e = b.classify(&ctx, 4, "");
+    assert_eq!(e.exit_code(), crate::error::exit::EX_ERROR);
+    assert!(!matches!(e, LpmError::NotFound { .. }));
+
+    // rc=104 → NOT_FOUND
+    assert_eq!(
+        b.classify(&ctx, 104, "").exit_code(),
+        crate::error::exit::EX_NOT_FOUND
+    );
+
+    // rc=105 → INTERRUPTED (130)
+    assert_eq!(
+        b.classify(&ctx, 105, "").exit_code(),
+        crate::error::exit::EX_INTERRUPTED
+    );
+
+    // rc=106 → PARTIAL
+    assert_eq!(
+        b.classify(&ctx, 106, "").exit_code(),
+        crate::error::exit::EX_PARTIAL
+    );
+
+    // rc=107 → ERROR（%post 脚本失败）
+    assert_eq!(
+        b.classify(&ctx, 107, "").exit_code(),
+        crate::error::exit::EX_ERROR
+    );
+
+    // rc=5 → 权限不足
+    assert_eq!(
+        b.classify(&ctx, 5, "").exit_code(),
+        crate::error::exit::EX_ERROR
+    );
+}
+
+// ---------------------------------------------------------------------------
+// §6.4 三分支存在性语义（用假数据验证分类逻辑，不触碰真实后端）
+// ---------------------------------------------------------------------------
+
+#[test]
+fn exists_is_three_way() {
+    use crate::backend::Exists;
+    assert_ne!(Exists::Yes, Exists::No);
+    assert_ne!(Exists::No, Exists::Error);
+    assert_ne!(Exists::Yes, Exists::Error);
+}
+
+#[test]
+fn zypper_lock_rc7_offers_exactly_one_retry() {
+    // §6.1 / §10.2 #10：rc=7（ZYPP 被锁）→ 提示占用 + 一次等待重试机会
+    let ctx = ctx_z();
+    let b = z();
+    let retry = b.lock_retry(7).expect("rc=7 应当提供一次等待重试");
+    assert!(retry.delay_secs > 0);
+    assert!(retry.message.contains("被锁"));
+    // 其它退出码不重试
+    assert!(b.lock_retry(104).is_none());
+    assert!(b.lock_retry(4).is_none());
+    assert!(b.lock_retry(0).is_none());
+    // pacman 不参与该策略（§6.1 只规定 zypper 的 rc=7）
+    assert!(p().lock_retry(1).is_none());
+    let _ = ctx;
+}
+
+// ---------------------------------------------------------------------------
+// §2.4 透传槽
+// ---------------------------------------------------------------------------
+
+#[test]
+fn native_passthrough_is_verbatim() {
+    let args = pkgs(&["-Syu", "--dbase", "/tmp/x"]);
+    assert_eq!(z().native_args(&args), args);
+    assert_eq!(p().native_args(&args), args);
+}
+
+// ---------------------------------------------------------------------------
+// §4.3 pacman refresh 的 partial upgrade 语义
+// ---------------------------------------------------------------------------
+
+#[test]
+fn pacman_never_gets_auto_yes_flags() {
+    // §2.2 红线：任何后端命令都不得带 -y/--noconfirm/--non-interactive
+    let ctx = ctx_p();
+    let mut all: Vec<Vec<String>> = vec![
+        p().install_args(&ctx, &pkgs(&["vim"])),
+        p().remove_args(&ctx, &pkgs(&["vim"])),
+        p().update_args(&ctx),
+        p().rolling_args(&ctx, &RollOpts::default()),
+        p().refresh_args(&ctx),
+    ];
+    let zctx = ctx_z();
+    all.push(z().install_args(&zctx, &pkgs(&["vim"])));
+    all.push(z().remove_args(&zctx, &pkgs(&["vim"])));
+    all.push(z().update_args(&zctx));
+    all.push(z().rolling_args(&zctx, &RollOpts::default()));
+    all.push(z().refresh_args(&zctx));
+
+    for cmd in &all {
+        for a in cmd {
+            assert!(
+                !matches!(
+                    a.as_str(),
+                    "-y" | "--yes"
+                        | "--noconfirm"
+                        | "--no-confirm"
+                        | "--non-interactive"
+                        | "--assumeno"
+                ),
+                "未带 --yes 时后端命令里不应出现自动同意旗标: {a:?} in {cmd:?}"
+            );
+        }
+    }
+}
+
+/// §3.2 / §7.4：`--yes` / `-y` **直接映射**为后端非交互参数
+#[test]
+fn yes_maps_to_backend_non_interactive_flag() {
+    let mut zctx = ctx_z();
+    zctx.yes = true;
+    assert!(
+        z().install_args(&zctx, &pkgs(&["vim"]))
+            .contains(&"-y".to_string()),
+        "zypper: --yes 应映射为 -y"
+    );
+    assert!(z()
+        .remove_args(&zctx, &pkgs(&["vim"]))
+        .contains(&"-y".to_string()));
+    assert!(z().update_args(&zctx).contains(&"-y".to_string()));
+
+    let mut pctx = ctx_p();
+    pctx.yes = true;
+    assert!(
+        p().install_args(&pctx, &pkgs(&["vim"]))
+            .contains(&"--noconfirm".to_string()),
+        "pacman: --yes 应映射为 --noconfirm"
+    );
+    assert!(p()
+        .remove_args(&pctx, &pkgs(&["vim"]))
+        .contains(&"--noconfirm".to_string()));
+    assert!(p()
+        .rolling_args(&pctx, &RollOpts::default())
+        .contains(&"--noconfirm".to_string()));
+    assert!(p().refresh_args(&pctx).contains(&"--noconfirm".to_string()));
+}

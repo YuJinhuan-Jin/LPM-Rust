@@ -1,1 +1,309 @@
-Ly8hIMKnNS4xIOS4ieWxguaJp+ihjOaooeWeiwovLyEKLy8hIHwg5bGCIHwg5Zy65pmvIHwg5py65Yi2IHwKLy8hIHwtLS18LS0tfC0tLXwKLy8hIHwg5bGCMSB8IOS6pOS6kuaTjeS9nO+8iGluc3RhbGwvcmVtb3ZlL3VwL3JvbO+8iSB8IOWJjeWPsOebtCBleGVj77yM5Y6f55SfIFVJIOebtOaOpemdouWvueeUqOaIt++8jOmbtuaLpuaIqiB8Ci8vISB8IOWxgjIgfCDmn6Xor6Lmk43kvZzvvIhzZWFyY2gvaW5mby9leGlzdHPvvIkgfCDljZXlkJHnrqHpgZMgKyDpgIDlh7rnoIHliKTlrpogfAovLyEgfCDlsYIzIHwg5aSx6LSl5ZCO5aSE55CGIHwg5LqL5ZCO6Kej5p6QIHN0ZGVyci/ml6Xlv5fvvIjov5vnqIvlt7LpgIDlh7rml6DmrbvplIHvvIkgfAovLyEKLy8hICoq56aB5q2iIGNvcHJvYyDlj4zlkJHnrqHpgZMqKu+8mmlzYXR0eSDmo4DmtYvnrqHpgZPlr7zoh7Qgc29sdmVyIOiPnOWNleS4jeWHuueOsO+8mwovLyEgc3Vkby9HUEcg6K+7IGAvZGV2L3R0eWAg5LiN6LWwIHN0ZGluIOS8muWNoeatu++8m+WFqOWPjOW3pei9rOWPkee8k+WGsua7oeWNs+atu+mUge+8mwovLyEg6YCA5Ye656CB5Lik5bGC6L2s5Y+R5piT5Lii44CCCi8vIQovLyEgUnVzdCDokL3ngrnvvJoKLy8hIC0g5bGCMe+8mmBDb21tYW5kOjpzdGF0dXMoKWAg57un5om/IHN0ZGlv77yIc3Rkb3V0IOebtOmAmue7iOerr++8jHN0ZGVyciDokL3kuLTml7bmlofku7bvvIkKLy8hIC0g5bGCMu+8mmBDb21tYW5kOjpvdXRwdXQoKWAg5Y2V5ZCR5o2V6I63ICsg6YCA5Ye656CB5Yik5a6aCi8vISAtIOWxgjPvvJror7vkuLTml7bmlofku7bph4znmoQgc3RkZXJyIOWBmuWIhuexu+S4jue+juWMlgoKdXNlIGNyYXRlOjplcnJvcjo6e0xwbUVycm9yLCBSZXN1bHR9Owp1c2UgY3JhdGU6OmxvZ2dpbmc6OkxvZ1Nlc3Npb247CnVzZSBzdGQ6OmlvOjpXcml0ZTsKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9Owp1c2Ugc3RkOjpwcm9jZXNzOjp7Q29tbWFuZCwgU3RkaW99OwoKLy8vIOS4gOasoeaJp+ihjOeahOe7k+WxgAojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUpXQpwdWIgc3RydWN0IE91dGNvbWUgewogICAgLy8vIOmAgOWHuueggQogICAgcHViIHJjOiBpMzIsCiAgICAvLy8gc3Rkb3V077yI5bGCMiDkvb/nlKjvvIkKICAgIHB1YiBzdGRvdXQ6IFN0cmluZywKICAgIC8vLyBzdGRlcnLvvIjlsYIxL+WxgjMg5L2/55So77yJCiAgICBwdWIgc3RkZXJyOiBTdHJpbmcsCn0KCmltcGwgT3V0Y29tZSB7CiAgICBwdWIgZm4gb2soJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYucmMgPT0gMAogICAgfQp9CgovLy8g5bGCMe+8muWJjeWPsOaJp+ihjO+8iOWOn+eUnyBVSSDotbAgUFRZ77yM6L6T5Ye65a6e5pe25Zue5pi+ICsg55WZ5qGj77yJCi8vLwovLy8g5ZCO56uv5Y6f55SfIFVJ77yIc29sdmVyIOiPnOWNleOAgUdQRyAvIGxpY2Vuc2Ug5o+Q56S677yJ5b+F6aG76Z2i5a+5KirnnJ/nu4jnq68qKu+8jAovLy8g5omA5Lul6L+Z5LiA5bGC5LiN6IO95oqKIHN0ZG91dCDmjaLmiJDmma7pgJrnrqHpgZMg4oCU4oCUIFtgY3JhdGU6OnB0eWBdIOeUqOS8que7iOerr+ino+WGs++8mgovLy8g5a2Q6L+b56iL55yL5Yiw55qE5pivIFRUWe+8jGxwbSDov5nkuIDkvqfml6Log73lrp7ml7blm57mmL7vvIzkuZ/og73miorlkIzkuIDku73ovpPlh7rlhpnov5vml6Xlv5fjgIIKLy8vCi8vLyBgbG9nYCDkuLogYE5vbmVgIOaXtuWPquaYr+S4jeeVmeaho++8jOihjOS4uuS4jeWPmOOAggpwdWIgZm4gcnVuX2ZvcmVncm91bmQoCiAgICBwcm9ncmFtOiAmc3RyLAogICAgYXJnczogJltTdHJpbmddLAogICAgZW52czogJlsoU3RyaW5nLCBTdHJpbmcpXSwKICAgIGxvZzogJm11dCBPcHRpb248TG9nU2Vzc2lvbj4sCikgLT4gUmVzdWx0PE91dGNvbWU+IHsKICAgIGxldCBtdXQgY21kID0gQ29tbWFuZDo6bmV3KHByb2dyYW0pOwogICAgY21kLmFyZ3MoYXJncyk7CiAgICBmb3IgKGssIHYpIGluIGVudnMgewogICAgICAgIGNtZC5lbnYoaywgdik7CiAgICB9CgogICAgbGV0IChyb3dzLCBjb2xzKSA9IGNyYXRlOjp0ZXJtOjp0ZXJtX3NpemUoKTsKICAgIGxldCBvdXRjb21lID0gbWF0Y2ggY3JhdGU6OnB0eTo6cnVuKCZtdXQgY21kLCBjb2xzLCByb3dzLCB8Ynl0ZXN8IHsKICAgICAgICAvLyDlrp7ml7blm57mmL7vvJrnlKjmiLfnm7TmjqXnnIvliLDlkI7nq6/ovpPlh7oKICAgICAgICBsZXQgbXV0IG91dCA9IHN0ZDo6aW86OnN0ZG91dCgpLmxvY2soKTsKICAgICAgICBsZXQgXyA9IG91dC53cml0ZV9hbGwoYnl0ZXMpOwogICAgICAgIGxldCBfID0gb3V0LmZsdXNoKCk7CiAgICAgICAgLy8g5ZCM5pe255WZ5qGjCiAgICAgICAgaWYgbGV0IFNvbWUobCkgPSBsb2cuYXNfbXV0KCkgewogICAgICAgICAgICBsLmFwcGVuZF9ieXRlcyhieXRlcyk7CiAgICAgICAgfQogICAgfSkgewogICAgICAgIE9rKG8pID0+IG8sCiAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgLy8gUFRZIOS4jeWPr+eUqO+8iOWPl+mZkOWuueWZqCAvIOaXoCAvZGV2L3B0bXjvvInihpIg5Zue6YCA5Yiw55u06L+e5omn6KGM44CCCiAgICAgICAgICAgIC8vIOeVmeaho+aYr+mZhOWKoOS7t+WAvO+8jOe7neS4jeiDveWboOS4uuWug+aMoeS9j+aTjeS9nOacrOi6q+OAggogICAgICAgICAgICBjcmF0ZTo6b3V0OjpkZWJ1Zyhmb3JtYXQhKCJQVFkg5LiN5Y+v55So77yIe2V977yJ77yM5Zue6YCA5Yiw55u06L+e5omn6KGMIikpOwogICAgICAgICAgICByZXR1cm4gbGVnYWN5X2ZvcmVncm91bmQocHJvZ3JhbSwgYXJncywgZW52cywgbG9nKTsKICAgICAgICB9CiAgICB9OwoKICAgIGlmIGxldCBTb21lKGwpID0gbG9nLmFzX211dCgpIHsKICAgICAgICBsLm5vdGVfcmMob3V0Y29tZS5yYyk7CiAgICB9CiAgICBPayhPdXRjb21lIHsKICAgICAgICByYzogb3V0Y29tZS5yYywKICAgICAgICBzdGRvdXQ6IFN0cmluZzo6bmV3KCksCiAgICAgICAgLy8gUFRZIOaKiiBzdGRvdXQg5LiOIHN0ZGVyciDlkIjmtYHkuobvvJrlpLHotKXmkZjopoHmjInlkIjlubblkI7nmoTovpPlh7rnu5kKICAgICAgICBzdGRlcnI6IG91dGNvbWUub3V0cHV0LAogICAgfSkKfQoKLy8vIOWxgjEg5Zue6YCA6Lev5b6E77ya5rKh5pyJIFBUWSDml7bnm7Tov57miafooYzvvIhzdGRvdXQg57un5om/57uI56uv77yMc3RkZXJyIOiQveS4tOaXtuaWh+S7tu+8iQpmbiBsZWdhY3lfZm9yZWdyb3VuZCgKICAgIHByb2dyYW06ICZzdHIsCiAgICBhcmdzOiAmW1N0cmluZ10sCiAgICBlbnZzOiAmWyhTdHJpbmcsIFN0cmluZyldLAogICAgbG9nOiAmbXV0IE9wdGlvbjxMb2dTZXNzaW9uPiwKKSAtPiBSZXN1bHQ8T3V0Y29tZT4gewogICAgbGV0IGVycmZpbGUgPSBUZW1wRmlsZTo6bmV3KCJscG0tc3RkZXJyIik/OwogICAgbGV0IHN0YXR1cyA9IHsKICAgICAgICBsZXQgbXV0IGNtZCA9IENvbW1hbmQ6Om5ldyhwcm9ncmFtKTsKICAgICAgICBjbWQuYXJncyhhcmdzKQogICAgICAgICAgICAuc3RkaW4oU3RkaW86OmluaGVyaXQoKSkKICAgICAgICAgICAgLnN0ZG91dChTdGRpbzo6aW5oZXJpdCgpKQogICAgICAgICAgICAuc3RkZXJyKFN0ZGlvOjpmcm9tKHN0ZDo6ZnM6OkZpbGU6OmNyZWF0ZSgmZXJyZmlsZS5wYXRoKT8pKTsKICAgICAgICBmb3IgKGssIHYpIGluIGVudnMgewogICAgICAgICAgICBjbWQuZW52KGssIHYpOwogICAgICAgIH0KICAgICAgICBjbWQuc3RhdHVzKCkubWFwX2Vycih8ZXwgTHBtRXJyb3I6OklvIHsKICAgICAgICAgICAgbXNnOiBmb3JtYXQhKCLmiafooYwge3Byb2dyYW19IOWksei0pToge2V9IiksCiAgICAgICAgfSk/CiAgICB9OwogICAgbGV0IHN0ZGVyciA9IHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKCZlcnJmaWxlLnBhdGgpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICAvLyDlkI7nq6/nmoQgc3RkZXJyIOS4gOWumuimgeiuqeeUqOaIt+eci+WIsO+8iOaIkOWKn+i3r+W+hOWwpOWFtumHjeimge+8muS7k+W6k+itpuWRiuOAgUdQRyDmj5DnpLrnrYkKICAgIC8vIOWcqCByYz0wIOaXtuS5n+ayoeacieWIq+eahOWHuuWPo++8ieOAguWksei0pei3r+W+hOeahOaRmOimgeeUseiwg+eUqOaWueihpeWFheOAggogICAgaWYgIXN0ZGVyci50cmltKCkuaXNfZW1wdHkoKSB7CiAgICAgICAgbGV0IG11dCBlcnIgPSBzdGQ6OmlvOjpzdGRlcnIoKS5sb2NrKCk7CiAgICAgICAgbGV0IF8gPSBlcnIud3JpdGVfYWxsKHN0ZGVyci5hc19ieXRlcygpKTsKICAgICAgICBsZXQgXyA9IGVyci5mbHVzaCgpOwogICAgICAgIGlmIGxldCBTb21lKGwpID0gbG9nLmFzX211dCgpIHsKICAgICAgICAgICAgbC5hcHBlbmQoJnN0ZGVycik7CiAgICAgICAgfQogICAgfQogICAgbGV0IHJjID0gc3RhdHVzLmNvZGUoKS51bndyYXBfb3IoLTEpOwogICAgaWYgbGV0IFNvbWUobCkgPSBsb2cuYXNfbXV0KCkgewogICAgICAgIGwubm90ZV9yYyhyYyk7CiAgICB9CiAgICBPayhPdXRjb21lIHsKICAgICAgICByYywKICAgICAgICBzdGRvdXQ6IFN0cmluZzo6bmV3KCksCiAgICAgICAgc3RkZXJyLAogICAgfSkKfQoKLy8vIOWxgjLvvJrljZXlkJHnrqHpgZPmjZXojrfvvIjmn6Xor6Lnsbvmk43kvZzvvIkKcHViIGZuIHJ1bl9jYXB0dXJlKHByb2dyYW06ICZzdHIsIGFyZ3M6ICZbU3RyaW5nXSwgZW52czogJlsoU3RyaW5nLCBTdHJpbmcpXSkgLT4gUmVzdWx0PE91dGNvbWU+IHsKICAgIGxldCBtdXQgbm9fbG9nOiBPcHRpb248TG9nU2Vzc2lvbj4gPSBOb25lOwogICAgY2FwdHVyZV9pbm5lcihwcm9ncmFtLCBhcmdzLCBlbnZzLCAmbXV0IG5vX2xvZykKfQoKLy8vIOWxgjIgKyDnlZnmoaMKcHViIGZuIHJ1bl9jYXB0dXJlX2xvZ2dlZCgKICAgIHByb2dyYW06ICZzdHIsCiAgICBhcmdzOiAmW1N0cmluZ10sCiAgICBlbnZzOiAmWyhTdHJpbmcsIFN0cmluZyldLAogICAgbG9nOiAmbXV0IE9wdGlvbjxMb2dTZXNzaW9uPiwKKSAtPiBSZXN1bHQ8T3V0Y29tZT4gewogICAgY2FwdHVyZV9pbm5lcihwcm9ncmFtLCBhcmdzLCBlbnZzLCBsb2cpCn0KCmZuIGNhcHR1cmVfaW5uZXIoCiAgICBwcm9ncmFtOiAmc3RyLAogICAgYXJnczogJltTdHJpbmddLAogICAgZW52czogJlsoU3RyaW5nLCBTdHJpbmcpXSwKICAgIGxvZzogJm11dCBPcHRpb248TG9nU2Vzc2lvbj4sCikgLT4gUmVzdWx0PE91dGNvbWU+IHsKICAgIGxldCBvdXQgPSB7CiAgICAgICAgbGV0IG11dCBjbWQgPSBDb21tYW5kOjpuZXcocHJvZ3JhbSk7CiAgICAgICAgY21kLmFyZ3MoYXJncykKICAgICAgICAgICAgLnN0ZGluKFN0ZGlvOjpudWxsKCkpCiAgICAgICAgICAgIC5zdGRvdXQoU3RkaW86OnBpcGVkKCkpCiAgICAgICAgICAgIC5zdGRlcnIoU3RkaW86OnBpcGVkKCkpOwogICAgICAgIGZvciAoaywgdikgaW4gZW52cyB7CiAgICAgICAgICAgIGNtZC5lbnYoaywgdik7CiAgICAgICAgfQogICAgICAgIGNtZC5vdXRwdXQoKS5tYXBfZXJyKHxlfCBMcG1FcnJvcjo6SW8gewogICAgICAgICAgICBtc2c6IGZvcm1hdCEoIuaJp+ihjCB7cHJvZ3JhbX0g5aSx6LSlOiB7ZX0iKSwKICAgICAgICB9KT8KICAgIH07CiAgICBsZXQgb3V0Y29tZSA9IE91dGNvbWUgewogICAgICAgIHJjOiBvdXQuc3RhdHVzLmNvZGUoKS51bndyYXBfb3IoLTEpLAogICAgICAgIHN0ZG91dDogU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJm91dC5zdGRvdXQpLnRvX3N0cmluZygpLAogICAgICAgIHN0ZGVycjogU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJm91dC5zdGRlcnIpLnRvX3N0cmluZygpLAogICAgfTsKICAgIGlmIGxldCBTb21lKGwpID0gbG9nLmFzX211dCgpIHsKICAgICAgICBsLmFwcGVuZCgmb3V0Y29tZS5zdGRvdXQpOwogICAgICAgIGwuYXBwZW5kKCZvdXRjb21lLnN0ZGVycik7CiAgICAgICAgbC5ub3RlX3JjKG91dGNvbWUucmMpOwogICAgfQogICAgT2sob3V0Y29tZSkKfQoKLy8vIMKnNS4yIOWdkTIv5Z2RM++8muWOuyBDUkxG77yIT05MQ1Ig4oaSIENSTEbvvIkrIOWJpSBBTlNJIOi9rOS5ieW6j+WIlwpwdWIgZm4gY2xlYW5fbG9nKHRleHQ6ICZzdHIpIC0+IFN0cmluZyB7CiAgICBsZXQgbm9fY3I6IFN0cmluZyA9IHRleHQuY2hhcnMoKS5maWx0ZXIofGN8ICpjICE9ICdccicpLmNvbGxlY3QoKTsKICAgIHN0cmlwX2Fuc2koJm5vX2NyKQp9CgovLy8g5YmlIEFOU0kg6L2s5LmJ5bqP5YiX77yIQ1NJIC8gT1ND77yJCnB1YiBmbiBzdHJpcF9hbnNpKHRleHQ6ICZzdHIpIC0+IFN0cmluZyB7CiAgICBsZXQgbXV0IG91dCA9IFN0cmluZzo6d2l0aF9jYXBhY2l0eSh0ZXh0LmxlbigpKTsKICAgIGxldCBtdXQgY2hhcnMgPSB0ZXh0LmNoYXJzKCkucGVla2FibGUoKTsKICAgIHdoaWxlIGxldCBTb21lKGMpID0gY2hhcnMubmV4dCgpIHsKICAgICAgICBpZiBjICE9ICdceDFiJyB7CiAgICAgICAgICAgIG91dC5wdXNoKGMpOwogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgbWF0Y2ggY2hhcnMucGVlaygpLmNvcGllZCgpIHsKICAgICAgICAgICAgU29tZSgnWycpID0+IHsKICAgICAgICAgICAgICAgIC8vIENTSTogRVNDIFsg5Y+C5pWwIOS4remXtOWtl+iKgiDnu5PmnZ/lrZfoioIKICAgICAgICAgICAgICAgIGNoYXJzLm5leHQoKTsKICAgICAgICAgICAgICAgIHdoaWxlIGxldCBTb21lKCZjMikgPSBjaGFycy5wZWVrKCkgewogICAgICAgICAgICAgICAgICAgIGNoYXJzLm5leHQoKTsKICAgICAgICAgICAgICAgICAgICBpZiAoJ1x4NDAnLi49J1x4N2UnKS5jb250YWlucygmYzIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNvbWUoJ10nKSA9PiB7CiAgICAgICAgICAgICAgICAvLyBPU0M6IEVTQyBdIC4uLiBCRUwg5oiWIEVTQyBcCiAgICAgICAgICAgICAgICBjaGFycy5uZXh0KCk7CiAgICAgICAgICAgICAgICB3aGlsZSBsZXQgU29tZShjMikgPSBjaGFycy5uZXh0KCkgewogICAgICAgICAgICAgICAgICAgIGlmIGMyID09ICdceDA3JyB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiBjMiA9PSAnXHgxYicgewogICAgICAgICAgICAgICAgICAgICAgICAvLyBFU0MgXCDnu5PmnZ8KICAgICAgICAgICAgICAgICAgICAgICAgaWYgY2hhcnMucGVlaygpID09IFNvbWUoJidcXCcpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoYXJzLm5leHQoKTsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU29tZShfKSA9PiB7CiAgICAgICAgICAgICAgICBjaGFycy5uZXh0KCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTm9uZSA9PiB7fQogICAgICAgIH0KICAgIH0KICAgIG91dAp9CgovLy8g5Li05pe25paH5Lu277yIwqc4IHNoZWxsIOinhOiMgyA177ya5LiA5b6LIG1rdGVtcCArIOeZu+iusOa4heeQhu+8jOemgeWbuuWumui3r+W+hO+8iQpwdWIgc3RydWN0IFRlbXBGaWxlIHsKICAgIHB1YiBwYXRoOiBQYXRoQnVmLAp9CgppbXBsIFRlbXBGaWxlIHsKICAgIC8vLyDlnKggYFRNUERJUmDvvIjpu5jorqQgYC90bXBg77yJ5LiL5Yib5bu65ZSv5LiA5Li05pe25paH5Lu2CiAgICBwdWIgZm4gbmV3KHByZWZpeDogJnN0cikgLT4gUmVzdWx0PFRlbXBGaWxlPiB7CiAgICAgICAgbGV0IGRpciA9IHN0ZDo6ZW52Ojp2YXJfb3MoIlRNUERJUiIpCiAgICAgICAgICAgIC5tYXAoUGF0aEJ1Zjo6ZnJvbSkKICAgICAgICAgICAgLmZpbHRlcih8cHwgIXAuYXNfb3Nfc3RyKCkuaXNfZW1wdHkoKSkKICAgICAgICAgICAgLnVud3JhcF9vcl9lbHNlKHx8IFBhdGhCdWY6OmZyb20oIi90bXAiKSk7CiAgICAgICAgVGVtcEZpbGU6OmluX2RpcigmZGlyLCBwcmVmaXgpCiAgICB9CgogICAgLy8vIOWcqCoq5oyH5a6a55uu5b2VKirkuIvliJvlu7rllK/kuIDkuLTml7bmlofku7YKICAgIC8vLwogICAgLy8vIMKnNy40IOeahOOAjOWOn+WtkOabv+aNouOAjeimgeaxguS4tOaXtuaWh+S7tuS4juebruagh+WQjOWkhOS4gOS4quaWh+S7tuezu+e7n++8mgogICAgLy8vIGAvdG1wYCDlnKjlpJrmlbDlj5HooYzniYjkuIrmmK8gdG1wZnPvvIzot6jorr7lpIcgYHJlbmFtZWAg5Lya5LulIEVYREVWIOWksei0pe+8jAogICAgLy8vIOWboOatpOaWh+S7tuaBouWkjeWcuuaZr+W/hemhu+aKiuS4tOaXtuaWh+S7tuW7uuWcqOebruagh+ebruW9leWGheOAggogICAgcHViIGZuIGluX2RpcihkaXI6ICZQYXRoLCBwcmVmaXg6ICZzdHIpIC0+IFJlc3VsdDxUZW1wRmlsZT4gewogICAgICAgIGxldCBwaWQgPSBzdGQ6OnByb2Nlc3M6OmlkKCk7CiAgICAgICAgZm9yIGF0dGVtcHQgaW4gMC4uMTAwdTMyIHsKICAgICAgICAgICAgbGV0IG5hbm9zID0gc3RkOjp0aW1lOjpTeXN0ZW1UaW1lOjpub3coKQogICAgICAgICAgICAgICAgLmR1cmF0aW9uX3NpbmNlKHN0ZDo6dGltZTo6VU5JWF9FUE9DSCkKICAgICAgICAgICAgICAgIC5tYXAofGR8IGQuc3Vic2VjX25hbm9zKCkpCiAgICAgICAgICAgICAgICAudW53cmFwX29yKDApOwogICAgICAgICAgICBsZXQgcGF0aCA9IGRpci5qb2luKGZvcm1hdCEoIi57cHJlZml4fS57cGlkfS57bmFub3N9LnthdHRlbXB0fS50bXAiKSk7CiAgICAgICAgICAgIG1hdGNoIHN0ZDo6ZnM6Ok9wZW5PcHRpb25zOjpuZXcoKQogICAgICAgICAgICAgICAgLmNyZWF0ZV9uZXcodHJ1ZSkKICAgICAgICAgICAgICAgIC53cml0ZSh0cnVlKQogICAgICAgICAgICAgICAgLm9wZW4oJnBhdGgpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIE9rKF8pID0+IHJldHVybiBPayhUZW1wRmlsZSB7IHBhdGggfSksCiAgICAgICAgICAgICAgICBFcnIoZSkgaWYgZS5raW5kKCkgPT0gc3RkOjppbzo6RXJyb3JLaW5kOjpBbHJlYWR5RXhpc3RzID0+IGNvbnRpbnVlLAogICAgICAgICAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gRXJyKExwbUVycm9yOjpJbyB7CiAgICAgICAgICAgICAgICAgICAgICAgIG1zZzogZm9ybWF0ISgi5Yib5bu65Li05pe25paH5Lu2IHt9IOWksei0pToge2V9IiwgcGF0aC5kaXNwbGF5KCkpLAogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgRXJyKExwbUVycm9yOjpJbyB7CiAgICAgICAgICAgIG1zZzogIuWIm+W7uuS4tOaXtuaWh+S7tuWksei0pe+8mui/nue7remHjeivlSAxMDAg5qyh5LuN5Yay56qBIi50b19zdHJpbmcoKSwKICAgICAgICB9KQogICAgfQoKICAgIHB1YiBmbiByZWFkX3RvX3N0cmluZygmc2VsZikgLT4gU3RyaW5nIHsKICAgICAgICBzdGQ6OmZzOjpyZWFkX3RvX3N0cmluZygmc2VsZi5wYXRoKS51bndyYXBfb3JfZGVmYXVsdCgpCiAgICB9Cn0KCmltcGwgRHJvcCBmb3IgVGVtcEZpbGUgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZzZWxmLnBhdGgpOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBzdHJpcHNfYW5zaV9hbmRfY3IoKSB7CiAgICAgICAgbGV0IHJhdyA9ICJceDFiWzE7MzFt6ZSZ6K+vXHgxYlswbVxyXG4iOwogICAgICAgIGFzc2VydF9lcSEoY2xlYW5fbG9nKHJhdyksICLplJnor69cbiIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRlbXBfZmlsZV9pc19yZW1vdmVkX29uX2Ryb3AoKSB7CiAgICAgICAgbGV0IHBhdGggPSB7CiAgICAgICAgICAgIGxldCB0ID0gVGVtcEZpbGU6Om5ldygibHBtLXRlc3QiKS51bndyYXAoKTsKICAgICAgICAgICAgdC5wYXRoLmNsb25lKCkKICAgICAgICB9OwogICAgICAgIGFzc2VydCEoIXBhdGguZXhpc3RzKCkpOwogICAgfQp9Cg==
+//! §5.1 三层执行模型
+//!
+//! | 层 | 场景 | 机制 |
+//! |---|---|---|
+//! | 层1 | 交互操作（install/remove/up/rol） | 前台直 exec，原生 UI 直接面对用户，零拦截 |
+//! | 层2 | 查询操作（search/info/exists） | 单向管道 + 退出码判定 |
+//! | 层3 | 失败后处理 | 事后解析 stderr/日志（进程已退出无死锁） |
+//!
+//! **禁止 coproc 双向管道**：isatty 检测管道导致 solver 菜单不出现；
+//! sudo/GPG 读 `/dev/tty` 不走 stdin 会卡死；全双工转发缓冲满即死锁；
+//! 退出码两层转发易丢。
+//!
+//! Rust 落点：
+//! - 层1：`Command::status()` 继承 stdio（stdout 直通终端，stderr 落临时文件）
+//! - 层2：`Command::output()` 单向捕获 + 退出码判定
+//! - 层3：读临时文件里的 stderr 做分类与美化
+
+use crate::error::{LpmError, Result};
+use crate::logging::LogSession;
+use std::io::Write;
+use std::path::{Path, PathBuf};
+use std::process::{Command, Stdio};
+
+/// 一次执行的结局
+#[derive(Debug, Clone)]
+pub struct Outcome {
+    /// 退出码
+    pub rc: i32,
+    /// stdout（层2 使用）
+    pub stdout: String,
+    /// stderr（层1/层3 使用）
+    pub stderr: String,
+}
+
+impl Outcome {
+    pub fn ok(&self) -> bool {
+        self.rc == 0
+    }
+}
+
+/// 层1：前台执行（原生 UI 走 PTY，输出实时回显 + 留档）
+///
+/// 后端原生 UI（solver 菜单、GPG / license 提示）必须面对**真终端**，
+/// 所以这一层不能把 stdout 换成普通管道 —— [`crate::pty`] 用伪终端解决：
+/// 子进程看到的是 TTY，lpm 这一侧既能实时回显，也能把同一份输出写进日志。
+///
+/// `log` 为 `None` 时只是不留档，行为不变。
+pub fn run_foreground(
+    program: &str,
+    args: &[String],
+    envs: &[(String, String)],
+    log: &mut Option<LogSession>,
+) -> Result<Outcome> {
+    let mut cmd = Command::new(program);
+    cmd.args(args);
+    for (k, v) in envs {
+        cmd.env(k, v);
+    }
+
+    let (rows, cols) = crate::term::term_size();
+    let outcome = match crate::pty::run(&mut cmd, cols, rows, |bytes| {
+        // 实时回显：用户直接看到后端输出
+        let mut out = std::io::stdout().lock();
+        let _ = out.write_all(bytes);
+        let _ = out.flush();
+        // 同时留档
+        if let Some(l) = log.as_mut() {
+            l.append_bytes(bytes);
+        }
+    }) {
+        Ok(o) => o,
+        Err(e) => {
+            // PTY 不可用（受限容器 / 无 /dev/ptmx）→ 回退到直连执行。
+            // 留档是附加价值，绝不能因为它挡住操作本身。
+            crate::out::debug(format!("PTY 不可用（{e}），回退到直连执行"));
+            return legacy_foreground(program, args, envs, log);
+        }
+    };
+
+    if let Some(l) = log.as_mut() {
+        l.note_rc(outcome.rc);
+    }
+    Ok(Outcome {
+        rc: outcome.rc,
+        stdout: String::new(),
+        // PTY 把 stdout 与 stderr 合流了：失败摘要按合并后的输出给
+        stderr: outcome.output,
+    })
+}
+
+/// 层1 回退路径：没有 PTY 时直连执行（stdout 继承终端，stderr 落临时文件）
+fn legacy_foreground(
+    program: &str,
+    args: &[String],
+    envs: &[(String, String)],
+    log: &mut Option<LogSession>,
+) -> Result<Outcome> {
+    let errfile = TempFile::new("lpm-stderr")?;
+    let status = {
+        let mut cmd = Command::new(program);
+        cmd.args(args)
+            .stdin(Stdio::inherit())
+            .stdout(Stdio::inherit())
+            .stderr(Stdio::from(std::fs::File::create(&errfile.path)?));
+        for (k, v) in envs {
+            cmd.env(k, v);
+        }
+        cmd.status().map_err(|e| LpmError::Io {
+            msg: format!("执行 {program} 失败: {e}"),
+        })?
+    };
+    let stderr = std::fs::read_to_string(&errfile.path).unwrap_or_default();
+    // 后端的 stderr 一定要让用户看到（成功路径尤其重要：仓库警告、GPG 提示等
+    // 在 rc=0 时也没有别的出口）。失败路径的摘要由调用方补充。
+    if !stderr.trim().is_empty() {
+        let mut err = std::io::stderr().lock();
+        let _ = err.write_all(stderr.as_bytes());
+        let _ = err.flush();
+        if let Some(l) = log.as_mut() {
+            l.append(&stderr);
+        }
+    }
+    let rc = status.code().unwrap_or(-1);
+    if let Some(l) = log.as_mut() {
+        l.note_rc(rc);
+    }
+    Ok(Outcome {
+        rc,
+        stdout: String::new(),
+        stderr,
+    })
+}
+
+/// 层2：单向管道捕获（查询类操作）
+pub fn run_capture(program: &str, args: &[String], envs: &[(String, String)]) -> Result<Outcome> {
+    let mut no_log: Option<LogSession> = None;
+    capture_inner(program, args, envs, &mut no_log)
+}
+
+/// 层2 + 留档
+pub fn run_capture_logged(
+    program: &str,
+    args: &[String],
+    envs: &[(String, String)],
+    log: &mut Option<LogSession>,
+) -> Result<Outcome> {
+    capture_inner(program, args, envs, log)
+}
+
+fn capture_inner(
+    program: &str,
+    args: &[String],
+    envs: &[(String, String)],
+    log: &mut Option<LogSession>,
+) -> Result<Outcome> {
+    let out = {
+        let mut cmd = Command::new(program);
+        cmd.args(args)
+            .stdin(Stdio::null())
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped());
+        for (k, v) in envs {
+            cmd.env(k, v);
+        }
+        cmd.output().map_err(|e| LpmError::Io {
+            msg: format!("执行 {program} 失败: {e}"),
+        })?
+    };
+    let outcome = Outcome {
+        rc: out.status.code().unwrap_or(-1),
+        stdout: String::from_utf8_lossy(&out.stdout).to_string(),
+        stderr: String::from_utf8_lossy(&out.stderr).to_string(),
+    };
+    if let Some(l) = log.as_mut() {
+        l.append(&outcome.stdout);
+        l.append(&outcome.stderr);
+        l.note_rc(outcome.rc);
+    }
+    Ok(outcome)
+}
+
+/// §5.2 坑2/坑3：去 CRLF（ONLCR → CRLF）+ 剥 ANSI 转义序列
+pub fn clean_log(text: &str) -> String {
+    let no_cr: String = text.chars().filter(|c| *c != '\r').collect();
+    strip_ansi(&no_cr)
+}
+
+/// 剥 ANSI 转义序列（CSI / OSC）
+pub fn strip_ansi(text: &str) -> String {
+    let mut out = String::with_capacity(text.len());
+    let mut chars = text.chars().peekable();
+    while let Some(c) = chars.next() {
+        if c != '\x1b' {
+            out.push(c);
+            continue;
+        }
+        match chars.peek().copied() {
+            Some('[') => {
+                // CSI: ESC [ 参数 中间字节 结束字节
+                chars.next();
+                while let Some(&c2) = chars.peek() {
+                    chars.next();
+                    if ('\x40'..='\x7e').contains(&c2) {
+                        break;
+                    }
+                }
+            }
+            Some(']') => {
+                // OSC: ESC ] ... BEL 或 ESC \
+                chars.next();
+                while let Some(c2) = chars.next() {
+                    if c2 == '\x07' {
+                        break;
+                    }
+                    if c2 == '\x1b' {
+                        // ESC \ 结束
+                        if chars.peek() == Some(&'\\') {
+                            chars.next();
+                        }
+                        break;
+                    }
+                }
+            }
+            Some(_) => {
+                chars.next();
+            }
+            None => {}
+        }
+    }
+    out
+}
+
+/// 临时文件（§8 shell 规范 5：一律 mktemp + 登记清理，禁固定路径）
+pub struct TempFile {
+    pub path: PathBuf,
+}
+
+impl TempFile {
+    /// 在 `TMPDIR`（默认 `/tmp`）下创建唯一临时文件
+    pub fn new(prefix: &str) -> Result<TempFile> {
+        let dir = std::env::var_os("TMPDIR")
+            .map(PathBuf::from)
+            .filter(|p| !p.as_os_str().is_empty())
+            .unwrap_or_else(|| PathBuf::from("/tmp"));
+        TempFile::in_dir(&dir, prefix)
+    }
+
+    /// 在**指定目录**下创建唯一临时文件
+    ///
+    /// §7.4 的「原子替换」要求临时文件与目标同处一个文件系统：
+    /// `/tmp` 在多数发行版上是 tmpfs，跨设备 `rename` 会以 EXDEV 失败，
+    /// 因此文件恢复场景必须把临时文件建在目标目录内。
+    pub fn in_dir(dir: &Path, prefix: &str) -> Result<TempFile> {
+        let pid = std::process::id();
+        for attempt in 0..100u32 {
+            let nanos = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map(|d| d.subsec_nanos())
+                .unwrap_or(0);
+            let path = dir.join(format!(".{prefix}.{pid}.{nanos}.{attempt}.tmp"));
+            match std::fs::OpenOptions::new()
+                .create_new(true)
+                .write(true)
+                .open(&path)
+            {
+                Ok(_) => return Ok(TempFile { path }),
+                Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => continue,
+                Err(e) => {
+                    return Err(LpmError::Io {
+                        msg: format!("创建临时文件 {} 失败: {e}", path.display()),
+                    })
+                }
+            }
+        }
+        Err(LpmError::Io {
+            msg: "创建临时文件失败：连续重试 100 次仍冲突".to_string(),
+        })
+    }
+
+    pub fn read_to_string(&self) -> String {
+        std::fs::read_to_string(&self.path).unwrap_or_default()
+    }
+}
+
+impl Drop for TempFile {
+    fn drop(&mut self) {
+        let _ = std::fs::remove_file(&self.path);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn strips_ansi_and_cr() {
+        let raw = "\x1b[1;31m错误\x1b[0m\r\n";
+        assert_eq!(clean_log(raw), "错误\n");
+    }
+
+    #[test]
+    fn temp_file_is_removed_on_drop() {
+        let path = {
+            let t = TempFile::new("lpm-test").unwrap();
+            t.path.clone()
+        };
+        assert!(!path.exists());
+    }
+}

@@ -1,1 +1,565 @@
-Ly8hIMKnMy41IGAvZXRjL2xwbS5kL2NvbmZpZy50b21sYCDor7vlhpkKLy8hCi8vISDnoazmgKfopoHmsYLvvIjCpzMuNCAvIMKnMTAuMiAjMTTvvInvvJoKLy8hIC0g6YWN572u5YaZ5YWlID0gYG1rdGVtcGAg5Li05pe25paH5Lu2ICsgYGZsb2NrYCDkuLLooYzljJYgKyBgbXZgIOWOn+WtkOabv+aNogovLyEgLSDphY3nva7mlofku7bmnKzkvZPnlLHnqIvluo/lnKgqKuesrOS4gOasoSByb290IOWQr+WKqCoq5pe255Sf5oiQ77yM5YyF566h55CG5Zmo5LiN55u05o6l5Yib5bu6Ci8vIQovLyEgVE9NTCDop6PmnpDlj6rlrp7njrDmnKzpobnnm67pnIDopoHnmoTlrZDpm4bvvIhga2V5ID0gdmFsdWVgIC8gYFtzZWN0aW9uXWAgLyDlrZfnrKbkuLIgLyDluIPlsJQgLyDmlbTmlbDvvInvvIwKLy8hIOS7peS/neaMgeKAnOe6ryBSdXN0IOS8mOWFiO+8jOWwvemHj+WHj+WwkeS+nei1lumdouKAne+8iMKnOC4x77yJ44CCCgp1c2UgY3JhdGU6OmVycm9yOjp7THBtRXJyb3IsIFJlc3VsdH07CnVzZSBzdGQ6OmNvbGxlY3Rpb25zOjpCVHJlZU1hcDsKdXNlIHN0ZDo6aW86OldyaXRlOwp1c2Ugc3RkOjpwYXRoOjp7UGF0aCwgUGF0aEJ1Zn07CgovLy8gwqc2LjIgYFtyZWNvdmVyeV1gIOaute+8mmAtZnJgIOaWh+S7tuaBouWkjeeahOadpea6kCAvIOmVnOWDjyAvIOi2heaXtiAvIOmHjeivlSAvIOagoemqjOW8gOWFswovLy8KLy8vIDAueCDkuI3lrp7njrAgYC1mcmDvvIjkvp3otZYgwqc5LjEg55qE57qvIFJ1c3Qg572R57uc5qCI77yJ77yM6L+Z5LiA5q615Li6IDEueCDpooTnlZnvvIwKLy8vIOacrOeJiOacrOWGmeWFpeS9huS4jeS9v+eUqOOAggojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIFBhcnRpYWxFcSwgRXEpXQpwdWIgc3RydWN0IFJlY292ZXJ5Q29uZmlnIHsKICAgIC8vLyDmgaLlpI3mupAgYmFzZSBVUkzvvIjkuI4gYG1hbmlmZXN0X3VybGAg6YWN5ZCI77yJCiAgICBwdWIgYmFzZV91cmw6IFN0cmluZywKICAgIC8vLyDniYjmnKzmuIXljZXnmoQgVVJM77yI56m6ID0g5LuOIGBiYXNlX3VybGAg5rS+55Sf77yJCiAgICBwdWIgbWFuaWZlc3RfdXJsOiBTdHJpbmcsCiAgICAvLy8g6ZWc5YOP5YmN57yA77yI56m6ID0g55u05o6l55SoIGBiYXNlX3VybGDvvIkKICAgIHB1YiBtaXJyb3JfcHJlZml4OiBTdHJpbmcsCiAgICAvLy8g5Luj55CG77yI56m6ID0g5LiN5L2/55So77yb6KeE5qC85pyq5YiX77yM5L+d55WZ5Li66aKd5aSW6IO95Yqb77yJCiAgICBwdWIgcHJveHk6IE9wdGlvbjxTdHJpbmc+LAogICAgLy8vIOS4i+i9vei2heaXtu+8iOenku+8iQogICAgcHViIHRpbWVvdXRfc2VjczogdTY0LAogICAgLy8vIOS9jumAn+S/neaKpOmYiOWAvO+8iOWtl+iKgi/np5LvvIkKICAgIHB1YiBsb3dfc3BlZWRfbGltaXQ6IHU2NCwKICAgIC8vLyDkvY7pgJ/kv53miqTnmoTliKTlrprnqpflj6PvvIjnp5LvvIkKICAgIHB1YiBsb3dfc3BlZWRfdGltZV9zZWNzOiB1NjQsCiAgICAvLy8g6YeN6K+V5qyh5pWwCiAgICBwdWIgcmV0cnk6IHUzMiwKICAgIC8vLyDmnIDlpKfph43lrprlkJHmrKHmlbAKICAgIHB1YiBtYXhfcmVkaXJlY3RzOiB1MzIsCiAgICAvLy8g5piv5ZCm5qCh6aqMIFNIQTI1NgogICAgcHViIHZlcmlmeV9zaGEyNTY6IGJvb2wsCn0KCmltcGwgRGVmYXVsdCBmb3IgUmVjb3ZlcnlDb25maWcgewogICAgZm4gZGVmYXVsdCgpIC0+IFNlbGYgewogICAgICAgIFJlY292ZXJ5Q29uZmlnIHsKICAgICAgICAgICAgYmFzZV91cmw6IGNyYXRlOjpSRUNPVkVSWV9TT1VSQ0VfREVGQVVMVC50b19zdHJpbmcoKSwKICAgICAgICAgICAgbWFuaWZlc3RfdXJsOiBTdHJpbmc6Om5ldygpLAogICAgICAgICAgICBtaXJyb3JfcHJlZml4OiBTdHJpbmc6Om5ldygpLAogICAgICAgICAgICBwcm94eTogTm9uZSwKICAgICAgICAgICAgdGltZW91dF9zZWNzOiAzMCwKICAgICAgICAgICAgbG93X3NwZWVkX2xpbWl0OiAxMDI0LAogICAgICAgICAgICBsb3dfc3BlZWRfdGltZV9zZWNzOiAzMCwKICAgICAgICAgICAgcmV0cnk6IDIsCiAgICAgICAgICAgIG1heF9yZWRpcmVjdHM6IDUsCiAgICAgICAgICAgIHZlcmlmeV9zaGEyNTY6IHRydWUsCiAgICAgICAgfQogICAgfQp9CgovLy8gwqc2LjIgYFtjb25maWddYCDmrrXvvJrov5DooYzml7bphY3nva4KI1tkZXJpdmUoRGVidWcsIENsb25lLCBQYXJ0aWFsRXEsIEVxKV0KcHViIHN0cnVjdCBSdW50aW1lQ29uZmlnIHsKICAgIC8vLyDlj5HooYzniYggSUQKICAgIHB1YiBvczogU3RyaW5nLAogICAgLy8vIOmFjee9ruiusOW/hueahOWQjuerr++8iMKnNy4xIOS8mOWFiOe6p+mTvueahOS4gOeOr++8iQogICAgcHViIHBhY19tYW46IE9wdGlvbjxTdHJpbmc+LAogICAgLy8vIOezu+e7n+aooeWei++8m2BOb25lYCA9IOi3n+maj+aOoua1i+e7k+aenAogICAgLy8vCiAgICAvLy8g5YWB6K645omL5Yqo6KaG55uW77yI5L6/5LqO5rWL6K+V77yJ77yM5L2G5LiOIGBvc2Ag55qE6buY6K6k5qih5Z6L5Yay56qB5pe26KaB6K2m5ZGK44CCCiAgICBwdWIgbW9kZWw6IE9wdGlvbjxjcmF0ZTo6ZGV0ZWN0OjpNb2RlbD4sCiAgICAvLy8gdHJ1ZSA9IFBvbGtpdCDlm77lvaLljJbmj5DmnYPvvJtmYWxzZSA9IHN1ZG8gLyDnm7TmjqXopoHmsYIgcm9vdAogICAgcHViIHJvb3Q6IGJvb2wsCn0KCmltcGwgRGVmYXVsdCBmb3IgUnVudGltZUNvbmZpZyB7CiAgICBmbiBkZWZhdWx0KCkgLT4gU2VsZiB7CiAgICAgICAgUnVudGltZUNvbmZpZyB7CiAgICAgICAgICAgIG9zOiBTdHJpbmc6Om5ldygpLAogICAgICAgICAgICBwYWNfbWFuOiBOb25lLAogICAgICAgICAgICBtb2RlbDogTm9uZSwKICAgICAgICAgICAgcm9vdDogdHJ1ZSwKICAgICAgICB9CiAgICB9Cn0KCi8vLyBgL2V0Yy9scG0uZC9jb25maWcudG9tbGAg55qE5YaF5a2Y6KGo56S6CiNbZGVyaXZlKERlYnVnLCBDbG9uZSldCnB1YiBzdHJ1Y3QgQ29uZmlnIHsKICAgIC8vLyBgY29uZmlnX3ZlcnNpb25gCiAgICBwdWIgY29uZmlnX3ZlcnNpb246IGk2NCwKICAgIC8vLyBgW2NvbmZpZ11gCiAgICBwdWIgY29uZmlnOiBSdW50aW1lQ29uZmlnLAogICAgLy8vIGBbcmVjb3ZlcnldYAogICAgcHViIHJlY292ZXJ5OiBSZWNvdmVyeUNvbmZpZywKfQoKaW1wbCBEZWZhdWx0IGZvciBDb25maWcgewogICAgZm4gZGVmYXVsdCgpIC0+IFNlbGYgewogICAgICAgIENvbmZpZyB7CiAgICAgICAgICAgIGNvbmZpZ192ZXJzaW9uOiAxLAogICAgICAgICAgICBjb25maWc6IFJ1bnRpbWVDb25maWc6OmRlZmF1bHQoKSwKICAgICAgICAgICAgcmVjb3Zlcnk6IFJlY292ZXJ5Q29uZmlnOjpkZWZhdWx0KCksCiAgICAgICAgfQogICAgfQp9CgovLy8gwqc2LjLvvJrlj5HooYzniYgg4oaSIOm7mOiupOezu+e7n+aooeWeiwpwdWIgZm4gZGVmYXVsdF9tb2RlbF9mb3Iob3M6ICZzdHIpIC0+IE9wdGlvbjxjcmF0ZTo6ZGV0ZWN0OjpNb2RlbD4gewogICAgdXNlIGNyYXRlOjpkZXRlY3Q6Ok1vZGVsOwogICAgbWF0Y2ggb3MgewogICAgICAgICJvcGVuc3VzZS10dW1ibGV3ZWVkIiA9PiBTb21lKE1vZGVsOjpSb2xsaW5nKSwKICAgICAgICAib3BlbnN1c2UtbGVhcCIgfCAic2xlcyIgPT4gU29tZShNb2RlbDo6Rml4ZWQpLAogICAgICAgICJhcmNoIiB8ICJjYWNoeW9zIiB8ICJlbmRlYXZvdXJvcyIgfCAibWFuamFybyIgPT4gU29tZShNb2RlbDo6Um9sbGluZyksCiAgICAgICAgImRlYmlhbiIgfCAidWJ1bnR1IiB8ICJsaW51eG1pbnQiID0+IFNvbWUoTW9kZWw6OkZpeGVkKSwKICAgICAgICAiZmVkb3JhIiB8ICJyaGVsIiB8ICJjZW50b3MiID0+IFNvbWUoTW9kZWw6OkZpeGVkKSwKICAgICAgICAiYWxwaW5lIiA9PiBTb21lKE1vZGVsOjpGaXhlZCksCiAgICAgICAgIm5peG9zIiA9PiBTb21lKE1vZGVsOjpEeW5hbWljKSwKICAgICAgICBfID0+IE5vbmUsCiAgICB9Cn0KCi8vLyDCpzYuMu+8mumFjee9rueahCBgbW9kZWxgIOS4juWPkeihjOeJiOm7mOiupOaooeWei+WGsueqgeaXtue7meWHuuitpuWRiuaWh+ahiAovLy8KLy8vIOi/lOWbniBgTm9uZWAg6KGo56S65LiN5Yay56qB77yI5pyq55+l55qEIGBvc2Ag5Lmf566X5LiN5Yay56qBIOKAlOKAlCDmjqLmtYvpmLbmrrXkvJrlj6booYzmi5Lnu53vvInjgIIKcHViIGZuIG1vZGVsX2NvbmZsaWN0KG9zOiAmc3RyLCBtb2RlbDogY3JhdGU6OmRldGVjdDo6TW9kZWwpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIHVzZSBjcmF0ZTo6ZGV0ZWN0OjpNb2RlbDsKICAgIGxldCBkZWZhdWx0ID0gZGVmYXVsdF9tb2RlbF9mb3Iob3MpPzsKICAgIGlmIGRlZmF1bHQgPT0gbW9kZWwgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbGV0IGtpbmQgPSBtYXRjaCAoZGVmYXVsdCwgbW9kZWwpIHsKICAgICAgICAoTW9kZWw6OlJvbGxpbmcsIE1vZGVsOjpGaXhlZCkgPT4gIlR1bWJsZXdlZWQg6YWNIGZpeGVkIOWPr+iDveivr+i3kSB1cO+8iOa7muWKqOezu+e7n+W6lOi1sCByb2zvvIkiLAogICAgICAgIChNb2RlbDo6Rml4ZWQsIE1vZGVsOjpSb2xsaW5nKSA9PiAi5Zu65a6a5Y+R6KGM54mI6YWNIHJvbGxpbmcg5Y+v6IO96K+v6LeRIHJvbO+8iOW6lOi1sCB1cO+8iSIsCiAgICAgICAgKE1vZGVsOjpEeW5hbWljLCBfKSA9PiAi6Z2eIE5peE9TIOezu+e7n+mFjSBkeW5hbWljIOS8mui1sCBOaXgg5Y+M6L2o6K+t5LmJIiwKICAgICAgICAoXywgTW9kZWw6OkR5bmFtaWMpID0+ICJOaXhPUyDmlLnmiJAgZHluYW1pYyDku6XlpJbnmoTmqKHlnovlsIblpLHljrvlj4zovajor63kuYkiLAogICAgICAgIF8gPT4gIuS4juivpeWPkeihjOeJiOeahOm7mOiupOaooeWei+S4jeS4gOiHtCIsCiAgICB9OwogICAgU29tZShmb3JtYXQhKAogICAgICAgICLphY3nva7nmoQgbW9kZWwgPSB7fSDkuI7lj5HooYzniYgge29zfSDnmoTpu5jorqTmqKHlnosgKHt9KSDlhrLnqoHvvJp7a2luZH3jgIIiLAogICAgICAgIG1vZGVsLm5hbWUoKSwKICAgICAgICBkZWZhdWx0Lm5hbWUoKQogICAgKSkKfQoKLy8vIOi/t+S9oCBUT01MIOWAvAojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIFBhcnRpYWxFcSldCnB1YiBlbnVtIFRvbWxWYWx1ZSB7CiAgICBTdHIoU3RyaW5nKSwKICAgIEJvb2woYm9vbCksCiAgICBJbnQoaTY0KSwKICAgIEZsb2F0KGY2NCksCiAgICAvLy8g5peg5rOV6Kej5p6Q55qE5YC877yM5oyJ5a2X56ym5Liy5Y6f5qC35L+d55WZCiAgICBSYXcoU3RyaW5nKSwKfQoKaW1wbCBUb21sVmFsdWUgewogICAgcHViIGZuIGFzX3N0cigmc2VsZikgLT4gT3B0aW9uPCZzdHI+IHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgVG9tbFZhbHVlOjpTdHIocykgfCBUb21sVmFsdWU6OlJhdyhzKSA9PiBTb21lKHMpLAogICAgICAgICAgICBfID0+IE5vbmUsCiAgICAgICAgfQogICAgfQogICAgcHViIGZuIGFzX2Jvb2woJnNlbGYpIC0+IE9wdGlvbjxib29sPiB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIFRvbWxWYWx1ZTo6Qm9vbChiKSA9PiBTb21lKCpiKSwKICAgICAgICAgICAgXyA9PiBOb25lLAogICAgICAgIH0KICAgIH0KICAgIHB1YiBmbiBhc19pbnQoJnNlbGYpIC0+IE9wdGlvbjxpNjQ+IHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgVG9tbFZhbHVlOjpJbnQoaSkgPT4gU29tZSgqaSksCiAgICAgICAgICAgIF8gPT4gTm9uZSwKICAgICAgICB9CiAgICB9Cn0KCi8vLyDov7fkvaAgVE9NTCDmlofmoaPvvJpgc2VjdGlvbiAtPiBrZXkgLT4gdmFsdWVgCnB1YiB0eXBlIFRvbWxEb2MgPSBCVHJlZU1hcDxTdHJpbmcsIEJUcmVlTWFwPFN0cmluZywgVG9tbFZhbHVlPj47CgovLy8g6Kej5p6QIFRPTUwg5a2Q6ZuGCnB1YiBmbiBwYXJzZV90b21sKHRleHQ6ICZzdHIpIC0+IFRvbWxEb2MgewogICAgbGV0IG11dCBkb2M6IFRvbWxEb2MgPSBCVHJlZU1hcDo6bmV3KCk7CiAgICBsZXQgbXV0IHNlY3Rpb24gPSBTdHJpbmc6Om5ldygpOwogICAgZm9yIHJhd19saW5lIGluIHRleHQubGluZXMoKSB7CiAgICAgICAgbGV0IGxpbmUgPSBzdHJpcF9jb21tZW50KHJhd19saW5lKS50cmltKCkudG9fc3RyaW5nKCk7CiAgICAgICAgaWYgbGluZS5pc19lbXB0eSgpIHsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIGlmIGxpbmUuc3RhcnRzX3dpdGgoJ1snKSB7CiAgICAgICAgICAgIGlmIGxldCBTb21lKGVuZCkgPSBsaW5lLmZpbmQoJ10nKSB7CiAgICAgICAgICAgICAgICBsZXQgbmFtZSA9IGxpbmVbMS4uZW5kXS50cmltKCkudHJpbV9tYXRjaGVzKCciJykudG9fc3RyaW5nKCk7CiAgICAgICAgICAgICAgICBzZWN0aW9uID0gbmFtZTsKICAgICAgICAgICAgICAgIGRvYy5lbnRyeShzZWN0aW9uLmNsb25lKCkpLm9yX2RlZmF1bHQoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgbGV0IFNvbWUoKGssIHYpKSA9IGxpbmUuc3BsaXRfb25jZSgnPScpIGVsc2UgewogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9OwogICAgICAgIGxldCBrZXkgPSBrLnRyaW0oKS50cmltX21hdGNoZXMoJyInKS50b19zdHJpbmcoKTsKICAgICAgICBsZXQgdmFsdWUgPSBwYXJzZV92YWx1ZSh2LnRyaW0oKSk7CiAgICAgICAgZG9jLmVudHJ5KHNlY3Rpb24uY2xvbmUoKSkub3JfZGVmYXVsdCgpLmluc2VydChrZXksIHZhbHVlKTsKICAgIH0KICAgIGRvYwp9CgovLy8g5Y675o6J6KGM5bC+5rOo6YeK77yI5LiN5aSE55CG5a2X56ym5Liy5YaF55qEIGAjYO+8jOacrOmhueebrumFjee9ruS4jeWQq+atpOWcuuaZr++8iQpmbiBzdHJpcF9jb21tZW50KGxpbmU6ICZzdHIpIC0+ICZzdHIgewogICAgbGV0IGJ5dGVzID0gbGluZS5hc19ieXRlcygpOwogICAgbGV0IG11dCBpbl9zdHIgPSBmYWxzZTsKICAgIGxldCBtdXQgcXVvdGUgPSBiJyInOwogICAgZm9yIChpLCAmYikgaW4gYnl0ZXMuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICBpZiBpbl9zdHIgewogICAgICAgICAgICBpZiBiID09IHF1b3RlIHsKICAgICAgICAgICAgICAgIGluX3N0ciA9IGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmIGIgPT0gYiciJyB8fCBiID09IGInXCcnIHsKICAgICAgICAgICAgaW5fc3RyID0gdHJ1ZTsKICAgICAgICAgICAgcXVvdGUgPSBiOwogICAgICAgIH0gZWxzZSBpZiBiID09IGInIycgewogICAgICAgICAgICByZXR1cm4gJmxpbmVbLi5pXTsKICAgICAgICB9CiAgICB9CiAgICBsaW5lCn0KCmZuIHBhcnNlX3ZhbHVlKHY6ICZzdHIpIC0+IFRvbWxWYWx1ZSB7CiAgICBpZiB2LmxlbigpID49IDIgJiYgdi5zdGFydHNfd2l0aCgnIicpICYmIHYuZW5kc193aXRoKCciJykgewogICAgICAgIHJldHVybiBUb21sVmFsdWU6OlN0cih2WzEuLnYubGVuKCkgLSAxXS50b19zdHJpbmcoKSk7CiAgICB9CiAgICBpZiB2LmxlbigpID49IDIgJiYgdi5zdGFydHNfd2l0aCgnXCcnKSAmJiB2LmVuZHNfd2l0aCgnXCcnKSB7CiAgICAgICAgcmV0dXJuIFRvbWxWYWx1ZTo6U3RyKHZbMS4udi5sZW4oKSAtIDFdLnRvX3N0cmluZygpKTsKICAgIH0KICAgIG1hdGNoIHYgewogICAgICAgICJ0cnVlIiA9PiByZXR1cm4gVG9tbFZhbHVlOjpCb29sKHRydWUpLAogICAgICAgICJmYWxzZSIgPT4gcmV0dXJuIFRvbWxWYWx1ZTo6Qm9vbChmYWxzZSksCiAgICAgICAgXyA9PiB7fQogICAgfQogICAgaWYgbGV0IE9rKGkpID0gdi5wYXJzZTo6PGk2ND4oKSB7CiAgICAgICAgcmV0dXJuIFRvbWxWYWx1ZTo6SW50KGkpOwogICAgfQogICAgaWYgbGV0IE9rKGYpID0gdi5wYXJzZTo6PGY2ND4oKSB7CiAgICAgICAgcmV0dXJuIFRvbWxWYWx1ZTo6RmxvYXQoZik7CiAgICB9CiAgICBUb21sVmFsdWU6OlJhdyh2LnRvX3N0cmluZygpKQp9CgovLy8g55SxIFRPTUwg5paH5qGj5p6E6YCg6YWN572uCnB1YiBmbiBjb25maWdfZnJvbV9kb2MoZG9jOiAmVG9tbERvYykgLT4gQ29uZmlnIHsKICAgIGxldCBtdXQgY2ZnID0gQ29uZmlnOjpkZWZhdWx0KCk7CiAgICBpZiBsZXQgU29tZSh2KSA9IGRvYwogICAgICAgIC5nZXQoIiIpCiAgICAgICAgLmFuZF90aGVuKHxzfCBzLmdldCgiY29uZmlnX3ZlcnNpb24iKSkKICAgICAgICAuYW5kX3RoZW4ofHZ8IHYuYXNfaW50KCkpCiAgICB7CiAgICAgICAgY2ZnLmNvbmZpZ192ZXJzaW9uID0gdjsKICAgIH0KICAgIC8vIMKnNi4y77ya5Y+q6K6k5paw5qC85byPIGBbY29uZmlnXWDvvIjmnKzniYjlsJrmnKrlj5HluIPvvIzmsqHmnInlrZjph4/phY3nva7pnIDopoHlhbzlrrnvvIkKICAgIGlmIGxldCBTb21lKGMpID0gZG9jLmdldCgiY29uZmlnIikgewogICAgICAgIGlmIGxldCBTb21lKHYpID0gYy5nZXQoIm9zIikuYW5kX3RoZW4ofHZ8IHYuYXNfc3RyKCkpIHsKICAgICAgICAgICAgY2ZnLmNvbmZpZy5vcyA9IHYudG9fc3RyaW5nKCk7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKHYpID0gYy5nZXQoInBhYy1tYW4iKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkgewogICAgICAgICAgICBjZmcuY29uZmlnLnBhY19tYW4gPSBTb21lKHYudG9fc3RyaW5nKCkpOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZSh2KSA9IGMuZ2V0KCJtb2RlbCIpLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKSB7CiAgICAgICAgICAgIGNmZy5jb25maWcubW9kZWwgPSBjcmF0ZTo6ZGV0ZWN0OjpNb2RlbDo6ZnJvbV9uYW1lKHYpOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZSh2KSA9IGMuZ2V0KCJyb290IikuYW5kX3RoZW4ofHZ8IHYuYXNfYm9vbCgpKSB7CiAgICAgICAgICAgIGNmZy5jb25maWcucm9vdCA9IHY7CiAgICAgICAgfQogICAgfQogICAgaWYgbGV0IFNvbWUocmVjKSA9IGRvYy5nZXQoInJlY292ZXJ5IikgewogICAgICAgIGlmIGxldCBTb21lKHYpID0gcmVjLmdldCgiYmFzZV91cmwiKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkgewogICAgICAgICAgICBjZmcucmVjb3ZlcnkuYmFzZV91cmwgPSB2LnRvX3N0cmluZygpOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZSh2KSA9IHJlYy5nZXQoIm1hbmlmZXN0X3VybCIpLmFuZF90aGVuKHx2fCB2LmFzX3N0cigpKSB7CiAgICAgICAgICAgIGNmZy5yZWNvdmVyeS5tYW5pZmVzdF91cmwgPSB2LnRvX3N0cmluZygpOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZSh2KSA9IHJlYy5nZXQoIm1pcnJvcl9wcmVmaXgiKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkgewogICAgICAgICAgICBjZmcucmVjb3ZlcnkubWlycm9yX3ByZWZpeCA9IHYudG9fc3RyaW5nKCk7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKHYpID0gcmVjLmdldCgicHJveHkiKS5hbmRfdGhlbih8dnwgdi5hc19zdHIoKSkgewogICAgICAgICAgICBjZmcucmVjb3ZlcnkucHJveHkgPSBpZiB2LmlzX2VtcHR5KCkgewogICAgICAgICAgICAgICAgTm9uZQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgU29tZSh2LnRvX3N0cmluZygpKQogICAgICAgICAgICB9OwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZSh2KSA9IHJlYy5nZXQoInRpbWVvdXRfc2VjcyIpLmFuZF90aGVuKHx2fCB2LmFzX2ludCgpKSB7CiAgICAgICAgICAgIGNmZy5yZWNvdmVyeS50aW1lb3V0X3NlY3MgPSB2Lm1heCgxKSBhcyB1NjQ7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKHYpID0gcmVjLmdldCgibG93X3NwZWVkX2xpbWl0IikuYW5kX3RoZW4ofHZ8IHYuYXNfaW50KCkpIHsKICAgICAgICAgICAgY2ZnLnJlY292ZXJ5Lmxvd19zcGVlZF9saW1pdCA9IHYubWF4KDApIGFzIHU2NDsKICAgICAgICB9CiAgICAgICAgaWYgbGV0IFNvbWUodikgPSByZWMuZ2V0KCJsb3dfc3BlZWRfdGltZV9zZWNzIikuYW5kX3RoZW4ofHZ8IHYuYXNfaW50KCkpIHsKICAgICAgICAgICAgY2ZnLnJlY292ZXJ5Lmxvd19zcGVlZF90aW1lX3NlY3MgPSB2Lm1heCgxKSBhcyB1NjQ7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKHYpID0gcmVjLmdldCgicmV0cnkiKS5hbmRfdGhlbih8dnwgdi5hc19pbnQoKSkgewogICAgICAgICAgICBjZmcucmVjb3ZlcnkucmV0cnkgPSB2Lm1heCgwKSBhcyB1MzI7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKHYpID0gcmVjLmdldCgibWF4X3JlZGlyZWN0cyIpLmFuZF90aGVuKHx2fCB2LmFzX2ludCgpKSB7CiAgICAgICAgICAgIGNmZy5yZWNvdmVyeS5tYXhfcmVkaXJlY3RzID0gdi5tYXgoMCkgYXMgdTMyOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZSh2KSA9IHJlYy5nZXQoInZlcmlmeV9zaGEyNTYiKS5hbmRfdGhlbih8dnwgdi5hc19ib29sKCkpIHsKICAgICAgICAgICAgY2ZnLnJlY292ZXJ5LnZlcmlmeV9zaGEyNTYgPSB2OwogICAgICAgIH0KICAgIH0KICAgIGNmZwp9CgovLy8g5bqP5YiX5YyW6YWN572u77yIwqczLjUg55qE5paH5Lu25qC85byP77yJCnB1YiBmbiBjb25maWdfdG9fdG9tbChjZmc6ICZDb25maWcpIC0+IFN0cmluZyB7CiAgICBsZXQgbXV0IHMgPSBTdHJpbmc6Om5ldygpOwogICAgcy5wdXNoX3N0cigiY29uZmlnX3ZlcnNpb24gPSAiKTsKICAgIHMucHVzaF9zdHIoJmNmZy5jb25maWdfdmVyc2lvbi50b19zdHJpbmcoKSk7CiAgICBzLnB1c2hfc3RyKCJcblxuW2NvbmZpZ11cbiIpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgib3MgPSBcInt9XCJcbiIsIGVzY2FwZSgmY2ZnLmNvbmZpZy5vcykpKTsKICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoCiAgICAgICAgInBhYy1tYW4gPSBcInt9XCJcbiIsCiAgICAgICAgZXNjYXBlKGNmZy5jb25maWcucGFjX21hbi5hc19kZXJlZigpLnVud3JhcF9vcigiIikpCiAgICApKTsKICAgIGlmIGxldCBTb21lKG0pID0gY2ZnLmNvbmZpZy5tb2RlbCB7CiAgICAgICAgcy5wdXNoX3N0cigmZm9ybWF0ISgibW9kZWwgPSBcInt9XCJcbiIsIG0ubmFtZSgpKSk7CiAgICB9CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJyb290ID0ge31cbiIsIGNmZy5jb25maWcucm9vdCkpOwogICAgcy5wdXNoX3N0cigiXG5bcmVjb3ZlcnldXG4iKTsKICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoCiAgICAgICAgImJhc2VfdXJsID0gXCJ7fVwiXG4iLAogICAgICAgIGVzY2FwZSgmY2ZnLnJlY292ZXJ5LmJhc2VfdXJsKQogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKAogICAgICAgICJtYW5pZmVzdF91cmwgPSBcInt9XCJcbiIsCiAgICAgICAgZXNjYXBlKCZjZmcucmVjb3ZlcnkubWFuaWZlc3RfdXJsKQogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKAogICAgICAgICJtaXJyb3JfcHJlZml4ID0gXCJ7fVwiXG4iLAogICAgICAgIGVzY2FwZSgmY2ZnLnJlY292ZXJ5Lm1pcnJvcl9wcmVmaXgpCiAgICApKTsKICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoCiAgICAgICAgInByb3h5ID0gXCJ7fVwiXG4iLAogICAgICAgIGVzY2FwZShjZmcucmVjb3ZlcnkucHJveHkuYXNfZGVyZWYoKS51bndyYXBfb3IoIiIpKQogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJ0aW1lb3V0X3NlY3MgPSB7fVxuIiwgY2ZnLnJlY292ZXJ5LnRpbWVvdXRfc2VjcykpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgKICAgICAgICAibG93X3NwZWVkX2xpbWl0ID0ge31cbiIsCiAgICAgICAgY2ZnLnJlY292ZXJ5Lmxvd19zcGVlZF9saW1pdAogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKAogICAgICAgICJsb3dfc3BlZWRfdGltZV9zZWNzID0ge31cbiIsCiAgICAgICAgY2ZnLnJlY292ZXJ5Lmxvd19zcGVlZF90aW1lX3NlY3MKICAgICkpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgicmV0cnkgPSB7fVxuIiwgY2ZnLnJlY292ZXJ5LnJldHJ5KSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJtYXhfcmVkaXJlY3RzID0ge31cbiIsIGNmZy5yZWNvdmVyeS5tYXhfcmVkaXJlY3RzKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJ2ZXJpZnlfc2hhMjU2ID0ge31cbiIsIGNmZy5yZWNvdmVyeS52ZXJpZnlfc2hhMjU2KSk7CiAgICBzCn0KCmZuIGVzY2FwZShzOiAmc3RyKSAtPiBTdHJpbmcgewogICAgcy5yZXBsYWNlKCdcXCcsICJcXFxcIikucmVwbGFjZSgnIicsICJcXFwiIikKfQoKLy8vIOivu+WPlumFjee9ru+8m+aWh+S7tuS4jeWtmOWcqOi/lOWbniBgT2soTm9uZSlgCnB1YiBmbiBsb2FkKHBhdGg6ICZQYXRoKSAtPiBSZXN1bHQ8T3B0aW9uPENvbmZpZz4+IHsKICAgIG1hdGNoIHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKHBhdGgpIHsKICAgICAgICBPayh0ZXh0KSA9PiBPayhTb21lKGNvbmZpZ19mcm9tX2RvYygmcGFyc2VfdG9tbCgmdGV4dCkpKSksCiAgICAgICAgRXJyKGUpIGlmIGUua2luZCgpID09IHN0ZDo6aW86OkVycm9yS2luZDo6Tm90Rm91bmQgPT4gT2soTm9uZSksCiAgICAgICAgRXJyKGUpID0+IEVycihMcG1FcnJvcjo6SW8gewogICAgICAgICAgICBtc2c6IGZvcm1hdCEoIuivu+WPliB7fSDlpLHotKU6IHtlfSIsIHBhdGguZGlzcGxheSgpKSwKICAgICAgICB9KSwKICAgIH0KfQoKLy8vIMKnMy40IC8gwqcxMC4yICMxNCDljp/lrZDlhpnvvJpgZmxvY2tgIOS4suihjOWMliArIOS4tOaXtuaWh+S7tiArIGBtdmAg5Y6f5a2Q5pu/5o2iCnB1YiBmbiBzYXZlX2F0b21pYyhwYXRoOiAmUGF0aCwgY2ZnOiAmQ29uZmlnKSAtPiBSZXN1bHQ8KCk+IHsKICAgIGxldCBkaXIgPSBwYXRoLnBhcmVudCgpLm9rX29yX2Vsc2UofHwgTHBtRXJyb3I6OklvIHsKICAgICAgICBtc2c6IGZvcm1hdCEoIumFjee9rui3r+W+hCB7fSDmsqHmnInniLbnm67lvZUiLCBwYXRoLmRpc3BsYXkoKSksCiAgICB9KT87CiAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbChkaXIpLm1hcF9lcnIofGV8IExwbUVycm9yOjpJbyB7CiAgICAgICAgbXNnOiBmb3JtYXQhKCLliJvlu7rnm67lvZUge30g5aSx6LSlOiB7ZX0iLCBkaXIuZGlzcGxheSgpKSwKICAgIH0pPzsKCiAgICBsZXQgbG9ja19wYXRoID0gZGlyLmpvaW4oIi5jb25maWcubG9jayIpOwogICAgbGV0IGxvY2sgPSBzdGQ6OmZzOjpPcGVuT3B0aW9uczo6bmV3KCkKICAgICAgICAuY3JlYXRlKHRydWUpCiAgICAgICAgLndyaXRlKHRydWUpCiAgICAgICAgLnRydW5jYXRlKGZhbHNlKQogICAgICAgIC5vcGVuKCZsb2NrX3BhdGgpCiAgICAgICAgLm1hcF9lcnIofGV8IExwbUVycm9yOjpJbyB7CiAgICAgICAgICAgIG1zZzogZm9ybWF0ISgi5omT5byA6ZSB5paH5Lu2IHt9IOWksei0pToge2V9IiwgbG9ja19wYXRoLmRpc3BsYXkoKSksCiAgICAgICAgfSk/OwogICAgbGV0IGxvY2tfZmQgPSBzdGQ6Om9zOjp1bml4Ojppbzo6QXNSYXdGZDo6YXNfcmF3X2ZkKCZsb2NrKTsKICAgIC8vIOmYu+WhnuetieW+hemUge+8jOmBv+WFjeW5tuWPkeivu+aUueWGmeernuaAgQogICAgaWYgdW5zYWZlIHsgbGliYzo6ZmxvY2sobG9ja19mZCwgbGliYzo6TE9DS19FWCkgfSAhPSAwIHsKICAgICAgICByZXR1cm4gRXJyKExwbUVycm9yOjpJbyB7CiAgICAgICAgICAgIG1zZzogZm9ybWF0ISgi6I635Y+W6ZSBIHt9IOWksei0pSIsIGxvY2tfcGF0aC5kaXNwbGF5KCkpLAogICAgICAgIH0pOwogICAgfQoKICAgIGxldCByZXN1bHQgPSAofHwgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgbGV0IHRtcCA9IHRtcF9wYXRoKGRpcik7CiAgICAgICAgewogICAgICAgICAgICBsZXQgbXV0IGYgPSBzdGQ6OmZzOjpGaWxlOjpjcmVhdGUoJnRtcCkubWFwX2Vycih8ZXwgTHBtRXJyb3I6OklvIHsKICAgICAgICAgICAgICAgIG1zZzogZm9ybWF0ISgi5Yib5bu65Li05pe25paH5Lu2IHt9IOWksei0pToge2V9IiwgdG1wLmRpc3BsYXkoKSksCiAgICAgICAgICAgIH0pPzsKICAgICAgICAgICAgZi53cml0ZV9hbGwoY29uZmlnX3RvX3RvbWwoY2ZnKS5hc19ieXRlcygpKQogICAgICAgICAgICAgICAgLm1hcF9lcnIofGV8IExwbUVycm9yOjpJbyB7CiAgICAgICAgICAgICAgICAgICAgbXNnOiBmb3JtYXQhKCLlhpnkuLTml7bmlofku7blpLHotKU6IHtlfSIpLAogICAgICAgICAgICAgICAgfSk/OwogICAgICAgICAgICBmLnN5bmNfYWxsKCkub2soKTsKICAgICAgICB9CiAgICAgICAgLy8gMDY0NAogICAgICAgIHNldF9tb2RlKCZ0bXAsIDBvNjQ0KTsKICAgICAgICAvLyByb290OnJvb3TvvIjku4XlnKjmnInmnYPpmZDml7bvvJvlpLHotKXkuI3pmLvmlq3vvIkKICAgICAgICBjaG93bl9yb290KCZ0bXApOwogICAgICAgIHN0ZDo6ZnM6OnJlbmFtZSgmdG1wLCBwYXRoKS5tYXBfZXJyKHxlfCBMcG1FcnJvcjo6SW8gewogICAgICAgICAgICBtc2c6IGZvcm1hdCEoIuWOn+WtkOabv+aNoiB7fSDlpLHotKU6IHtlfSIsIHBhdGguZGlzcGxheSgpKSwKICAgICAgICB9KT87CiAgICAgICAgT2soKCkpCiAgICB9KSgpOwoKICAgIHVuc2FmZSB7IGxpYmM6OmZsb2NrKGxvY2tfZmQsIGxpYmM6OkxPQ0tfVU4pIH07CiAgICByZXN1bHQKfQoKLy8vIMKnMy41IGAucGFja3NhdmVgIOS6pOaOpe+8muWuieijheWQjuiLpSBgY29uZmlnLnRvbWxgIOe8uuWkseiAjCBgLnBhY2tzYXZlYCDlrZjlnKgg4oaSIOaBouWkjQpwdWIgZm4gcmVzdG9yZV9wYWNrc2F2ZShwYXRoOiAmUGF0aCkgLT4gUmVzdWx0PGJvb2w+IHsKICAgIGlmIHBhdGguZXhpc3RzKCkgewogICAgICAgIHJldHVybiBPayhmYWxzZSk7CiAgICB9CiAgICBsZXQgcGFja3NhdmUgPSBwYWNrc2F2ZV9wYXRoKHBhdGgpOwogICAgaWYgIXBhY2tzYXZlLmV4aXN0cygpIHsKICAgICAgICByZXR1cm4gT2soZmFsc2UpOwogICAgfQogICAgaWYgbGV0IFNvbWUoZGlyKSA9IHBhdGgucGFyZW50KCkgewogICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKGRpcikub2soKTsKICAgIH0KICAgIHN0ZDo6ZnM6OnJlbmFtZSgmcGFja3NhdmUsIHBhdGgpLm1hcF9lcnIofGV8IExwbUVycm9yOjpJbyB7CiAgICAgICAgbXNnOiBmb3JtYXQhKCLmgaLlpI0ge30g5aSx6LSlOiB7ZX0iLCBwYXRoLmRpc3BsYXkoKSksCiAgICB9KT87CiAgICBPayh0cnVlKQp9CgovLy8gwqczLjUgYC5wYWNrc2F2ZWAg6Lev5b6ECnB1YiBmbiBwYWNrc2F2ZV9wYXRoKHBhdGg6ICZQYXRoKSAtPiBQYXRoQnVmIHsKICAgIGxldCBtdXQgcyA9IHBhdGguYXNfb3Nfc3RyKCkudG9fb3Nfc3RyaW5nKCk7CiAgICBzLnB1c2goY3JhdGU6OkNPTkZJR19QQUNLU0FWRV9TVUZGSVgpOwogICAgUGF0aEJ1Zjo6ZnJvbShzKQp9CgpmbiB0bXBfcGF0aChkaXI6ICZQYXRoKSAtPiBQYXRoQnVmIHsKICAgIGxldCBwaWQgPSBzdGQ6OnByb2Nlc3M6OmlkKCk7CiAgICBsZXQgbmFub3MgPSBzdGQ6OnRpbWU6OlN5c3RlbVRpbWU6Om5vdygpCiAgICAgICAgLmR1cmF0aW9uX3NpbmNlKHN0ZDo6dGltZTo6VU5JWF9FUE9DSCkKICAgICAgICAubWFwKHxkfCBkLnN1YnNlY19uYW5vcygpIGFzIHU2NCkKICAgICAgICAudW53cmFwX29yKDApOwogICAgZGlyLmpvaW4oZm9ybWF0ISgiLmNvbmZpZy57cGlkfS57bmFub3N9LnRtcCIpKQp9CgpmbiBzZXRfbW9kZShwYXRoOiAmUGF0aCwgbW9kZTogdTMyKSB7CiAgICB1c2Ugc3RkOjpvczo6dW5peDo6ZnM6OlBlcm1pc3Npb25zRXh0OwogICAgbGV0IF8gPSBzdGQ6OmZzOjpzZXRfcGVybWlzc2lvbnMocGF0aCwgc3RkOjpmczo6UGVybWlzc2lvbnM6OmZyb21fbW9kZShtb2RlKSk7Cn0KCmZuIGNob3duX3Jvb3QocGF0aDogJlBhdGgpIHsKICAgIHVzZSBzdGQ6Om9zOjp1bml4OjpmZmk6Ok9zU3RyRXh0OwogICAgbGV0IGMgPSBzdGQ6OmZmaTo6Q1N0cmluZzo6bmV3KHBhdGguYXNfb3Nfc3RyKCkuYXNfYnl0ZXMoKSk7CiAgICBpZiBsZXQgT2soYykgPSBjIHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsaWJjOjpjaG93bihjLmFzX3B0cigpLCAwLCAwKTsKICAgICAgICB9CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIHBhcnNlc19zcGVjX2NvbmZpZ19zaGFwZSgpIHsKICAgICAgICBsZXQgdGV4dCA9IHIjIgpjb25maWdfdmVyc2lvbiA9IDEKCltjb25maWddCm9zID0gIm9wZW5zdXNlLXR1bWJsZXdlZWQiICAgIyDms6jph4oKcGFjLW1hbiA9ICJ6eXBwZXIiCm1vZGVsID0gInJvbGxpbmciCnJvb3QgPSB0cnVlCgpbcmVjb3ZlcnldCmJhc2VfdXJsID0gImh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL2V4ZXMiCnRpbWVvdXRfc2VjcyA9IDMwCnZlcmlmeV9zaGEyNTYgPSB0cnVlCiIjOwogICAgICAgIGxldCBjZmcgPSBjb25maWdfZnJvbV9kb2MoJnBhcnNlX3RvbWwodGV4dCkpOwogICAgICAgIGFzc2VydF9lcSEoY2ZnLmNvbmZpZ192ZXJzaW9uLCAxKTsKICAgICAgICBhc3NlcnRfZXEhKGNmZy5jb25maWcub3MsICJvcGVuc3VzZS10dW1ibGV3ZWVkIik7CiAgICAgICAgYXNzZXJ0X2VxIShjZmcuY29uZmlnLnBhY19tYW4uYXNfZGVyZWYoKSwgU29tZSgienlwcGVyIikpOwogICAgICAgIGFzc2VydF9lcSEoY2ZnLmNvbmZpZy5tb2RlbCwgU29tZShjcmF0ZTo6ZGV0ZWN0OjpNb2RlbDo6Um9sbGluZykpOwogICAgICAgIGFzc2VydCEoY2ZnLmNvbmZpZy5yb290KTsKICAgICAgICBhc3NlcnRfZXEhKGNmZy5yZWNvdmVyeS5iYXNlX3VybCwgImh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL2V4ZXMiKTsKICAgICAgICBhc3NlcnQhKGNmZy5yZWNvdmVyeS52ZXJpZnlfc2hhMjU2KTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByb3VuZHRyaXBfcHJlc2VydmVzX3ZhbHVlcygpIHsKICAgICAgICBsZXQgcmVjb3ZlcnkgPSBSZWNvdmVyeUNvbmZpZyB7CiAgICAgICAgICAgIGJhc2VfdXJsOiAiaHR0cHM6Ly9leGFtcGxlLmludmFsaWQvZXhlcyIuaW50bygpLAogICAgICAgICAgICBtYW5pZmVzdF91cmw6ICJodHRwczovL2V4YW1wbGUuaW52YWxpZC9tYW5pZmVzdC50b21sIi5pbnRvKCksCiAgICAgICAgICAgIG1pcnJvcl9wcmVmaXg6ICJtaXJyb3IvIi5pbnRvKCksCiAgICAgICAgICAgIHRpbWVvdXRfc2VjczogNDUsCiAgICAgICAgICAgIHZlcmlmeV9zaGEyNTY6IGZhbHNlLAogICAgICAgICAgICAuLkRlZmF1bHQ6OmRlZmF1bHQoKQogICAgICAgIH07CiAgICAgICAgbGV0IGNmZyA9IENvbmZpZyB7CiAgICAgICAgICAgIGNvbmZpZzogUnVudGltZUNvbmZpZyB7CiAgICAgICAgICAgICAgICBvczogImFyY2giLmludG8oKSwKICAgICAgICAgICAgICAgIHBhY19tYW46IFNvbWUoInBhY21hbiIuaW50bygpKSwKICAgICAgICAgICAgICAgIG1vZGVsOiBTb21lKGNyYXRlOjpkZXRlY3Q6Ok1vZGVsOjpSb2xsaW5nKSwKICAgICAgICAgICAgICAgIHJvb3Q6IGZhbHNlLAogICAgICAgICAgICB9LAogICAgICAgICAgICByZWNvdmVyeSwKICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgICAgICB9OwogICAgICAgIGxldCB0ZXh0ID0gY29uZmlnX3RvX3RvbWwoJmNmZyk7CiAgICAgICAgbGV0IGJhY2sgPSBjb25maWdfZnJvbV9kb2MoJnBhcnNlX3RvbWwoJnRleHQpKTsKICAgICAgICBhc3NlcnRfZXEhKGJhY2suY29uZmlnLm9zLCAiYXJjaCIpOwogICAgICAgIGFzc2VydF9lcSEoYmFjay5jb25maWcucGFjX21hbi5hc19kZXJlZigpLCBTb21lKCJwYWNtYW4iKSk7CiAgICAgICAgYXNzZXJ0X2VxIShiYWNrLmNvbmZpZy5tb2RlbCwgU29tZShjcmF0ZTo6ZGV0ZWN0OjpNb2RlbDo6Um9sbGluZykpOwogICAgICAgIGFzc2VydCEoIWJhY2suY29uZmlnLnJvb3QpOwogICAgICAgIGFzc2VydF9lcSEoYmFjay5yZWNvdmVyeS5iYXNlX3VybCwgImh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL2V4ZXMiKTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBiYWNrLnJlY292ZXJ5Lm1hbmlmZXN0X3VybCwKICAgICAgICAgICAgImh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL21hbmlmZXN0LnRvbWwiCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKGJhY2sucmVjb3ZlcnkubWlycm9yX3ByZWZpeCwgIm1pcnJvci8iKTsKICAgICAgICBhc3NlcnRfZXEhKGJhY2sucmVjb3ZlcnkudGltZW91dF9zZWNzLCA0NSk7CiAgICAgICAgYXNzZXJ0ISghYmFjay5yZWNvdmVyeS52ZXJpZnlfc2hhMjU2KTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBtb2RlbF9jb25mbGljdF9pc19kZXRlY3RlZCgpIHsKICAgICAgICB1c2UgY3JhdGU6OmRldGVjdDo6TW9kZWw7CiAgICAgICAgLy8gVHVtYmxld2VlZCDpu5jorqQgcm9sbGluZ++8jOmFjSBmaXhlZCDihpIg5Yay56qBCiAgICAgICAgYXNzZXJ0IShtb2RlbF9jb25mbGljdCgib3BlbnN1c2UtdHVtYmxld2VlZCIsIE1vZGVsOjpGaXhlZCkuaXNfc29tZSgpKTsKICAgICAgICAvLyDkuIDoh7Qg4oaSIOS4jeWGsueqgQogICAgICAgIGFzc2VydCEobW9kZWxfY29uZmxpY3QoIm9wZW5zdXNlLXR1bWJsZXdlZWQiLCBNb2RlbDo6Um9sbGluZykuaXNfbm9uZSgpKTsKICAgICAgICBhc3NlcnQhKG1vZGVsX2NvbmZsaWN0KCJvcGVuc3VzZS1sZWFwIiwgTW9kZWw6OkZpeGVkKS5pc19ub25lKCkpOwogICAgICAgIC8vIG5peG9zIOm7mOiupCBkeW5hbWlj77yM6YWNIGZpeGVkIOKGkiDorablkYoKICAgICAgICBhc3NlcnQhKG1vZGVsX2NvbmZsaWN0KCJuaXhvcyIsIE1vZGVsOjpGaXhlZCkuaXNfc29tZSgpKTsKICAgICAgICAvLyDmnKrnn6Ugb3Mg4oaSIOS4jeS9nOWIpOaWrQogICAgICAgIGFzc2VydCEobW9kZWxfY29uZmxpY3QoIndoYXRldmVyIiwgTW9kZWw6OkZpeGVkKS5pc19ub25lKCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGNvbW1lbnRfaW5zaWRlX3ZhbHVlX2lzX2tlcHRfd2hlbl9xdW90ZWQoKSB7CiAgICAgICAgbGV0IGRvYyA9IHBhcnNlX3RvbWwoImEgPSBcInggIyB5XCJcbiIpOwogICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgIGRvYy5nZXQoIiIpCiAgICAgICAgICAgICAgICAuYW5kX3RoZW4ofHN8IHMuZ2V0KCJhIikpCiAgICAgICAgICAgICAgICAuYW5kX3RoZW4ofHZ8IHYuYXNfc3RyKCkpLAogICAgICAgICAgICBTb21lKCJ4ICMgeSIpCiAgICAgICAgKTsKICAgIH0KfQo=
+//! §3.5 `/etc/lpm.d/config.toml` 读写
+//!
+//! 硬性要求（§3.4 / §10.2 #14）：
+//! - 配置写入 = `mktemp` 临时文件 + `flock` 串行化 + `mv` 原子替换
+//! - 配置文件本体由程序在**第一次 root 启动**时生成，包管理器不直接创建
+//!
+//! TOML 解析只实现本项目需要的子集（`key = value` / `[section]` / 字符串 / 布尔 / 整数），
+//! 以保持“纯 Rust 优先，尽量减少依赖面”（§8.1）。
+
+use crate::error::{LpmError, Result};
+use std::collections::BTreeMap;
+use std::io::Write;
+use std::path::{Path, PathBuf};
+
+/// §6.2 `[recovery]` 段：`-fr` 文件恢复的来源 / 镜像 / 超时 / 重试 / 校验开关
+///
+/// 0.x 不实现 `-fr`（依赖 §9.1 的纯 Rust 网络栈），这一段为 1.x 预留，
+/// 本版本写入但不使用。
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct RecoveryConfig {
+    /// 恢复源 base URL（与 `manifest_url` 配合）
+    pub base_url: String,
+    /// 版本清单的 URL（空 = 从 `base_url` 派生）
+    pub manifest_url: String,
+    /// 镜像前缀（空 = 直接用 `base_url`）
+    pub mirror_prefix: String,
+    /// 代理（空 = 不使用；规格未列，保留为额外能力）
+    pub proxy: Option<String>,
+    /// 下载超时（秒）
+    pub timeout_secs: u64,
+    /// 低速保护阈值（字节/秒）
+    pub low_speed_limit: u64,
+    /// 低速保护的判定窗口（秒）
+    pub low_speed_time_secs: u64,
+    /// 重试次数
+    pub retry: u32,
+    /// 最大重定向次数
+    pub max_redirects: u32,
+    /// 是否校验 SHA256
+    pub verify_sha256: bool,
+}
+
+impl Default for RecoveryConfig {
+    fn default() -> Self {
+        RecoveryConfig {
+            base_url: crate::RECOVERY_SOURCE_DEFAULT.to_string(),
+            manifest_url: String::new(),
+            mirror_prefix: String::new(),
+            proxy: None,
+            timeout_secs: 30,
+            low_speed_limit: 1024,
+            low_speed_time_secs: 30,
+            retry: 2,
+            max_redirects: 5,
+            verify_sha256: true,
+        }
+    }
+}
+
+/// §6.2 `[config]` 段：运行时配置
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct RuntimeConfig {
+    /// 发行版 ID
+    pub os: String,
+    /// 配置记忆的后端（§7.1 优先级链的一环）
+    pub pac_man: Option<String>,
+    /// 系统模型；`None` = 跟随探测结果
+    ///
+    /// 允许手动覆盖（便于测试），但与 `os` 的默认模型冲突时要警告。
+    pub model: Option<crate::detect::Model>,
+    /// true = Polkit 图形化提权；false = sudo / 直接要求 root
+    pub root: bool,
+}
+
+impl Default for RuntimeConfig {
+    fn default() -> Self {
+        RuntimeConfig {
+            os: String::new(),
+            pac_man: None,
+            model: None,
+            root: true,
+        }
+    }
+}
+
+/// `/etc/lpm.d/config.toml` 的内存表示
+#[derive(Debug, Clone)]
+pub struct Config {
+    /// `config_version`
+    pub config_version: i64,
+    /// `[config]`
+    pub config: RuntimeConfig,
+    /// `[recovery]`
+    pub recovery: RecoveryConfig,
+}
+
+impl Default for Config {
+    fn default() -> Self {
+        Config {
+            config_version: 1,
+            config: RuntimeConfig::default(),
+            recovery: RecoveryConfig::default(),
+        }
+    }
+}
+
+/// §6.2：发行版 → 默认系统模型
+pub fn default_model_for(os: &str) -> Option<crate::detect::Model> {
+    use crate::detect::Model;
+    match os {
+        "opensuse-tumbleweed" => Some(Model::Rolling),
+        "opensuse-leap" | "sles" => Some(Model::Fixed),
+        "arch" | "cachyos" | "endeavouros" | "manjaro" => Some(Model::Rolling),
+        "debian" | "ubuntu" | "linuxmint" => Some(Model::Fixed),
+        "fedora" | "rhel" | "centos" => Some(Model::Fixed),
+        "alpine" => Some(Model::Fixed),
+        "nixos" => Some(Model::Dynamic),
+        _ => None,
+    }
+}
+
+/// §6.2：配置的 `model` 与发行版默认模型冲突时给出警告文案
+///
+/// 返回 `None` 表示不冲突（未知的 `os` 也算不冲突 —— 探测阶段会另行拒绝）。
+pub fn model_conflict(os: &str, model: crate::detect::Model) -> Option<String> {
+    use crate::detect::Model;
+    let default = default_model_for(os)?;
+    if default == model {
+        return None;
+    }
+    let kind = match (default, model) {
+        (Model::Rolling, Model::Fixed) => "Tumbleweed 配 fixed 可能误跑 up（滚动系统应走 rol）",
+        (Model::Fixed, Model::Rolling) => "固定发行版配 rolling 可能误跑 rol（应走 up）",
+        (Model::Dynamic, _) => "非 NixOS 系统配 dynamic 会走 Nix 双轨语义",
+        (_, Model::Dynamic) => "NixOS 改成 dynamic 以外的模型将失去双轨语义",
+        _ => "与该发行版的默认模型不一致",
+    };
+    Some(format!(
+        "配置的 model = {} 与发行版 {os} 的默认模型 ({}) 冲突：{kind}。",
+        model.name(),
+        default.name()
+    ))
+}
+
+/// 迷你 TOML 值
+#[derive(Debug, Clone, PartialEq)]
+pub enum TomlValue {
+    Str(String),
+    Bool(bool),
+    Int(i64),
+    Float(f64),
+    /// 无法解析的值，按字符串原样保留
+    Raw(String),
+}
+
+impl TomlValue {
+    pub fn as_str(&self) -> Option<&str> {
+        match self {
+            TomlValue::Str(s) | TomlValue::Raw(s) => Some(s),
+            _ => None,
+        }
+    }
+    pub fn as_bool(&self) -> Option<bool> {
+        match self {
+            TomlValue::Bool(b) => Some(*b),
+            _ => None,
+        }
+    }
+    pub fn as_int(&self) -> Option<i64> {
+        match self {
+            TomlValue::Int(i) => Some(*i),
+            _ => None,
+        }
+    }
+}
+
+/// 迷你 TOML 文档：`section -> key -> value`
+pub type TomlDoc = BTreeMap<String, BTreeMap<String, TomlValue>>;
+
+/// 解析 TOML 子集
+pub fn parse_toml(text: &str) -> TomlDoc {
+    let mut doc: TomlDoc = BTreeMap::new();
+    let mut section = String::new();
+    for raw_line in text.lines() {
+        let line = strip_comment(raw_line).trim().to_string();
+        if line.is_empty() {
+            continue;
+        }
+        if line.starts_with('[') {
+            if let Some(end) = line.find(']') {
+                let name = line[1..end].trim().trim_matches('"').to_string();
+                section = name;
+                doc.entry(section.clone()).or_default();
+            }
+            continue;
+        }
+        let Some((k, v)) = line.split_once('=') else {
+            continue;
+        };
+        let key = k.trim().trim_matches('"').to_string();
+        let value = parse_value(v.trim());
+        doc.entry(section.clone()).or_default().insert(key, value);
+    }
+    doc
+}
+
+/// 去掉行尾注释（不处理字符串内的 `#`，本项目配置不含此场景）
+fn strip_comment(line: &str) -> &str {
+    let bytes = line.as_bytes();
+    let mut in_str = false;
+    let mut quote = b'"';
+    for (i, &b) in bytes.iter().enumerate() {
+        if in_str {
+            if b == quote {
+                in_str = false;
+            }
+        } else if b == b'"' || b == b'\'' {
+            in_str = true;
+            quote = b;
+        } else if b == b'#' {
+            return &line[..i];
+        }
+    }
+    line
+}
+
+fn parse_value(v: &str) -> TomlValue {
+    if v.len() >= 2 && v.starts_with('"') && v.ends_with('"') {
+        return TomlValue::Str(v[1..v.len() - 1].to_string());
+    }
+    if v.len() >= 2 && v.starts_with('\'') && v.ends_with('\'') {
+        return TomlValue::Str(v[1..v.len() - 1].to_string());
+    }
+    match v {
+        "true" => return TomlValue::Bool(true),
+        "false" => return TomlValue::Bool(false),
+        _ => {}
+    }
+    if let Ok(i) = v.parse::<i64>() {
+        return TomlValue::Int(i);
+    }
+    if let Ok(f) = v.parse::<f64>() {
+        return TomlValue::Float(f);
+    }
+    TomlValue::Raw(v.to_string())
+}
+
+/// 由 TOML 文档构造配置
+pub fn config_from_doc(doc: &TomlDoc) -> Config {
+    let mut cfg = Config::default();
+    if let Some(v) = doc
+        .get("")
+        .and_then(|s| s.get("config_version"))
+        .and_then(|v| v.as_int())
+    {
+        cfg.config_version = v;
+    }
+    // §6.2：只认新格式 `[config]`（本版尚未发布，没有存量配置需要兼容）
+    if let Some(c) = doc.get("config") {
+        if let Some(v) = c.get("os").and_then(|v| v.as_str()) {
+            cfg.config.os = v.to_string();
+        }
+        if let Some(v) = c.get("pac-man").and_then(|v| v.as_str()) {
+            cfg.config.pac_man = Some(v.to_string());
+        }
+        if let Some(v) = c.get("model").and_then(|v| v.as_str()) {
+            cfg.config.model = crate::detect::Model::from_name(v);
+        }
+        if let Some(v) = c.get("root").and_then(|v| v.as_bool()) {
+            cfg.config.root = v;
+        }
+    }
+    if let Some(rec) = doc.get("recovery") {
+        if let Some(v) = rec.get("base_url").and_then(|v| v.as_str()) {
+            cfg.recovery.base_url = v.to_string();
+        }
+        if let Some(v) = rec.get("manifest_url").and_then(|v| v.as_str()) {
+            cfg.recovery.manifest_url = v.to_string();
+        }
+        if let Some(v) = rec.get("mirror_prefix").and_then(|v| v.as_str()) {
+            cfg.recovery.mirror_prefix = v.to_string();
+        }
+        if let Some(v) = rec.get("proxy").and_then(|v| v.as_str()) {
+            cfg.recovery.proxy = if v.is_empty() {
+                None
+            } else {
+                Some(v.to_string())
+            };
+        }
+        if let Some(v) = rec.get("timeout_secs").and_then(|v| v.as_int()) {
+            cfg.recovery.timeout_secs = v.max(1) as u64;
+        }
+        if let Some(v) = rec.get("low_speed_limit").and_then(|v| v.as_int()) {
+            cfg.recovery.low_speed_limit = v.max(0) as u64;
+        }
+        if let Some(v) = rec.get("low_speed_time_secs").and_then(|v| v.as_int()) {
+            cfg.recovery.low_speed_time_secs = v.max(1) as u64;
+        }
+        if let Some(v) = rec.get("retry").and_then(|v| v.as_int()) {
+            cfg.recovery.retry = v.max(0) as u32;
+        }
+        if let Some(v) = rec.get("max_redirects").and_then(|v| v.as_int()) {
+            cfg.recovery.max_redirects = v.max(0) as u32;
+        }
+        if let Some(v) = rec.get("verify_sha256").and_then(|v| v.as_bool()) {
+            cfg.recovery.verify_sha256 = v;
+        }
+    }
+    cfg
+}
+
+/// 序列化配置（§3.5 的文件格式）
+pub fn config_to_toml(cfg: &Config) -> String {
+    let mut s = String::new();
+    s.push_str("config_version = ");
+    s.push_str(&cfg.config_version.to_string());
+    s.push_str("\n\n[config]\n");
+    s.push_str(&format!("os = \"{}\"\n", escape(&cfg.config.os)));
+    s.push_str(&format!(
+        "pac-man = \"{}\"\n",
+        escape(cfg.config.pac_man.as_deref().unwrap_or(""))
+    ));
+    if let Some(m) = cfg.config.model {
+        s.push_str(&format!("model = \"{}\"\n", m.name()));
+    }
+    s.push_str(&format!("root = {}\n", cfg.config.root));
+    s.push_str("\n[recovery]\n");
+    s.push_str(&format!(
+        "base_url = \"{}\"\n",
+        escape(&cfg.recovery.base_url)
+    ));
+    s.push_str(&format!(
+        "manifest_url = \"{}\"\n",
+        escape(&cfg.recovery.manifest_url)
+    ));
+    s.push_str(&format!(
+        "mirror_prefix = \"{}\"\n",
+        escape(&cfg.recovery.mirror_prefix)
+    ));
+    s.push_str(&format!(
+        "proxy = \"{}\"\n",
+        escape(cfg.recovery.proxy.as_deref().unwrap_or(""))
+    ));
+    s.push_str(&format!("timeout_secs = {}\n", cfg.recovery.timeout_secs));
+    s.push_str(&format!(
+        "low_speed_limit = {}\n",
+        cfg.recovery.low_speed_limit
+    ));
+    s.push_str(&format!(
+        "low_speed_time_secs = {}\n",
+        cfg.recovery.low_speed_time_secs
+    ));
+    s.push_str(&format!("retry = {}\n", cfg.recovery.retry));
+    s.push_str(&format!("max_redirects = {}\n", cfg.recovery.max_redirects));
+    s.push_str(&format!("verify_sha256 = {}\n", cfg.recovery.verify_sha256));
+    s
+}
+
+fn escape(s: &str) -> String {
+    s.replace('\\', "\\\\").replace('"', "\\\"")
+}
+
+/// 读取配置；文件不存在返回 `Ok(None)`
+pub fn load(path: &Path) -> Result<Option<Config>> {
+    match std::fs::read_to_string(path) {
+        Ok(text) => Ok(Some(config_from_doc(&parse_toml(&text)))),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(None),
+        Err(e) => Err(LpmError::Io {
+            msg: format!("读取 {} 失败: {e}", path.display()),
+        }),
+    }
+}
+
+/// §3.4 / §10.2 #14 原子写：`flock` 串行化 + 临时文件 + `mv` 原子替换
+pub fn save_atomic(path: &Path, cfg: &Config) -> Result<()> {
+    let dir = path.parent().ok_or_else(|| LpmError::Io {
+        msg: format!("配置路径 {} 没有父目录", path.display()),
+    })?;
+    std::fs::create_dir_all(dir).map_err(|e| LpmError::Io {
+        msg: format!("创建目录 {} 失败: {e}", dir.display()),
+    })?;
+
+    let lock_path = dir.join(".config.lock");
+    let lock = std::fs::OpenOptions::new()
+        .create(true)
+        .write(true)
+        .truncate(false)
+        .open(&lock_path)
+        .map_err(|e| LpmError::Io {
+            msg: format!("打开锁文件 {} 失败: {e}", lock_path.display()),
+        })?;
+    let lock_fd = std::os::unix::io::AsRawFd::as_raw_fd(&lock);
+    // 阻塞等待锁，避免并发读改写竞态
+    if unsafe { libc::flock(lock_fd, libc::LOCK_EX) } != 0 {
+        return Err(LpmError::Io {
+            msg: format!("获取锁 {} 失败", lock_path.display()),
+        });
+    }
+
+    let result = (|| -> Result<()> {
+        let tmp = tmp_path(dir);
+        {
+            let mut f = std::fs::File::create(&tmp).map_err(|e| LpmError::Io {
+                msg: format!("创建临时文件 {} 失败: {e}", tmp.display()),
+            })?;
+            f.write_all(config_to_toml(cfg).as_bytes())
+                .map_err(|e| LpmError::Io {
+                    msg: format!("写临时文件失败: {e}"),
+                })?;
+            f.sync_all().ok();
+        }
+        // 0644
+        set_mode(&tmp, 0o644);
+        // root:root（仅在有权限时；失败不阻断）
+        chown_root(&tmp);
+        std::fs::rename(&tmp, path).map_err(|e| LpmError::Io {
+            msg: format!("原子替换 {} 失败: {e}", path.display()),
+        })?;
+        Ok(())
+    })();
+
+    unsafe { libc::flock(lock_fd, libc::LOCK_UN) };
+    result
+}
+
+/// §3.5 `.packsave` 交接：安装后若 `config.toml` 缺失而 `.packsave` 存在 → 恢复
+pub fn restore_packsave(path: &Path) -> Result<bool> {
+    if path.exists() {
+        return Ok(false);
+    }
+    let packsave = packsave_path(path);
+    if !packsave.exists() {
+        return Ok(false);
+    }
+    if let Some(dir) = path.parent() {
+        std::fs::create_dir_all(dir).ok();
+    }
+    std::fs::rename(&packsave, path).map_err(|e| LpmError::Io {
+        msg: format!("恢复 {} 失败: {e}", path.display()),
+    })?;
+    Ok(true)
+}
+
+/// §3.5 `.packsave` 路径
+pub fn packsave_path(path: &Path) -> PathBuf {
+    let mut s = path.as_os_str().to_os_string();
+    s.push(crate::CONFIG_PACKSAVE_SUFFIX);
+    PathBuf::from(s)
+}
+
+fn tmp_path(dir: &Path) -> PathBuf {
+    let pid = std::process::id();
+    let nanos = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.subsec_nanos() as u64)
+        .unwrap_or(0);
+    dir.join(format!(".config.{pid}.{nanos}.tmp"))
+}
+
+fn set_mode(path: &Path, mode: u32) {
+    use std::os::unix::fs::PermissionsExt;
+    let _ = std::fs::set_permissions(path, std::fs::Permissions::from_mode(mode));
+}
+
+fn chown_root(path: &Path) {
+    use std::os::unix::ffi::OsStrExt;
+    let c = std::ffi::CString::new(path.as_os_str().as_bytes());
+    if let Ok(c) = c {
+        unsafe {
+            libc::chown(c.as_ptr(), 0, 0);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parses_spec_config_shape() {
+        let text = r#"
+config_version = 1
+
+[config]
+os = "opensuse-tumbleweed"   # 注释
+pac-man = "zypper"
+model = "rolling"
+root = true
+
+[recovery]
+base_url = "https://example.invalid/exes"
+timeout_secs = 30
+verify_sha256 = true
+"#;
+        let cfg = config_from_doc(&parse_toml(text));
+        assert_eq!(cfg.config_version, 1);
+        assert_eq!(cfg.config.os, "opensuse-tumbleweed");
+        assert_eq!(cfg.config.pac_man.as_deref(), Some("zypper"));
+        assert_eq!(cfg.config.model, Some(crate::detect::Model::Rolling));
+        assert!(cfg.config.root);
+        assert_eq!(cfg.recovery.base_url, "https://example.invalid/exes");
+        assert!(cfg.recovery.verify_sha256);
+    }
+
+    #[test]
+    fn roundtrip_preserves_values() {
+        let recovery = RecoveryConfig {
+            base_url: "https://example.invalid/exes".into(),
+            manifest_url: "https://example.invalid/manifest.toml".into(),
+            mirror_prefix: "mirror/".into(),
+            timeout_secs: 45,
+            verify_sha256: false,
+            ..Default::default()
+        };
+        let cfg = Config {
+            config: RuntimeConfig {
+                os: "arch".into(),
+                pac_man: Some("pacman".into()),
+                model: Some(crate::detect::Model::Rolling),
+                root: false,
+            },
+            recovery,
+            ..Default::default()
+        };
+        let text = config_to_toml(&cfg);
+        let back = config_from_doc(&parse_toml(&text));
+        assert_eq!(back.config.os, "arch");
+        assert_eq!(back.config.pac_man.as_deref(), Some("pacman"));
+        assert_eq!(back.config.model, Some(crate::detect::Model::Rolling));
+        assert!(!back.config.root);
+        assert_eq!(back.recovery.base_url, "https://example.invalid/exes");
+        assert_eq!(
+            back.recovery.manifest_url,
+            "https://example.invalid/manifest.toml"
+        );
+        assert_eq!(back.recovery.mirror_prefix, "mirror/");
+        assert_eq!(back.recovery.timeout_secs, 45);
+        assert!(!back.recovery.verify_sha256);
+    }
+
+    #[test]
+    fn model_conflict_is_detected() {
+        use crate::detect::Model;
+        // Tumbleweed 默认 rolling，配 fixed → 冲突
+        assert!(model_conflict("opensuse-tumbleweed", Model::Fixed).is_some());
+        // 一致 → 不冲突
+        assert!(model_conflict("opensuse-tumbleweed", Model::Rolling).is_none());
+        assert!(model_conflict("opensuse-leap", Model::Fixed).is_none());
+        // nixos 默认 dynamic，配 fixed → 警告
+        assert!(model_conflict("nixos", Model::Fixed).is_some());
+        // 未知 os → 不作判断
+        assert!(model_conflict("whatever", Model::Fixed).is_none());
+    }
+
+    #[test]
+    fn comment_inside_value_is_kept_when_quoted() {
+        let doc = parse_toml("a = \"x # y\"\n");
+        assert_eq!(
+            doc.get("")
+                .and_then(|s| s.get("a"))
+                .and_then(|v| v.as_str()),
+            Some("x # y")
+        );
+    }
+}

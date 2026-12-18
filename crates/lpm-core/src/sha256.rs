@@ -1,1 +1,281 @@
-Ly8hIOe6ryBSdXN0IFNIQS0yNTbvvIjCpzcuNCDmlofku7bmgaLlpI3nmoQgU0hBMjU2IOagoemqjO+8iQovLyEKLy8hIOS4jeW8leesrOS4ieaWuSBjcmF0ZSDigJTigJQgwqc4LjEg4oCc57qvIFJ1c3Qg5LyY5YWI77yM5bC96YeP5YeP5bCR5L6d6LWW6Z2i4oCd44CCCgpjb25zdCBLOiBbdTMyOyA2NF0gPSBbCiAgICAweDQyOGEyZjk4LCAweDcxMzc0NDkxLCAweGI1YzBmYmNmLCAweGU5YjVkYmE1LCAweDM5NTZjMjViLCAweDU5ZjExMWYxLCAweDkyM2Y4MmE0LCAweGFiMWM1ZWQ1LAogICAgMHhkODA3YWE5OCwgMHgxMjgzNWIwMSwgMHgyNDMxODViZSwgMHg1NTBjN2RjMywgMHg3MmJlNWQ3NCwgMHg4MGRlYjFmZSwgMHg5YmRjMDZhNywgMHhjMTliZjE3NCwKICAgIDB4ZTQ5YjY5YzEsIDB4ZWZiZTQ3ODYsIDB4MGZjMTlkYzYsIDB4MjQwY2ExY2MsIDB4MmRlOTJjNmYsIDB4NGE3NDg0YWEsIDB4NWNiMGE5ZGMsIDB4NzZmOTg4ZGEsCiAgICAweDk4M2U1MTUyLCAweGE4MzFjNjZkLCAweGIwMDMyN2M4LCAweGJmNTk3ZmM3LCAweGM2ZTAwYmYzLCAweGQ1YTc5MTQ3LCAweDA2Y2E2MzUxLCAweDE0MjkyOTY3LAogICAgMHgyN2I3MGE4NSwgMHgyZTFiMjEzOCwgMHg0ZDJjNmRmYywgMHg1MzM4MGQxMywgMHg2NTBhNzM1NCwgMHg3NjZhMGFiYiwgMHg4MWMyYzkyZSwgMHg5MjcyMmM4NSwKICAgIDB4YTJiZmU4YTEsIDB4YTgxYTY2NGIsIDB4YzI0YjhiNzAsIDB4Yzc2YzUxYTMsIDB4ZDE5MmU4MTksIDB4ZDY5OTA2MjQsIDB4ZjQwZTM1ODUsIDB4MTA2YWEwNzAsCiAgICAweDE5YTRjMTE2LCAweDFlMzc2YzA4LCAweDI3NDg3NzRjLCAweDM0YjBiY2I1LCAweDM5MWMwY2IzLCAweDRlZDhhYTRhLCAweDViOWNjYTRmLCAweDY4MmU2ZmYzLAogICAgMHg3NDhmODJlZSwgMHg3OGE1NjM2ZiwgMHg4NGM4NzgxNCwgMHg4Y2M3MDIwOCwgMHg5MGJlZmZmYSwgMHhhNDUwNmNlYiwgMHhiZWY5YTNmNywgMHhjNjcxNzhmMiwKXTsKCi8vLyDorqHnrpcgU0hBLTI1Nu+8jOi/lOWbnuWwj+WGmeWNgeWFrei/m+WItuS4sgpwdWIgZm4gc2hhMjU2X2hleChkYXRhOiAmW3U4XSkgLT4gU3RyaW5nIHsKICAgIGxldCBkaWdlc3QgPSBzaGEyNTYoZGF0YSk7CiAgICBsZXQgbXV0IHMgPSBTdHJpbmc6OndpdGhfY2FwYWNpdHkoNjQpOwogICAgZm9yIGIgaW4gZGlnZXN0IHsKICAgICAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJ7YjowMnh9IikpOwogICAgfQogICAgcwp9CgovLy8g6K6h566XIFNIQS0yNTYKcHViIGZuIHNoYTI1NihkYXRhOiAmW3U4XSkgLT4gW3U4OyAzMl0gewogICAgbGV0IG11dCBoOiBbdTMyOyA4XSA9IFsKICAgICAgICAweDZhMDllNjY3LCAweGJiNjdhZTg1LCAweDNjNmVmMzcyLCAweGE1NGZmNTNhLCAweDUxMGU1MjdmLCAweDliMDU2ODhjLCAweDFmODNkOWFiLAogICAgICAgIDB4NWJlMGNkMTksCiAgICBdOwoKICAgIGxldCBiaXRfbGVuID0gKGRhdGEubGVuKCkgYXMgdTY0KS53cmFwcGluZ19tdWwoOCk7CiAgICBsZXQgbXV0IG1zZyA9IGRhdGEudG9fdmVjKCk7CiAgICBtc2cucHVzaCgweDgwKTsKICAgIHdoaWxlIG1zZy5sZW4oKSAlIDY0ICE9IDU2IHsKICAgICAgICBtc2cucHVzaCgwKTsKICAgIH0KICAgIG1zZy5leHRlbmRfZnJvbV9zbGljZSgmYml0X2xlbi50b19iZV9ieXRlcygpKTsKCiAgICBsZXQgbXV0IHcgPSBbMHUzMjsgNjRdOwogICAgZm9yIGNodW5rIGluIG1zZy5jaHVua3NfZXhhY3QoNjQpIHsKICAgICAgICBmb3IgaSBpbiAwLi4xNiB7CiAgICAgICAgICAgIHdbaV0gPSB1MzI6OmZyb21fYmVfYnl0ZXMoWwogICAgICAgICAgICAgICAgY2h1bmtbaSAqIDRdLAogICAgICAgICAgICAgICAgY2h1bmtbaSAqIDQgKyAxXSwKICAgICAgICAgICAgICAgIGNodW5rW2kgKiA0ICsgMl0sCiAgICAgICAgICAgICAgICBjaHVua1tpICogNCArIDNdLAogICAgICAgICAgICBdKTsKICAgICAgICB9CiAgICAgICAgZm9yIGkgaW4gMTYuLjY0IHsKICAgICAgICAgICAgbGV0IHMwID0gd1tpIC0gMTVdLnJvdGF0ZV9yaWdodCg3KSBeIHdbaSAtIDE1XS5yb3RhdGVfcmlnaHQoMTgpIF4gKHdbaSAtIDE1XSA+PiAzKTsKICAgICAgICAgICAgbGV0IHMxID0gd1tpIC0gMl0ucm90YXRlX3JpZ2h0KDE3KSBeIHdbaSAtIDJdLnJvdGF0ZV9yaWdodCgxOSkgXiAod1tpIC0gMl0gPj4gMTApOwogICAgICAgICAgICB3W2ldID0gd1tpIC0gMTZdCiAgICAgICAgICAgICAgICAud3JhcHBpbmdfYWRkKHMwKQogICAgICAgICAgICAgICAgLndyYXBwaW5nX2FkZCh3W2kgLSA3XSkKICAgICAgICAgICAgICAgIC53cmFwcGluZ19hZGQoczEpOwogICAgICAgIH0KCiAgICAgICAgbGV0IChtdXQgYSwgbXV0IGIsIG11dCBjLCBtdXQgZCwgbXV0IGUsIG11dCBmLCBtdXQgZywgbXV0IGhoKSA9CiAgICAgICAgICAgIChoWzBdLCBoWzFdLCBoWzJdLCBoWzNdLCBoWzRdLCBoWzVdLCBoWzZdLCBoWzddKTsKCiAgICAgICAgZm9yIGkgaW4gMC4uNjQgewogICAgICAgICAgICBsZXQgczEgPSBlLnJvdGF0ZV9yaWdodCg2KSBeIGUucm90YXRlX3JpZ2h0KDExKSBeIGUucm90YXRlX3JpZ2h0KDI1KTsKICAgICAgICAgICAgbGV0IGNoID0gKGUgJiBmKSBeICgoIWUpICYgZyk7CiAgICAgICAgICAgIGxldCB0ZW1wMSA9IGhoCiAgICAgICAgICAgICAgICAud3JhcHBpbmdfYWRkKHMxKQogICAgICAgICAgICAgICAgLndyYXBwaW5nX2FkZChjaCkKICAgICAgICAgICAgICAgIC53cmFwcGluZ19hZGQoS1tpXSkKICAgICAgICAgICAgICAgIC53cmFwcGluZ19hZGQod1tpXSk7CiAgICAgICAgICAgIGxldCBzMCA9IGEucm90YXRlX3JpZ2h0KDIpIF4gYS5yb3RhdGVfcmlnaHQoMTMpIF4gYS5yb3RhdGVfcmlnaHQoMjIpOwogICAgICAgICAgICBsZXQgbWFqID0gKGEgJiBiKSBeIChhICYgYykgXiAoYiAmIGMpOwogICAgICAgICAgICBsZXQgdGVtcDIgPSBzMC53cmFwcGluZ19hZGQobWFqKTsKCiAgICAgICAgICAgIGhoID0gZzsKICAgICAgICAgICAgZyA9IGY7CiAgICAgICAgICAgIGYgPSBlOwogICAgICAgICAgICBlID0gZC53cmFwcGluZ19hZGQodGVtcDEpOwogICAgICAgICAgICBkID0gYzsKICAgICAgICAgICAgYyA9IGI7CiAgICAgICAgICAgIGIgPSBhOwogICAgICAgICAgICBhID0gdGVtcDEud3JhcHBpbmdfYWRkKHRlbXAyKTsKICAgICAgICB9CgogICAgICAgIGhbMF0gPSBoWzBdLndyYXBwaW5nX2FkZChhKTsKICAgICAgICBoWzFdID0gaFsxXS53cmFwcGluZ19hZGQoYik7CiAgICAgICAgaFsyXSA9IGhbMl0ud3JhcHBpbmdfYWRkKGMpOwogICAgICAgIGhbM10gPSBoWzNdLndyYXBwaW5nX2FkZChkKTsKICAgICAgICBoWzRdID0gaFs0XS53cmFwcGluZ19hZGQoZSk7CiAgICAgICAgaFs1XSA9IGhbNV0ud3JhcHBpbmdfYWRkKGYpOwogICAgICAgIGhbNl0gPSBoWzZdLndyYXBwaW5nX2FkZChnKTsKICAgICAgICBoWzddID0gaFs3XS53cmFwcGluZ19hZGQoaGgpOwogICAgfQoKICAgIGxldCBtdXQgb3V0ID0gWzB1ODsgMzJdOwogICAgZm9yIChpLCB2KSBpbiBoLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgb3V0W2kgKiA0Li5pICogNCArIDRdLmNvcHlfZnJvbV9zbGljZSgmdi50b19iZV9ieXRlcygpKTsKICAgIH0KICAgIG91dAp9CgovLy8g6K6h566X5paH5Lu255qEIFNIQS0yNTYKcHViIGZuIHNoYTI1Nl9maWxlKHBhdGg6ICZzdGQ6OnBhdGg6OlBhdGgpIC0+IHN0ZDo6aW86OlJlc3VsdDxTdHJpbmc+IHsKICAgIHVzZSBzdGQ6OmlvOjpSZWFkOwogICAgbGV0IG11dCBmID0gc3RkOjpmczo6RmlsZTo6b3BlbihwYXRoKT87CiAgICBsZXQgbXV0IGhhc2hlciA9IFNoYTI1Njo6bmV3KCk7CiAgICBsZXQgbXV0IGJ1ZiA9IHZlYyFbMHU4OyA2NCAqIDEwMjRdOwogICAgbG9vcCB7CiAgICAgICAgbGV0IG4gPSBmLnJlYWQoJm11dCBidWYpPzsKICAgICAgICBpZiBuID09IDAgewogICAgICAgICAgICBicmVhazsKICAgICAgICB9CiAgICAgICAgaGFzaGVyLnVwZGF0ZSgmYnVmWy4ubl0pOwogICAgfQogICAgT2soaGFzaGVyLmZpbmlzaF9oZXgoKSkKfQoKLy8vIOa1geW8jyBTSEEtMjU2CnB1YiBzdHJ1Y3QgU2hhMjU2IHsKICAgIHN0YXRlOiBbdTMyOyA4XSwKICAgIGJ1ZmZlcjogVmVjPHU4PiwKICAgIGxlbjogdTY0LAp9CgppbXBsIERlZmF1bHQgZm9yIFNoYTI1NiB7CiAgICBmbiBkZWZhdWx0KCkgLT4gU2VsZiB7CiAgICAgICAgU2VsZjo6bmV3KCkKICAgIH0KfQoKaW1wbCBTaGEyNTYgewogICAgcHViIGZuIG5ldygpIC0+IFNoYTI1NiB7CiAgICAgICAgU2hhMjU2IHsKICAgICAgICAgICAgc3RhdGU6IFsKICAgICAgICAgICAgICAgIDB4NmEwOWU2NjcsIDB4YmI2N2FlODUsIDB4M2M2ZWYzNzIsIDB4YTU0ZmY1M2EsIDB4NTEwZTUyN2YsIDB4OWIwNTY4OGMsIDB4MWY4M2Q5YWIsCiAgICAgICAgICAgICAgICAweDViZTBjZDE5LAogICAgICAgICAgICBdLAogICAgICAgICAgICBidWZmZXI6IFZlYzo6d2l0aF9jYXBhY2l0eSg2NCksCiAgICAgICAgICAgIGxlbjogMCwKICAgICAgICB9CiAgICB9CgogICAgcHViIGZuIHVwZGF0ZSgmbXV0IHNlbGYsIG11dCBkYXRhOiAmW3U4XSkgewogICAgICAgIHNlbGYubGVuICs9IGRhdGEubGVuKCkgYXMgdTY0OwogICAgICAgIGlmICFzZWxmLmJ1ZmZlci5pc19lbXB0eSgpIHsKICAgICAgICAgICAgbGV0IG5lZWQgPSA2NCAtIHNlbGYuYnVmZmVyLmxlbigpOwogICAgICAgICAgICBsZXQgdGFrZSA9IG5lZWQubWluKGRhdGEubGVuKCkpOwogICAgICAgICAgICBzZWxmLmJ1ZmZlci5leHRlbmRfZnJvbV9zbGljZSgmZGF0YVsuLnRha2VdKTsKICAgICAgICAgICAgZGF0YSA9ICZkYXRhW3Rha2UuLl07CiAgICAgICAgICAgIGlmIHNlbGYuYnVmZmVyLmxlbigpID09IDY0IHsKICAgICAgICAgICAgICAgIGxldCBibG9jazogW3U4OyA2NF0gPSBzZWxmLmJ1ZmZlclsuLl0udHJ5X2ludG8oKS51bndyYXBfb3IoWzB1ODsgNjRdKTsKICAgICAgICAgICAgICAgIHNlbGYuY29tcHJlc3MoJmJsb2NrKTsKICAgICAgICAgICAgICAgIHNlbGYuYnVmZmVyLmNsZWFyKCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbGV0IG11dCBjaHVua3MgPSBkYXRhLmNodW5rc19leGFjdCg2NCk7CiAgICAgICAgZm9yIGMgaW4gJm11dCBjaHVua3MgewogICAgICAgICAgICBsZXQgYmxvY2s6IFt1ODsgNjRdID0gYy50cnlfaW50bygpLnVud3JhcF9vcihbMHU4OyA2NF0pOwogICAgICAgICAgICBzZWxmLmNvbXByZXNzKCZibG9jayk7CiAgICAgICAgfQogICAgICAgIGxldCByZW0gPSBjaHVua3MucmVtYWluZGVyKCk7CiAgICAgICAgc2VsZi5idWZmZXIuZXh0ZW5kX2Zyb21fc2xpY2UocmVtKTsKICAgIH0KCiAgICBwdWIgZm4gZmluaXNoKG11dCBzZWxmKSAtPiBbdTg7IDMyXSB7CiAgICAgICAgbGV0IGJpdF9sZW4gPSBzZWxmLmxlbi53cmFwcGluZ19tdWwoOCk7CiAgICAgICAgc2VsZi5idWZmZXIucHVzaCgweDgwKTsKICAgICAgICB3aGlsZSBzZWxmLmJ1ZmZlci5sZW4oKSAlIDY0ICE9IDU2IHsKICAgICAgICAgICAgc2VsZi5idWZmZXIucHVzaCgwKTsKICAgICAgICB9CiAgICAgICAgc2VsZi5idWZmZXIuZXh0ZW5kX2Zyb21fc2xpY2UoJmJpdF9sZW4udG9fYmVfYnl0ZXMoKSk7CiAgICAgICAgbGV0IGJsb2NrcyA9IHNlbGYuYnVmZmVyLmNsb25lKCk7CiAgICAgICAgZm9yIGNodW5rIGluIGJsb2Nrcy5jaHVua3NfZXhhY3QoNjQpIHsKICAgICAgICAgICAgbGV0IGJsb2NrOiBbdTg7IDY0XSA9IGNodW5rLnRyeV9pbnRvKCkudW53cmFwX29yKFswdTg7IDY0XSk7CiAgICAgICAgICAgIHNlbGYuY29tcHJlc3MoJmJsb2NrKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBvdXQgPSBbMHU4OyAzMl07CiAgICAgICAgZm9yIChpLCB2KSBpbiBzZWxmLnN0YXRlLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgICAgIG91dFtpICogNC4uaSAqIDQgKyA0XS5jb3B5X2Zyb21fc2xpY2UoJnYudG9fYmVfYnl0ZXMoKSk7CiAgICAgICAgfQogICAgICAgIG91dAogICAgfQoKICAgIHB1YiBmbiBmaW5pc2hfaGV4KHNlbGYpIC0+IFN0cmluZyB7CiAgICAgICAgbGV0IGQgPSBzZWxmLmZpbmlzaCgpOwogICAgICAgIGxldCBtdXQgcyA9IFN0cmluZzo6d2l0aF9jYXBhY2l0eSg2NCk7CiAgICAgICAgZm9yIGIgaW4gZCB7CiAgICAgICAgICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoIntiOjAyeH0iKSk7CiAgICAgICAgfQogICAgICAgIHMKICAgIH0KCiAgICBmbiBjb21wcmVzcygmbXV0IHNlbGYsIGNodW5rOiAmW3U4OyA2NF0pIHsKICAgICAgICBsZXQgbXV0IHcgPSBbMHUzMjsgNjRdOwogICAgICAgIGZvciBpIGluIDAuLjE2IHsKICAgICAgICAgICAgd1tpXSA9IHUzMjo6ZnJvbV9iZV9ieXRlcyhbCiAgICAgICAgICAgICAgICBjaHVua1tpICogNF0sCiAgICAgICAgICAgICAgICBjaHVua1tpICogNCArIDFdLAogICAgICAgICAgICAgICAgY2h1bmtbaSAqIDQgKyAyXSwKICAgICAgICAgICAgICAgIGNodW5rW2kgKiA0ICsgM10sCiAgICAgICAgICAgIF0pOwogICAgICAgIH0KICAgICAgICBmb3IgaSBpbiAxNi4uNjQgewogICAgICAgICAgICBsZXQgczAgPSB3W2kgLSAxNV0ucm90YXRlX3JpZ2h0KDcpIF4gd1tpIC0gMTVdLnJvdGF0ZV9yaWdodCgxOCkgXiAod1tpIC0gMTVdID4+IDMpOwogICAgICAgICAgICBsZXQgczEgPSB3W2kgLSAyXS5yb3RhdGVfcmlnaHQoMTcpIF4gd1tpIC0gMl0ucm90YXRlX3JpZ2h0KDE5KSBeICh3W2kgLSAyXSA+PiAxMCk7CiAgICAgICAgICAgIHdbaV0gPSB3W2kgLSAxNl0KICAgICAgICAgICAgICAgIC53cmFwcGluZ19hZGQoczApCiAgICAgICAgICAgICAgICAud3JhcHBpbmdfYWRkKHdbaSAtIDddKQogICAgICAgICAgICAgICAgLndyYXBwaW5nX2FkZChzMSk7CiAgICAgICAgfQogICAgICAgIGxldCAobXV0IGEsIG11dCBiLCBtdXQgYywgbXV0IGQsIG11dCBlLCBtdXQgZiwgbXV0IGcsIG11dCBoaCkgPSAoCiAgICAgICAgICAgIHNlbGYuc3RhdGVbMF0sCiAgICAgICAgICAgIHNlbGYuc3RhdGVbMV0sCiAgICAgICAgICAgIHNlbGYuc3RhdGVbMl0sCiAgICAgICAgICAgIHNlbGYuc3RhdGVbM10sCiAgICAgICAgICAgIHNlbGYuc3RhdGVbNF0sCiAgICAgICAgICAgIHNlbGYuc3RhdGVbNV0sCiAgICAgICAgICAgIHNlbGYuc3RhdGVbNl0sCiAgICAgICAgICAgIHNlbGYuc3RhdGVbN10sCiAgICAgICAgKTsKICAgICAgICBmb3IgaSBpbiAwLi42NCB7CiAgICAgICAgICAgIGxldCBzMSA9IGUucm90YXRlX3JpZ2h0KDYpIF4gZS5yb3RhdGVfcmlnaHQoMTEpIF4gZS5yb3RhdGVfcmlnaHQoMjUpOwogICAgICAgICAgICBsZXQgY2ggPSAoZSAmIGYpIF4gKCghZSkgJiBnKTsKICAgICAgICAgICAgbGV0IHRlbXAxID0gaGgKICAgICAgICAgICAgICAgIC53cmFwcGluZ19hZGQoczEpCiAgICAgICAgICAgICAgICAud3JhcHBpbmdfYWRkKGNoKQogICAgICAgICAgICAgICAgLndyYXBwaW5nX2FkZChLW2ldKQogICAgICAgICAgICAgICAgLndyYXBwaW5nX2FkZCh3W2ldKTsKICAgICAgICAgICAgbGV0IHMwID0gYS5yb3RhdGVfcmlnaHQoMikgXiBhLnJvdGF0ZV9yaWdodCgxMykgXiBhLnJvdGF0ZV9yaWdodCgyMik7CiAgICAgICAgICAgIGxldCBtYWogPSAoYSAmIGIpIF4gKGEgJiBjKSBeIChiICYgYyk7CiAgICAgICAgICAgIGxldCB0ZW1wMiA9IHMwLndyYXBwaW5nX2FkZChtYWopOwogICAgICAgICAgICBoaCA9IGc7CiAgICAgICAgICAgIGcgPSBmOwogICAgICAgICAgICBmID0gZTsKICAgICAgICAgICAgZSA9IGQud3JhcHBpbmdfYWRkKHRlbXAxKTsKICAgICAgICAgICAgZCA9IGM7CiAgICAgICAgICAgIGMgPSBiOwogICAgICAgICAgICBiID0gYTsKICAgICAgICAgICAgYSA9IHRlbXAxLndyYXBwaW5nX2FkZCh0ZW1wMik7CiAgICAgICAgfQogICAgICAgIHNlbGYuc3RhdGVbMF0gPSBzZWxmLnN0YXRlWzBdLndyYXBwaW5nX2FkZChhKTsKICAgICAgICBzZWxmLnN0YXRlWzFdID0gc2VsZi5zdGF0ZVsxXS53cmFwcGluZ19hZGQoYik7CiAgICAgICAgc2VsZi5zdGF0ZVsyXSA9IHNlbGYuc3RhdGVbMl0ud3JhcHBpbmdfYWRkKGMpOwogICAgICAgIHNlbGYuc3RhdGVbM10gPSBzZWxmLnN0YXRlWzNdLndyYXBwaW5nX2FkZChkKTsKICAgICAgICBzZWxmLnN0YXRlWzRdID0gc2VsZi5zdGF0ZVs0XS53cmFwcGluZ19hZGQoZSk7CiAgICAgICAgc2VsZi5zdGF0ZVs1XSA9IHNlbGYuc3RhdGVbNV0ud3JhcHBpbmdfYWRkKGYpOwogICAgICAgIHNlbGYuc3RhdGVbNl0gPSBzZWxmLnN0YXRlWzZdLndyYXBwaW5nX2FkZChnKTsKICAgICAgICBzZWxmLnN0YXRlWzddID0gc2VsZi5zdGF0ZVs3XS53cmFwcGluZ19hZGQoaGgpOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBrbm93bl92ZWN0b3JzKCkgewogICAgICAgIGFzc2VydF9lcSEoCiAgICAgICAgICAgIHNoYTI1Nl9oZXgoYiIiKSwKICAgICAgICAgICAgImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBzaGEyNTZfaGV4KGIiYWJjIiksCiAgICAgICAgICAgICJiYTc4MTZiZjhmMDFjZmVhNDE0MTQwZGU1ZGFlMjIyM2IwMDM2MWEzOTYxNzdhOWNiNDEwZmY2MWYyMDAxNWFkIgogICAgICAgICk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgc2hhMjU2X2hleChiImFiY2RiY2RlY2RlZmRlZmdlZmdoZmdoaWdoaWpoaWpraWprbGprbG1rbG1ubG1ub21ub3Bub3BxIiksCiAgICAgICAgICAgICIyNDhkNmE2MWQyMDYzOGI4ZTVjMDI2OTMwYzNlNjAzOWEzM2NlNDU5NjRmZjIxNjdmNmVjZWRkNDE5ZGIwNmMxIgogICAgICAgICk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc3RyZWFtaW5nX21hdGNoZXNfb25lc2hvdCgpIHsKICAgICAgICBsZXQgZGF0YTogVmVjPHU4PiA9ICgwLi4xMDAwdTMyKS5tYXAofGl8IChpICUgMjUxKSBhcyB1OCkuY29sbGVjdCgpOwogICAgICAgIGxldCBtdXQgaCA9IFNoYTI1Njo6bmV3KCk7CiAgICAgICAgZm9yIGNodW5rIGluIGRhdGEuY2h1bmtzKDcpIHsKICAgICAgICAgICAgaC51cGRhdGUoY2h1bmspOwogICAgICAgIH0KICAgICAgICBhc3NlcnRfZXEhKGguZmluaXNoX2hleCgpLCBzaGEyNTZfaGV4KCZkYXRhKSk7CiAgICB9Cn0K
+//! 纯 Rust SHA-256（§7.4 文件恢复的 SHA256 校验）
+//!
+//! 不引第三方 crate —— §8.1 “纯 Rust 优先，尽量减少依赖面”。
+
+const K: [u32; 64] = [
+    0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+    0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+    0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+    0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+    0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+    0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+    0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+    0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2,
+];
+
+/// 计算 SHA-256，返回小写十六进制串
+pub fn sha256_hex(data: &[u8]) -> String {
+    let digest = sha256(data);
+    let mut s = String::with_capacity(64);
+    for b in digest {
+        s.push_str(&format!("{b:02x}"));
+    }
+    s
+}
+
+/// 计算 SHA-256
+pub fn sha256(data: &[u8]) -> [u8; 32] {
+    let mut h: [u32; 8] = [
+        0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab,
+        0x5be0cd19,
+    ];
+
+    let bit_len = (data.len() as u64).wrapping_mul(8);
+    let mut msg = data.to_vec();
+    msg.push(0x80);
+    while msg.len() % 64 != 56 {
+        msg.push(0);
+    }
+    msg.extend_from_slice(&bit_len.to_be_bytes());
+
+    let mut w = [0u32; 64];
+    for chunk in msg.chunks_exact(64) {
+        for i in 0..16 {
+            w[i] = u32::from_be_bytes([
+                chunk[i * 4],
+                chunk[i * 4 + 1],
+                chunk[i * 4 + 2],
+                chunk[i * 4 + 3],
+            ]);
+        }
+        for i in 16..64 {
+            let s0 = w[i - 15].rotate_right(7) ^ w[i - 15].rotate_right(18) ^ (w[i - 15] >> 3);
+            let s1 = w[i - 2].rotate_right(17) ^ w[i - 2].rotate_right(19) ^ (w[i - 2] >> 10);
+            w[i] = w[i - 16]
+                .wrapping_add(s0)
+                .wrapping_add(w[i - 7])
+                .wrapping_add(s1);
+        }
+
+        let (mut a, mut b, mut c, mut d, mut e, mut f, mut g, mut hh) =
+            (h[0], h[1], h[2], h[3], h[4], h[5], h[6], h[7]);
+
+        for i in 0..64 {
+            let s1 = e.rotate_right(6) ^ e.rotate_right(11) ^ e.rotate_right(25);
+            let ch = (e & f) ^ ((!e) & g);
+            let temp1 = hh
+                .wrapping_add(s1)
+                .wrapping_add(ch)
+                .wrapping_add(K[i])
+                .wrapping_add(w[i]);
+            let s0 = a.rotate_right(2) ^ a.rotate_right(13) ^ a.rotate_right(22);
+            let maj = (a & b) ^ (a & c) ^ (b & c);
+            let temp2 = s0.wrapping_add(maj);
+
+            hh = g;
+            g = f;
+            f = e;
+            e = d.wrapping_add(temp1);
+            d = c;
+            c = b;
+            b = a;
+            a = temp1.wrapping_add(temp2);
+        }
+
+        h[0] = h[0].wrapping_add(a);
+        h[1] = h[1].wrapping_add(b);
+        h[2] = h[2].wrapping_add(c);
+        h[3] = h[3].wrapping_add(d);
+        h[4] = h[4].wrapping_add(e);
+        h[5] = h[5].wrapping_add(f);
+        h[6] = h[6].wrapping_add(g);
+        h[7] = h[7].wrapping_add(hh);
+    }
+
+    let mut out = [0u8; 32];
+    for (i, v) in h.iter().enumerate() {
+        out[i * 4..i * 4 + 4].copy_from_slice(&v.to_be_bytes());
+    }
+    out
+}
+
+/// 计算文件的 SHA-256
+pub fn sha256_file(path: &std::path::Path) -> std::io::Result<String> {
+    use std::io::Read;
+    let mut f = std::fs::File::open(path)?;
+    let mut hasher = Sha256::new();
+    let mut buf = vec![0u8; 64 * 1024];
+    loop {
+        let n = f.read(&mut buf)?;
+        if n == 0 {
+            break;
+        }
+        hasher.update(&buf[..n]);
+    }
+    Ok(hasher.finish_hex())
+}
+
+/// 流式 SHA-256
+pub struct Sha256 {
+    state: [u32; 8],
+    buffer: Vec<u8>,
+    len: u64,
+}
+
+impl Default for Sha256 {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
+impl Sha256 {
+    pub fn new() -> Sha256 {
+        Sha256 {
+            state: [
+                0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab,
+                0x5be0cd19,
+            ],
+            buffer: Vec::with_capacity(64),
+            len: 0,
+        }
+    }
+
+    pub fn update(&mut self, mut data: &[u8]) {
+        self.len += data.len() as u64;
+        if !self.buffer.is_empty() {
+            let need = 64 - self.buffer.len();
+            let take = need.min(data.len());
+            self.buffer.extend_from_slice(&data[..take]);
+            data = &data[take..];
+            if self.buffer.len() == 64 {
+                let block: [u8; 64] = self.buffer[..].try_into().unwrap_or([0u8; 64]);
+                self.compress(&block);
+                self.buffer.clear();
+            }
+        }
+        let mut chunks = data.chunks_exact(64);
+        for c in &mut chunks {
+            let block: [u8; 64] = c.try_into().unwrap_or([0u8; 64]);
+            self.compress(&block);
+        }
+        let rem = chunks.remainder();
+        self.buffer.extend_from_slice(rem);
+    }
+
+    pub fn finish(mut self) -> [u8; 32] {
+        let bit_len = self.len.wrapping_mul(8);
+        self.buffer.push(0x80);
+        while self.buffer.len() % 64 != 56 {
+            self.buffer.push(0);
+        }
+        self.buffer.extend_from_slice(&bit_len.to_be_bytes());
+        let blocks = self.buffer.clone();
+        for chunk in blocks.chunks_exact(64) {
+            let block: [u8; 64] = chunk.try_into().unwrap_or([0u8; 64]);
+            self.compress(&block);
+        }
+        let mut out = [0u8; 32];
+        for (i, v) in self.state.iter().enumerate() {
+            out[i * 4..i * 4 + 4].copy_from_slice(&v.to_be_bytes());
+        }
+        out
+    }
+
+    pub fn finish_hex(self) -> String {
+        let d = self.finish();
+        let mut s = String::with_capacity(64);
+        for b in d {
+            s.push_str(&format!("{b:02x}"));
+        }
+        s
+    }
+
+    fn compress(&mut self, chunk: &[u8; 64]) {
+        let mut w = [0u32; 64];
+        for i in 0..16 {
+            w[i] = u32::from_be_bytes([
+                chunk[i * 4],
+                chunk[i * 4 + 1],
+                chunk[i * 4 + 2],
+                chunk[i * 4 + 3],
+            ]);
+        }
+        for i in 16..64 {
+            let s0 = w[i - 15].rotate_right(7) ^ w[i - 15].rotate_right(18) ^ (w[i - 15] >> 3);
+            let s1 = w[i - 2].rotate_right(17) ^ w[i - 2].rotate_right(19) ^ (w[i - 2] >> 10);
+            w[i] = w[i - 16]
+                .wrapping_add(s0)
+                .wrapping_add(w[i - 7])
+                .wrapping_add(s1);
+        }
+        let (mut a, mut b, mut c, mut d, mut e, mut f, mut g, mut hh) = (
+            self.state[0],
+            self.state[1],
+            self.state[2],
+            self.state[3],
+            self.state[4],
+            self.state[5],
+            self.state[6],
+            self.state[7],
+        );
+        for i in 0..64 {
+            let s1 = e.rotate_right(6) ^ e.rotate_right(11) ^ e.rotate_right(25);
+            let ch = (e & f) ^ ((!e) & g);
+            let temp1 = hh
+                .wrapping_add(s1)
+                .wrapping_add(ch)
+                .wrapping_add(K[i])
+                .wrapping_add(w[i]);
+            let s0 = a.rotate_right(2) ^ a.rotate_right(13) ^ a.rotate_right(22);
+            let maj = (a & b) ^ (a & c) ^ (b & c);
+            let temp2 = s0.wrapping_add(maj);
+            hh = g;
+            g = f;
+            f = e;
+            e = d.wrapping_add(temp1);
+            d = c;
+            c = b;
+            b = a;
+            a = temp1.wrapping_add(temp2);
+        }
+        self.state[0] = self.state[0].wrapping_add(a);
+        self.state[1] = self.state[1].wrapping_add(b);
+        self.state[2] = self.state[2].wrapping_add(c);
+        self.state[3] = self.state[3].wrapping_add(d);
+        self.state[4] = self.state[4].wrapping_add(e);
+        self.state[5] = self.state[5].wrapping_add(f);
+        self.state[6] = self.state[6].wrapping_add(g);
+        self.state[7] = self.state[7].wrapping_add(hh);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn known_vectors() {
+        assert_eq!(
+            sha256_hex(b""),
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        );
+        assert_eq!(
+            sha256_hex(b"abc"),
+            "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+        );
+        assert_eq!(
+            sha256_hex(b"abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq"),
+            "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1"
+        );
+    }
+
+    #[test]
+    fn streaming_matches_oneshot() {
+        let data: Vec<u8> = (0..1000u32).map(|i| (i % 251) as u8).collect();
+        let mut h = Sha256::new();
+        for chunk in data.chunks(7) {
+            h.update(chunk);
+        }
+        assert_eq!(h.finish_hex(), sha256_hex(&data));
+    }
+}

@@ -1,1 +1,260 @@
-Ly8hIOi/kOihjOaXtuS4iuS4i+aWh++8muS4u+eoi+W6j+ino+aekOWQjumAmui/h+eOr+Wig+WPmOmHj+S6pOe7meWKn+iDveaooeWdl++8iMKnNy4yIGV4ZWMg5Lqk5o6l77yJCgp1c2UgY3JhdGU6OmNvbmZpZzo6Q29uZmlnOwp1c2UgY3JhdGU6OmRldGVjdDo6e0JhY2tlbmRLaW5kLCBNb2RlbCwgU3lzdGVtUHJvZmlsZX07CnVzZSBjcmF0ZTo6b3V0OjpDb2xvck1vZGU7CnVzZSBzdGQ6OnBhdGg6OlBhdGhCdWY7CgovLy8g546v5aKD5Y+Y6YeP5ZCN77yI5qih5Z2X5Y2P6K6u55qE5LiA6YOo5YiG77yJCnB1YiBtb2QgZW52IHsKICAgIC8vLyDlt7Loo4HlhrPnmoTlkI7nq68KICAgIHB1YiBjb25zdCBCQUNLRU5EOiAmc3RyID0gIkxQTV9CQUNLRU5EIjsKICAgIC8vLyDns7vnu5/mqKHlnovvvIhmaXhlZCAvIHJvbGxpbmcgLyBkeW5hbWlj77yJCiAgICBwdWIgY29uc3QgTU9ERUw6ICZzdHIgPSAiTFBNX01PREVMIjsKICAgIC8vLyDlj5HooYzniYggSUQKICAgIHB1YiBjb25zdCBESVNUUk9fSUQ6ICZzdHIgPSAiTFBNX0RJU1RST19JRCI7CiAgICAvLy8g5Y+R6KGM54mI5Y+v6K+75ZCNCiAgICBwdWIgY29uc3QgT1NfUFJFVFRZX05BTUU6ICZzdHIgPSAiTFBNX09TX1BSRVRUWV9OQU1FIjsKICAgIC8vLyDns7vnu5/lj5jkvZPvvIhzdGFuZGFyZCAvIHRyYW5zYWN0aW9uYWzvvIkKICAgIHB1YiBjb25zdCBTWVNURU1fVkFSSUFOVDogJnN0ciA9ICJMUE1fU1lTVEVNX1ZBUklBTlQiOwogICAgLy8vIGRyeS1ydW4g5byA5YWzCiAgICBwdWIgY29uc3QgRFJZX1JVTjogJnN0ciA9ICJMUE1fRFJZX1JVTiI7CiAgICAvLy8gLS15ZXMg5byA5YWz77yI5Y+q6Lez6L+HIGxwbSDoh6rouqvnoa7orqTvvIkKICAgIHB1YiBjb25zdCBZRVM6ICZzdHIgPSAiTFBNX1lFUyI7CiAgICAvLy8gdmVyYm9zZSDlvIDlhbMKICAgIHB1YiBjb25zdCBWRVJCT1NFOiAmc3RyID0gIkxQTV9WRVJCT1NFIjsKICAgIC8vLyDpopzoibLmqKHlvI8KICAgIHB1YiBjb25zdCBDT0xPUjogJnN0ciA9ICJMUE1fQ09MT1IiOwogICAgLy8vIOmFjee9ruaWh+S7tui3r+W+hAogICAgcHViIGNvbnN0IENPTkZJRzogJnN0ciA9ICJMUE1fQ09ORklHIjsKICAgIC8vLyDmqKHlnZfnm67lvZUKICAgIHB1YiBjb25zdCBMSUJfRElSOiAmc3RyID0gIkxQTV9MSUJfRElSIjsKfQoKLy8vIGxwbSDov5DooYzml7bkuIrkuIvmlocKI1tkZXJpdmUoRGVidWcsIENsb25lKV0KcHViIHN0cnVjdCBDdHggewogICAgLy8vIOW9k+WJjeWQjuerrwogICAgcHViIGJhY2tlbmQ6IEJhY2tlbmRLaW5kLAogICAgLy8vIOezu+e7n+eUu+WDjwogICAgcHViIHByb2ZpbGU6IFN5c3RlbVByb2ZpbGUsCiAgICAvLy8gYC0tZHJ5LXJ1bmAKICAgIHB1YiBkcnlfcnVuOiBib29sLAogICAgLy8vIGAtLXllc2DvvIjlj6rot7Pov4cgbHBtIOiHqui6q+ehruiupO+8iQogICAgcHViIHllczogYm9vbCwKICAgIC8vLyBgLS12ZXJib3NlYAogICAgcHViIHZlcmJvc2U6IGJvb2wsCiAgICAvLy8g6aKc6Imy5qih5byPCiAgICBwdWIgY29sb3I6IENvbG9yTW9kZSwKICAgIC8vLyDlt7LliqDovb3nmoTphY3nva7vvIjlj6/og73kuLrnqbrvvJrpnZ4gcm9vdCDkuJTlsJrmnKrliJ3lp4vljJbvvIkKICAgIHB1YiBjb25maWc6IE9wdGlvbjxDb25maWc+LAogICAgLy8vIOmFjee9ruaWh+S7tui3r+W+hAogICAgcHViIGNvbmZpZ19wYXRoOiBQYXRoQnVmLAogICAgLy8vIOaooeWdl+ebruW9lQogICAgcHViIGxpYl9kaXI6IFBhdGhCdWYsCn0KCmltcGwgQ3R4IHsKICAgIC8vLyDns7vnu5/mqKHlnosKICAgIC8vLwogICAgLy8vIOS8mOWFiOe6p++8mumFjee9rumHjOeahCBgbW9kZWxg77yIwqc2LjIg5YWB6K645omL5Yqo6KaG55uW77yJ4oaSIOaOoua1i+e7k+aenOOAggogICAgcHViIGZuIG1vZGVsKCZzZWxmKSAtPiBNb2RlbCB7CiAgICAgICAgc2VsZi5jb25maWcKICAgICAgICAgICAgLmFzX3JlZigpCiAgICAgICAgICAgIC5hbmRfdGhlbih8Y3wgYy5jb25maWcubW9kZWwpCiAgICAgICAgICAgIC51bndyYXBfb3Ioc2VsZi5wcm9maWxlLm1vZGVsKQogICAgfQoKICAgIC8vLyDmmK/lkKYgcm9vdAogICAgcHViIGZuIGlzX3Jvb3QoJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHVuc2FmZSB7IGxpYmM6OmdldGV1aWQoKSA9PSAwIH0KICAgIH0KCiAgICAvLy8g5LuO546v5aKD5Y+Y6YeP6KOF6YWN5LiK5LiL5paH77yI5qih5Z2X5L6n5YWl5Y+j77yJCiAgICAvLy8KICAgIC8vLyDkuLvnqIvluo/kvJrpgJrov4fnjq/looPlj5jph4/miorlt7Loo4HlhrPnmoTlkI7nq6/kuI7ml5fmoIfkvKDkuIvmnaXvvJsKICAgIC8vLyDmqKHlnZfooqvljZXni6znm7TmjqXosIPnlKjml7bvvIjlvIDlj5HosIPor5XvvInvvIzpgIDljJbkuLrlsLHlnLDmjqLmtYvjgIIKICAgIHB1YiBmbiBmcm9tX2VudigpIC0+IGNyYXRlOjplcnJvcjo6UmVzdWx0PEN0eD4gewogICAgICAgIGxldCBiYWNrZW5kID0gbWF0Y2ggc3RkOjplbnY6OnZhcihlbnY6OkJBQ0tFTkQpIHsKICAgICAgICAgICAgT2sodikgPT4gQmFja2VuZEtpbmQ6OmZyb21fbmFtZSgmdikub2tfb3JfZWxzZSh8fCB7CiAgICAgICAgICAgICAgICBjcmF0ZTo6ZXJyb3I6OnVzYWdlKAogICAgICAgICAgICAgICAgICAgIGZvcm1hdCEoIuacquefpeWQjuerrzoge3Z9IiksCiAgICAgICAgICAgICAgICAgICAgIuacrOeJiOacrOaUr+aMgeeahOWQjuerrzogenlwcGVyIChvcGVuU1VTRSDns7spIC8gcGFjbWFuIChBcmNoIOezuykiLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9KT8sCiAgICAgICAgICAgIEVycihfKSA9PiByZXNvbHZlX2JhY2tlbmRfc3RhbmRhbG9uZSgpPywKICAgICAgICB9OwoKICAgICAgICBsZXQgbXV0IHByb2ZpbGUgPSBjcmF0ZTo6ZGV0ZWN0OjpkZXRlY3RfcHJvZmlsZSgpOwogICAgICAgIGlmIGxldCBPayhpZCkgPSBzdGQ6OmVudjo6dmFyKGVudjo6RElTVFJPX0lEKSB7CiAgICAgICAgICAgIGlmICFpZC5pc19lbXB0eSgpIHsKICAgICAgICAgICAgICAgIHByb2ZpbGUuZGlzdHJvX2lkID0gaWQ7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgbGV0IE9rKG5hbWUpID0gc3RkOjplbnY6OnZhcihlbnY6Ok9TX1BSRVRUWV9OQU1FKSB7CiAgICAgICAgICAgIGlmICFuYW1lLmlzX2VtcHR5KCkgewogICAgICAgICAgICAgICAgcHJvZmlsZS5wcmV0dHlfbmFtZSA9IG5hbWU7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgbGV0IE9rKG0pID0gc3RkOjplbnY6OnZhcihlbnY6Ok1PREVMKSB7CiAgICAgICAgICAgIHByb2ZpbGUubW9kZWwgPSBtYXRjaCBtLmFzX3N0cigpIHsKICAgICAgICAgICAgICAgICJyb2xsaW5nIiA9PiBNb2RlbDo6Um9sbGluZywKICAgICAgICAgICAgICAgICJkeW5hbWljIiA9PiBNb2RlbDo6RHluYW1pYywKICAgICAgICAgICAgICAgIF8gPT4gTW9kZWw6OkZpeGVkLAogICAgICAgICAgICB9OwogICAgICAgIH0KICAgICAgICBpZiBsZXQgT2sodikgPSBzdGQ6OmVudjo6dmFyKGVudjo6U1lTVEVNX1ZBUklBTlQpIHsKICAgICAgICAgICAgcHJvZmlsZS5zeXN0ZW1fdmFyaWFudCA9IG1hdGNoIHYuYXNfc3RyKCkgewogICAgICAgICAgICAgICAgInRyYW5zYWN0aW9uYWwiID0+IGNyYXRlOjpkZXRlY3Q6OlN5c3RlbVZhcmlhbnQ6OlRyYW5zYWN0aW9uYWwsCiAgICAgICAgICAgICAgICBfID0+IGNyYXRlOjpkZXRlY3Q6OlN5c3RlbVZhcmlhbnQ6OlN0YW5kYXJkLAogICAgICAgICAgICB9OwogICAgICAgIH0KCiAgICAgICAgbGV0IHZlcmJvc2UgPSBlbnZfZmxhZyhlbnY6OlZFUkJPU0UpOwogICAgICAgIGxldCBjb2xvciA9IHN0ZDo6ZW52Ojp2YXIoZW52OjpDT0xPUikKICAgICAgICAgICAgLm9rKCkKICAgICAgICAgICAgLmFuZF90aGVuKHx2fCBDb2xvck1vZGU6OnBhcnNlKCZ2KSkKICAgICAgICAgICAgLnVud3JhcF9vcihDb2xvck1vZGU6OkF1dG8pOwogICAgICAgIGNyYXRlOjpvdXQ6OnNldF92ZXJib3NlKHZlcmJvc2UpOwogICAgICAgIGNyYXRlOjpvdXQ6OnNldF9jb2xvcl9tb2RlKGNvbG9yKTsKCiAgICAgICAgbGV0IGNvbmZpZ19wYXRoID0gY3JhdGU6OmNvbmZpZ19wYXRoKCk7CiAgICAgICAgbGV0IGNvbmZpZyA9IGNyYXRlOjpjb25maWc6OmxvYWQoJmNvbmZpZ19wYXRoKS5vaygpLmZsYXR0ZW4oKTsKCiAgICAgICAgT2soQ3R4IHsKICAgICAgICAgICAgYmFja2VuZCwKICAgICAgICAgICAgcHJvZmlsZSwKICAgICAgICAgICAgZHJ5X3J1bjogZW52X2ZsYWcoZW52OjpEUllfUlVOKSwKICAgICAgICAgICAgeWVzOiBlbnZfZmxhZyhlbnY6OllFUyksCiAgICAgICAgICAgIHZlcmJvc2UsCiAgICAgICAgICAgIGNvbG9yLAogICAgICAgICAgICBjb25maWcsCiAgICAgICAgICAgIGNvbmZpZ19wYXRoLAogICAgICAgICAgICBsaWJfZGlyOiBjcmF0ZTo6bGliX2RpcigpLAogICAgICAgIH0pCiAgICB9CgogICAgLy8vIOWvvOWHuue7meWtkOi/m+eoi+eahOeOr+Wig+WPmOmHj++8iOS4u+eoi+W6jyDihpIg5qih5Z2X77yJCiAgICBwdWIgZm4gdG9fZW52KCZzZWxmKSAtPiBWZWM8KFN0cmluZywgU3RyaW5nKT4gewogICAgICAgIHZlYyFbCiAgICAgICAgICAgIChlbnY6OkJBQ0tFTkQuaW50bygpLCBzZWxmLmJhY2tlbmQubmFtZSgpLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgKGVudjo6TU9ERUwuaW50bygpLCBzZWxmLm1vZGVsKCkubmFtZSgpLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgKGVudjo6RElTVFJPX0lELmludG8oKSwgc2VsZi5wcm9maWxlLmRpc3Ryb19pZC5jbG9uZSgpKSwKICAgICAgICAgICAgKGVudjo6T1NfUFJFVFRZX05BTUUuaW50bygpLCBzZWxmLnByb2ZpbGUucHJldHR5X25hbWUuY2xvbmUoKSksCiAgICAgICAgICAgICgKICAgICAgICAgICAgICAgIGVudjo6U1lTVEVNX1ZBUklBTlQuaW50bygpLAogICAgICAgICAgICAgICAgc2VsZi5wcm9maWxlLnN5c3RlbV92YXJpYW50Lm5hbWUoKS50b19zdHJpbmcoKSwKICAgICAgICAgICAgKSwKICAgICAgICAgICAgKGVudjo6RFJZX1JVTi5pbnRvKCksIGJvb2xfc3RyKHNlbGYuZHJ5X3J1bikpLAogICAgICAgICAgICAoZW52OjpZRVMuaW50bygpLCBib29sX3N0cihzZWxmLnllcykpLAogICAgICAgICAgICAoZW52OjpWRVJCT1NFLmludG8oKSwgYm9vbF9zdHIoc2VsZi52ZXJib3NlKSksCiAgICAgICAgICAgIChlbnY6OkNPTE9SLmludG8oKSwgc2VsZi5jb2xvci5uYW1lKCkudG9fc3RyaW5nKCkpLAogICAgICAgICAgICAoCiAgICAgICAgICAgICAgICBlbnY6OkNPTkZJRy5pbnRvKCksCiAgICAgICAgICAgICAgICBzZWxmLmNvbmZpZ19wYXRoLnRvX3N0cmluZ19sb3NzeSgpLnRvX3N0cmluZygpLAogICAgICAgICAgICApLAogICAgICAgICAgICAoCiAgICAgICAgICAgICAgICBlbnY6OkxJQl9ESVIuaW50bygpLAogICAgICAgICAgICAgICAgc2VsZi5saWJfZGlyLnRvX3N0cmluZ19sb3NzeSgpLnRvX3N0cmluZygpLAogICAgICAgICAgICApLAogICAgICAgIF0KICAgIH0KfQoKI1tjZmcodGVzdCldCmltcGwgQ3R4IHsKICAgIC8vLyDljZXlhYPmtYvor5XnlKjkuIrkuIvmlocKICAgIHB1YiBmbiBmb3JfdGVzdChiYWNrZW5kOiBCYWNrZW5kS2luZCwgbW9kZWw6IE1vZGVsKSAtPiBDdHggewogICAgICAgIEN0eCB7CiAgICAgICAgICAgIGJhY2tlbmQsCiAgICAgICAgICAgIHByb2ZpbGU6IFN5c3RlbVByb2ZpbGUgewogICAgICAgICAgICAgICAgZGlzdHJvX2lkOiAidGVzdCIudG9fc3RyaW5nKCksCiAgICAgICAgICAgICAgICBwcmV0dHlfbmFtZTogIlRlc3QgT1MiLnRvX3N0cmluZygpLAogICAgICAgICAgICAgICAgbmF0aXZlX2JhY2tlbmQ6IFNvbWUoYmFja2VuZCksCiAgICAgICAgICAgICAgICBvc19yZWxlYXNlX2JhY2tlbmQ6IFNvbWUoYmFja2VuZCksCiAgICAgICAgICAgICAgICBtb2RlbCwKICAgICAgICAgICAgICAgIHN5c3RlbV92YXJpYW50OiBjcmF0ZTo6ZGV0ZWN0OjpTeXN0ZW1WYXJpYW50OjpTdGFuZGFyZCwKICAgICAgICAgICAgICAgIHZlcnNpb25faWQ6IFN0cmluZzo6bmV3KCksCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGRyeV9ydW46IGZhbHNlLAogICAgICAgICAgICAvLyDpu5jorqTkuI3luKYgLS15ZXPvvJrlkI7nq6/lkb3ku6Tph4zkuI3lupTlh63nqbrlh7rnjrDpnZ7kuqTkupLml5fmoIcKICAgICAgICAgICAgeWVzOiBmYWxzZSwKICAgICAgICAgICAgdmVyYm9zZTogZmFsc2UsCiAgICAgICAgICAgIGNvbG9yOiBDb2xvck1vZGU6Ok5ldmVyLAogICAgICAgICAgICBjb25maWc6IE5vbmUsCiAgICAgICAgICAgIGNvbmZpZ19wYXRoOiBzdGQ6OnBhdGg6OlBhdGhCdWY6OmZyb20oIi9ub25leGlzdGVudC9jb25maWcudG9tbCIpLAogICAgICAgICAgICBsaWJfZGlyOiBzdGQ6OnBhdGg6OlBhdGhCdWY6OmZyb20oIi9ub25leGlzdGVudC9saWIiKSwKICAgICAgICB9CiAgICB9CgogICAgLy8vIOaJk+W8gCBkcnktcnVuIOeahOa1i+ivleS4iuS4i+aWhwogICAgcHViIGZuIGZvcl90ZXN0X2RyeV9ydW4oYmFja2VuZDogQmFja2VuZEtpbmQsIG1vZGVsOiBNb2RlbCkgLT4gQ3R4IHsKICAgICAgICBsZXQgbXV0IGMgPSBDdHg6OmZvcl90ZXN0KGJhY2tlbmQsIG1vZGVsKTsKICAgICAgICBjLmRyeV9ydW4gPSB0cnVlOwogICAgICAgIGMKICAgIH0KfQoKZm4gZW52X2ZsYWcoa2V5OiAmc3RyKSAtPiBib29sIHsKICAgIG1hdGNoZXMhKAogICAgICAgIHN0ZDo6ZW52Ojp2YXIoa2V5KS5hc19kZXJlZigpLAogICAgICAgIE9rKCIxIikgfCBPaygidHJ1ZSIpIHwgT2soInllcyIpCiAgICApCn0KCmZuIGJvb2xfc3RyKHY6IGJvb2wpIC0+IFN0cmluZyB7CiAgICBpZiB2IHsKICAgICAgICAiMSIudG9fc3RyaW5nKCkKICAgIH0gZWxzZSB7CiAgICAgICAgIjAiLnRvX3N0cmluZygpCiAgICB9Cn0KCi8vLyDmqKHlnZfooqvljZXni6zosIPnlKjml7bnmoTlkI7nq6/lhZzlupXvvJrphY3nva7orrDlv4Yg4oaSIG9zLXJlbGVhc2Ug5pig5bCEIOKGkiDmjqLmtYsKZm4gcmVzb2x2ZV9iYWNrZW5kX3N0YW5kYWxvbmUoKSAtPiBjcmF0ZTo6ZXJyb3I6OlJlc3VsdDxCYWNrZW5kS2luZD4gewogICAgbGV0IGNmZyA9IGNyYXRlOjpjb25maWc6OmxvYWQoJmNyYXRlOjpjb25maWdfcGF0aCgpKS5vaygpLmZsYXR0ZW4oKTsKICAgIGlmIGxldCBTb21lKG5hbWUpID0gY2ZnLmFzX3JlZigpLmFuZF90aGVuKHxjfCBjLmNvbmZpZy5wYWNfbWFuLmFzX2RlcmVmKCkpIHsKICAgICAgICBpZiBsZXQgU29tZShiKSA9IEJhY2tlbmRLaW5kOjpmcm9tX25hbWUobmFtZSkgewogICAgICAgICAgICByZXR1cm4gT2soYik7CiAgICAgICAgfQogICAgfQogICAgLy8g6YWN572u5Y+q6K6w5LqG5Y+R6KGM54mIIOKGkiDmjInlj5HooYzniYjlrrbml4/mjqjlkI7nq68KICAgIGlmIGxldCBTb21lKG9zKSA9IGNmZwogICAgICAgIC5hc19yZWYoKQogICAgICAgIC5tYXAofGN8IGMuY29uZmlnLm9zLmFzX3N0cigpKQogICAgICAgIC5maWx0ZXIofHN8ICFzLmlzX2VtcHR5KCkpCiAgICB7CiAgICAgICAgaWYgbGV0IFNvbWUoYikgPSBjcmF0ZTo6ZGV0ZWN0OjpiYWNrZW5kX2Zvcl9kaXN0cm9faWQob3MpIHsKICAgICAgICAgICAgaWYgY3JhdGU6OmRldGVjdDo6YmFja2VuZF9hdmFpbGFibGUoYikgewogICAgICAgICAgICAgICAgcmV0dXJuIE9rKGIpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgLy8gwqc3LjHvvJpvcy1yZWxlYXNlIOaYoOWwhOS8mOWFiOS6jiBgY29tbWFuZCAtdmAg5o6i5rWLCiAgICBsZXQgcHJvZmlsZSA9IGNyYXRlOjpkZXRlY3Q6OmRldGVjdF9wcm9maWxlKCk7CiAgICBpZiBsZXQgU29tZShiKSA9IHByb2ZpbGUub3NfcmVsZWFzZV9iYWNrZW5kIHsKICAgICAgICBpZiBjcmF0ZTo6ZGV0ZWN0OjpiYWNrZW5kX2F2YWlsYWJsZShiKSB7CiAgICAgICAgICAgIHJldHVybiBPayhiKTsKICAgICAgICB9CiAgICB9CiAgICBsZXQgZm91bmQgPSBjcmF0ZTo6ZGV0ZWN0OjpkZXRlY3RfYmFja2VuZHMoKTsKICAgIG1hdGNoIGZvdW5kLmxlbigpIHsKICAgICAgICAxID0+IE9rKGZvdW5kWzBdKSwKICAgICAgICAwID0+IEVycihjcmF0ZTo6ZXJyb3I6OkxwbUVycm9yOjpCYWNrZW5kIHsKICAgICAgICAgICAgbXNnOiAi5pyq5qOA5rWL5Yiw5Y+v55So55qE5YyF566h55CG5Zmo5ZCO56uv44CCIi50b19zdHJpbmcoKSwKICAgICAgICAgICAgaGludDogIuacrOeJiOacrOaUr+aMgSB6eXBwZXIgKG9wZW5TVVNFIOezuykg5LiOIHBhY21hbiAoQXJjaCDns7sp77yb6K+356Gu6K6k5ZCO56uv5bey5a6J6KOF44CCIgogICAgICAgICAgICAgICAgLnRvX3N0cmluZygpLAogICAgICAgIH0pLAogICAgICAgIF8gPT4gRXJyKGNyYXRlOjplcnJvcjo6dXNhZ2UoCiAgICAgICAgICAgIGZvcm1hdCEoCiAgICAgICAgICAgICAgICAi5qOA5rWL5Yiw5aSa5Liq5ZCO56uvOiB7fSIsCiAgICAgICAgICAgICAgICBmb3VuZAogICAgICAgICAgICAgICAgICAgIC5pdGVyKCkKICAgICAgICAgICAgICAgICAgICAubWFwKHxifCBiLm5hbWUoKSkKICAgICAgICAgICAgICAgICAgICAuY29sbGVjdDo6PFZlYzxfPj4oKQogICAgICAgICAgICAgICAgICAgIC5qb2luKCIsICIpCiAgICAgICAgICAgICksCiAgICAgICAgICAgICLor7fnlKggLS1iYWNrZW5kIDxuYW1lPiDmmI7noa7mjIflrprvvIzmiJborr7nva4gTFBNX0JBQ0tFTkQg546v5aKD5Y+Y6YeP44CCIiwKICAgICAgICApKSwKICAgIH0KfQo=
+//! 运行时上下文：主程序解析后通过环境变量交给功能模块（§7.2 exec 交接）
+
+use crate::config::Config;
+use crate::detect::{BackendKind, Model, SystemProfile};
+use crate::out::ColorMode;
+use std::path::PathBuf;
+
+/// 环境变量名（模块协议的一部分）
+pub mod env {
+    /// 已裁决的后端
+    pub const BACKEND: &str = "LPM_BACKEND";
+    /// 系统模型（fixed / rolling / dynamic）
+    pub const MODEL: &str = "LPM_MODEL";
+    /// 发行版 ID
+    pub const DISTRO_ID: &str = "LPM_DISTRO_ID";
+    /// 发行版可读名
+    pub const OS_PRETTY_NAME: &str = "LPM_OS_PRETTY_NAME";
+    /// 系统变体（standard / transactional）
+    pub const SYSTEM_VARIANT: &str = "LPM_SYSTEM_VARIANT";
+    /// dry-run 开关
+    pub const DRY_RUN: &str = "LPM_DRY_RUN";
+    /// --yes 开关（只跳过 lpm 自身确认）
+    pub const YES: &str = "LPM_YES";
+    /// verbose 开关
+    pub const VERBOSE: &str = "LPM_VERBOSE";
+    /// 颜色模式
+    pub const COLOR: &str = "LPM_COLOR";
+    /// 配置文件路径
+    pub const CONFIG: &str = "LPM_CONFIG";
+    /// 模块目录
+    pub const LIB_DIR: &str = "LPM_LIB_DIR";
+}
+
+/// lpm 运行时上下文
+#[derive(Debug, Clone)]
+pub struct Ctx {
+    /// 当前后端
+    pub backend: BackendKind,
+    /// 系统画像
+    pub profile: SystemProfile,
+    /// `--dry-run`
+    pub dry_run: bool,
+    /// `--yes`（只跳过 lpm 自身确认）
+    pub yes: bool,
+    /// `--verbose`
+    pub verbose: bool,
+    /// 颜色模式
+    pub color: ColorMode,
+    /// 已加载的配置（可能为空：非 root 且尚未初始化）
+    pub config: Option<Config>,
+    /// 配置文件路径
+    pub config_path: PathBuf,
+    /// 模块目录
+    pub lib_dir: PathBuf,
+}
+
+impl Ctx {
+    /// 系统模型
+    ///
+    /// 优先级：配置里的 `model`（§6.2 允许手动覆盖）→ 探测结果。
+    pub fn model(&self) -> Model {
+        self.config
+            .as_ref()
+            .and_then(|c| c.config.model)
+            .unwrap_or(self.profile.model)
+    }
+
+    /// 是否 root
+    pub fn is_root(&self) -> bool {
+        unsafe { libc::geteuid() == 0 }
+    }
+
+    /// 从环境变量装配上下文（模块侧入口）
+    ///
+    /// 主程序会通过环境变量把已裁决的后端与旗标传下来；
+    /// 模块被单独直接调用时（开发调试），退化为就地探测。
+    pub fn from_env() -> crate::error::Result<Ctx> {
+        let backend = match std::env::var(env::BACKEND) {
+            Ok(v) => BackendKind::from_name(&v).ok_or_else(|| {
+                crate::error::usage(
+                    format!("未知后端: {v}"),
+                    "本版本支持的后端: zypper (openSUSE 系) / pacman (Arch 系)",
+                )
+            })?,
+            Err(_) => resolve_backend_standalone()?,
+        };
+
+        let mut profile = crate::detect::detect_profile();
+        if let Ok(id) = std::env::var(env::DISTRO_ID) {
+            if !id.is_empty() {
+                profile.distro_id = id;
+            }
+        }
+        if let Ok(name) = std::env::var(env::OS_PRETTY_NAME) {
+            if !name.is_empty() {
+                profile.pretty_name = name;
+            }
+        }
+        if let Ok(m) = std::env::var(env::MODEL) {
+            profile.model = match m.as_str() {
+                "rolling" => Model::Rolling,
+                "dynamic" => Model::Dynamic,
+                _ => Model::Fixed,
+            };
+        }
+        if let Ok(v) = std::env::var(env::SYSTEM_VARIANT) {
+            profile.system_variant = match v.as_str() {
+                "transactional" => crate::detect::SystemVariant::Transactional,
+                _ => crate::detect::SystemVariant::Standard,
+            };
+        }
+
+        let verbose = env_flag(env::VERBOSE);
+        let color = std::env::var(env::COLOR)
+            .ok()
+            .and_then(|v| ColorMode::parse(&v))
+            .unwrap_or(ColorMode::Auto);
+        crate::out::set_verbose(verbose);
+        crate::out::set_color_mode(color);
+
+        let config_path = crate::config_path();
+        let config = crate::config::load(&config_path).ok().flatten();
+
+        Ok(Ctx {
+            backend,
+            profile,
+            dry_run: env_flag(env::DRY_RUN),
+            yes: env_flag(env::YES),
+            verbose,
+            color,
+            config,
+            config_path,
+            lib_dir: crate::lib_dir(),
+        })
+    }
+
+    /// 导出给子进程的环境变量（主程序 → 模块）
+    pub fn to_env(&self) -> Vec<(String, String)> {
+        vec![
+            (env::BACKEND.into(), self.backend.name().to_string()),
+            (env::MODEL.into(), self.model().name().to_string()),
+            (env::DISTRO_ID.into(), self.profile.distro_id.clone()),
+            (env::OS_PRETTY_NAME.into(), self.profile.pretty_name.clone()),
+            (
+                env::SYSTEM_VARIANT.into(),
+                self.profile.system_variant.name().to_string(),
+            ),
+            (env::DRY_RUN.into(), bool_str(self.dry_run)),
+            (env::YES.into(), bool_str(self.yes)),
+            (env::VERBOSE.into(), bool_str(self.verbose)),
+            (env::COLOR.into(), self.color.name().to_string()),
+            (
+                env::CONFIG.into(),
+                self.config_path.to_string_lossy().to_string(),
+            ),
+            (
+                env::LIB_DIR.into(),
+                self.lib_dir.to_string_lossy().to_string(),
+            ),
+        ]
+    }
+}
+
+#[cfg(test)]
+impl Ctx {
+    /// 单元测试用上下文
+    pub fn for_test(backend: BackendKind, model: Model) -> Ctx {
+        Ctx {
+            backend,
+            profile: SystemProfile {
+                distro_id: "test".to_string(),
+                pretty_name: "Test OS".to_string(),
+                native_backend: Some(backend),
+                os_release_backend: Some(backend),
+                model,
+                system_variant: crate::detect::SystemVariant::Standard,
+                version_id: String::new(),
+            },
+            dry_run: false,
+            // 默认不带 --yes：后端命令里不应凭空出现非交互旗标
+            yes: false,
+            verbose: false,
+            color: ColorMode::Never,
+            config: None,
+            config_path: std::path::PathBuf::from("/nonexistent/config.toml"),
+            lib_dir: std::path::PathBuf::from("/nonexistent/lib"),
+        }
+    }
+
+    /// 打开 dry-run 的测试上下文
+    pub fn for_test_dry_run(backend: BackendKind, model: Model) -> Ctx {
+        let mut c = Ctx::for_test(backend, model);
+        c.dry_run = true;
+        c
+    }
+}
+
+fn env_flag(key: &str) -> bool {
+    matches!(
+        std::env::var(key).as_deref(),
+        Ok("1") | Ok("true") | Ok("yes")
+    )
+}
+
+fn bool_str(v: bool) -> String {
+    if v {
+        "1".to_string()
+    } else {
+        "0".to_string()
+    }
+}
+
+/// 模块被单独调用时的后端兜底：配置记忆 → os-release 映射 → 探测
+fn resolve_backend_standalone() -> crate::error::Result<BackendKind> {
+    let cfg = crate::config::load(&crate::config_path()).ok().flatten();
+    if let Some(name) = cfg.as_ref().and_then(|c| c.config.pac_man.as_deref()) {
+        if let Some(b) = BackendKind::from_name(name) {
+            return Ok(b);
+        }
+    }
+    // 配置只记了发行版 → 按发行版家族推后端
+    if let Some(os) = cfg
+        .as_ref()
+        .map(|c| c.config.os.as_str())
+        .filter(|s| !s.is_empty())
+    {
+        if let Some(b) = crate::detect::backend_for_distro_id(os) {
+            if crate::detect::backend_available(b) {
+                return Ok(b);
+            }
+        }
+    }
+    // §7.1：os-release 映射优先于 `command -v` 探测
+    let profile = crate::detect::detect_profile();
+    if let Some(b) = profile.os_release_backend {
+        if crate::detect::backend_available(b) {
+            return Ok(b);
+        }
+    }
+    let found = crate::detect::detect_backends();
+    match found.len() {
+        1 => Ok(found[0]),
+        0 => Err(crate::error::LpmError::Backend {
+            msg: "未检测到可用的包管理器后端。".to_string(),
+            hint: "本版本支持 zypper (openSUSE 系) 与 pacman (Arch 系)；请确认后端已安装。"
+                .to_string(),
+        }),
+        _ => Err(crate::error::usage(
+            format!(
+                "检测到多个后端: {}",
+                found
+                    .iter()
+                    .map(|b| b.name())
+                    .collect::<Vec<_>>()
+                    .join(", ")
+            ),
+            "请用 --backend <name> 明确指定，或设置 LPM_BACKEND 环境变量。",
+        )),
+    }
+}

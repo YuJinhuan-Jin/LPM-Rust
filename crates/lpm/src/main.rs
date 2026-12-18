@@ -1,1 +1,3 @@
-Zm4gbWFpbigpIHsKICAgIGxwbV9yczo6bWFpbl9lbnRyeSgpOwp9Cg==
+fn main() {
+    lpm_rs::main_entry();
+}

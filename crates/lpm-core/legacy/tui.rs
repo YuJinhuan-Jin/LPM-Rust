@@ -1,1 +1,578 @@
-Ly8hIMKnNy4yIOWGhee9ruS/neW6lSBUVUkKLy8hCi8vISDkuLvnur/mm77lhoXnva4gVFVJ77yb546w5bey5LuO5Li757q/5Yml56a777yMMS54IOi1t+eUsSBleHRyYS10dWkg5omp5bGV5o+Q5L6b44CCCi8vISDmnKzmlofku7bmmK/liaXnprvliY3nmoTlupXnqL/vvIjkuI3lj4LkuI7nvJbor5HvvInjgIIKLy8hCi8vISDluIPlsYDlj4LnhacgU2hlbGwg54mIIFRVSe+8iGBscG0vdHVpLnNoYO+8ie+8mgovLyEgYGBgdGV4dAovLyEgPEFTQ0lJIGJhbm5lcj4KLy8hCi8vISBscG0gMjYuMSDigJTigJQgTGludXggUGFja2FnZXMgTWFuYWdlcgovLyEg5ZCO56uvOiB6eXBwZXIgICDns7vnu586IG9wZW5TVVNFIFR1bWJsZXdlZWQgICDmqKHlnos6IHJvbGxpbmcKLy8hCi8vISAgIDEuIOWuieijhei9r+S7tuWMhSAgICAgICAgICAgICAgKGxwbSBpbnN0YWxsKQovLyEgICAuLi4KLy8hICAgcS4g6YCA5Ye6Ci8vIQovLyEg6K+36YCJ5oup5pON5L2cICgxLTkvcSk6Ci8vISBgYGAKLy8hCi8vISDkuqTkupLnuqblrprvvIjmnKzmrKHmlLnniYjvvInvvJoKLy8hIC0gKirmiYDmnInovpPlhaXpg73lnKjlpIfnlKjlsY/luZXlhoXlrozmiJAqKu+8mumAieWujOiPnOWNlemhueWwseWcsOW8ueWHuui+k+WFpeahhgovLyEgICDvvIhg6K+36L6T5YWl6L2v5Lu25YyF5ZCN56ew77yaYO+8ie+8jOS4jeWGjeOAjOmAgOWHuiBUVUkg4oaSIOaZrumAmuWxj+W5lei+k+WFpSDihpIg5YaN5Zue5YiwIFRVSeOAje+8mwovLyEgLSAqKuaJgOacieaJp+ihjOmDveeVmeWcqOWkh+eUqOWxj+W5leWGhSoq77ya5ZCO56uv6L6T5Ye655u05o6l6JC95ZyoIFRVSSDph4zvvIjlm7rlrprniYjmnKzmm7TmlrAgLwovLyEgICDmu5rliqjmm7TmlrAgLyDliLfmlrDova/ku7bljIXlkIzmoLflpoLmraTvvInvvIzmiafooYzlrozlho3lm57oj5zljZXvvJsKLy8hIC0g6L6T5YWl6YCQ5a2X6IqC6K+777yaUnVzdCDnmoQgYFN0ZGluYCDlhoXpg6jnvJPlhrLkvJrmiornlKjmiLfjgIzmj5DliY3mlbLlpb3jgI3nmoTkuIvkuIDooYwKLy8hICAg5oiq55WZ5Zyo54i26L+b56iL77yM5a+86Ie06ZqP5ZCO6K+7IHN0ZGluIOeahOWtkOaooeWdl+awuOi/nOetieS4jeWIsOi+k+WFpeOAggovLyEKLy8hIOinhOiMg+iQveeCue+8mgovLyEgLSDCpzIuNe+8mumdniByb290IOWQr+WKqOaXtuemgeeUqOmcgCByb290IOeahOWKn+iDve+8jOW5tuaPkOS+m+aPkOadg+WFpeWPowovLyEgLSDCpzgg6KeE6IyDIDEw77yaYmFubmVyIOWuveW6puS4jeWkn+aXtumZjee6p+e6r+aWh+acrO+8iEFTQ0lJIOeUuyAxMjIg5YiX77yM56qE57uI56uv5b+F6aG76ZmN57qn77yJCi8vISAtIMKnOCDop4TojIMgMTHvvJrmr4/ova7ph43nu5jmuIXlsY/vvJvplb/ovpPlh7rotbDliIbpobXlmagKLy8hIC0gwqc1LjIgLyDCpzEwLjEgIzbvvJpUVUkg5YaF5omn6KGM5Yqo5L2c5LiA5b6L6ZmN57qn55u0IGV4ZWPvvIzkuI3otbAgZXhwZWN0IFBUWSDmoaUKLy8hIC0g6ZmE5b2VIEEgIzIvIzPvvJpyZWFkIOW4piBFT0Yg5L+d5oqk77yM5Lu75L2V6YCA5Ye66Lev5b6E6YO95oGi5aSN57uI56uvCgp1c2UgY3JhdGU6OmN0eDo6Q3R4Owp1c2UgY3JhdGU6Om91dDsKdXNlIGNyYXRlOjp0ZXJtOjp7c2VsZiwgVGVybWluYWxHdWFyZH07CnVzZSBzdGQ6OmlvOjpXcml0ZTsKCi8vLyBBU0NJSSBiYW5uZXLvvIgxMjIg5YiX5a6977yJCmNvbnN0IEJBTk5FUjogWyZzdHI7IDZdID0gWwogICAgIuKWiOKWiOKWiOKWiOKWiOKWiOKVlyAg4paI4paI4paI4paI4paI4pWXICDilojilojilojilojilojilojilZfilojilojilZcgIOKWiOKWiOKVlyDilojilojilojilojilojilZcgIOKWiOKWiOKWiOKWiOKWiOKWiOKVlyDilojilojilojilojilojilojilojilZcgICAg4paI4paI4paI4pWXICAg4paI4paI4paI4pWXIOKWiOKWiOKWiOKWiOKWiOKVlyDilojilojilojilZcgICDilojilojilZcg4paI4paI4paI4paI4paI4pWXICDilojilojilojilojilojilojilZcg4paI4paI4paI4paI4paI4paI4paI4pWX4paI4paI4paI4paI4paI4paI4pWXIiwKICAgICLilojilojilZTilZDilZDilojilojilZfilojilojilZTilZDilZDilojilojilZfilojilojilZTilZDilZDilZDilZDilZ3ilojilojilZEg4paI4paI4pWU4pWd4paI4paI4pWU4pWQ4pWQ4paI4paI4pWX4paI4paI4pWU4pWQ4pWQ4pWQ4pWQ4pWdIOKWiOKWiOKVlOKVkOKVkOKVkOKVkOKVnSAgICDilojilojilojilojilZcg4paI4paI4paI4paI4pWR4paI4paI4pWU4pWQ4pWQ4paI4paI4pWX4paI4paI4paI4paI4pWXICDilojilojilZHilojilojilZTilZDilZDilojilojilZfilojilojilZTilZDilZDilZDilZDilZ0g4paI4paI4pWU4pWQ4pWQ4pWQ4pWQ4pWd4paI4paI4pWU4pWQ4pWQ4paI4paI4pWXIiwKICAgICLilojilojilojilojilojilojilZTilZ3ilojilojilojilojilojilojilojilZHilojilojilZEgICAgIOKWiOKWiOKWiOKWiOKWiOKVlOKVnSDilojilojilojilojilojilojilojilZHilojilojilZEgIOKWiOKWiOKWiOKVl+KWiOKWiOKWiOKWiOKWiOKVlyAgICAgIOKWiOKWiOKVlOKWiOKWiOKWiOKWiOKVlOKWiOKWiOKVkeKWiOKWiOKWiOKWiOKWiOKWiOKWiOKVkeKWiOKWiOKVlOKWiOKWiOKVlyDilojilojilZHilojilojilojilojilojilojilojilZHilojilojilZEgIOKWiOKWiOKWiOKVl+KWiOKWiOKWiOKWiOKWiOKVlyAg4paI4paI4paI4paI4paI4paI4pWU4pWdIiwKICAgICLilojilojilZTilZDilZDilZDilZ0g4paI4paI4pWU4pWQ4pWQ4paI4paI4pWR4paI4paI4pWRICAgICDilojilojilZTilZDilojilojilZcg4paI4paI4pWU4pWQ4pWQ4paI4paI4pWR4paI4paI4pWRICAg4paI4paI4pWR4paI4paI4pWU4pWQ4pWQ4pWdICAgICAg4paI4paI4pWR4pWa4paI4paI4pWU4pWd4paI4paI4pWR4paI4paI4pWU4pWQ4pWQ4paI4paI4pWR4paI4paI4pWR4pWa4paI4paI4pWX4paI4paI4pWR4paI4paI4pWU4pWQ4pWQ4paI4paI4pWR4paI4paI4pWRICAg4paI4paI4pWR4paI4paI4pWU4pWQ4pWQ4pWdICDilojilojilZTilZDilZDilojilojilZciLAogICAgIuKWiOKWiOKVkSAgICAg4paI4paI4pWRICDilojilojilZHilZrilojilojilojilojilojilojilZfilojilojilZEgIOKWiOKWiOKVl+KWiOKWiOKVkSAg4paI4paI4pWR4pWa4paI4paI4paI4paI4paI4paI4pWU4pWd4paI4paI4paI4paI4paI4paI4paI4pWXICAgIOKWiOKWiOKVkSDilZrilZDilZ0g4paI4paI4pWR4paI4paI4pWRICDilojilojilZHilojilojilZEg4pWa4paI4paI4paI4paI4pWR4paI4paI4pWRICDilojilojilZHilZrilojilojilojilojilojilojilZTilZ3ilojilojilojilojilojilojilojilZfilojilojilZEgIOKWiOKWiOKVkSIsCiAgICAi4pWa4pWQ4pWdICAgICDilZrilZDilZ0gIOKVmuKVkOKVnSDilZrilZDilZDilZDilZDilZDilZ3ilZrilZDilZ0gIOKVmuKVkOKVneKVmuKVkOKVnSAg4pWa4pWQ4pWdIOKVmuKVkOKVkOKVkOKVkOKVkOKVnSDilZrilZDilZDilZDilZDilZDilZDilZ0gICAg4pWa4pWQ4pWdICAgICDilZrilZDilZ3ilZrilZDilZ0gIOKVmuKVkOKVneKVmuKVkOKVnSAg4pWa4pWQ4pWQ4pWQ4pWd4pWa4pWQ4pWdICDilZrilZDilZ0g4pWa4pWQ4pWQ4pWQ4pWQ4pWQ4pWdIOKVmuKVkOKVkOKVkOKVkOKVkOKVkOKVneKVmuKVkOKVnSAg4pWa4pWQ4pWdIiwKXTsKCi8vLyBiYW5uZXIg5pyA5bCP5Y+v55So5a695bqm77yIQVNDSUkg55S7IDEyMiDliJcgKyDnvKnov5vkvZnph4/vvIkKY29uc3QgQkFOTkVSX01JTl9DT0xTOiB1MTYgPSAxMjQ7Ci8vLyDljZXooYzkv6Hmga/ljLrnmoTmnIDlsI/lrr3luqYKY29uc3QgV0lERV9NSU5fQ09MUzogdTE2ID0gNjA7CgovLy8g6I+c5Y2V6aG5CnN0cnVjdCBJdGVtIHsKICAgIC8vLyDmmL7npLrmlofmnKwKICAgIGxhYmVsOiAmJ3N0YXRpYyBzdHIsCiAgICAvLy8g5a+55bqU55qEIENMSSDnrYnku7flkb3ku6TvvIjlrr3nu4jnq6/ml7bmi6zlj7fph4zmmL7npLrvvIkKICAgIGhpbnQ6ICYnc3RhdGljIHN0ciwKICAgIC8vLyDlr7nlupTlkb3ku6TvvIhOb25lID0g5o+Q5p2D5YWl5Y+j77yJCiAgICBjb21tYW5kOiBPcHRpb248JidzdGF0aWMgc3RyPiwKICAgIC8vLyDmmK/lkKbpnIDopoEgcm9vdAogICAgbmVlZHNfcm9vdDogYm9vbCwKICAgIC8vLyDmmK/lkKbkuLrmj5DmnYPlhaXlj6MKICAgIGVsZXZhdGU6IGJvb2wsCiAgICAvLy8gVFVJIOWGhei+k+WFpeahhueahOaPkOekuuaWh+ahiO+8iE5vbmUgPSDor6XpobnkuI3pnIDopoHovpPlhaXvvIkKICAgIHByb21wdDogT3B0aW9uPCYnc3RhdGljIHN0cj4sCiAgICAvLy8g6L6T5YWl5piv5ZCm5oyJ56m655m95ouG5oiQ5aSa5Liq5Y+C5pWw77yI5YyF5ZCNIC8g6YCP5Lyg5Y+C5pWw77yJCiAgICBtdWx0aTogYm9vbCwKfQoKY29uc3QgSVRFTVM6IFtJdGVtOyA5XSA9IFsKICAgIEl0ZW0gewogICAgICAgIGxhYmVsOiAi5a6J6KOF6L2v5Lu25YyFIiwKICAgICAgICBoaW50OiAibHBtIGluc3RhbGwiLAogICAgICAgIGNvbW1hbmQ6IFNvbWUoImluc3RhbGwiKSwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIGVsZXZhdGU6IGZhbHNlLAogICAgICAgIHByb21wdDogU29tZSgi6K+36L6T5YWl6L2v5Lu25YyF5ZCN56ew77yI56m65qC85YiG6ZqU5aSa5YyF77yJ77yaIiksCiAgICAgICAgbXVsdGk6IHRydWUsCiAgICB9LAogICAgSXRlbSB7CiAgICAgICAgbGFiZWw6ICLljbjovb3ova/ku7bljIUiLAogICAgICAgIGhpbnQ6ICJscG0gcmVtb3ZlIiwKICAgICAgICBjb21tYW5kOiBTb21lKCJyZW1vdmUiKSwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIGVsZXZhdGU6IGZhbHNlLAogICAgICAgIHByb21wdDogU29tZSgi6K+36L6T5YWl6L2v5Lu25YyF5ZCN56ew77yI56m65qC85YiG6ZqU5aSa5YyF77yJ77yaIiksCiAgICAgICAgbXVsdGk6IHRydWUsCiAgICB9LAogICAgSXRlbSB7CiAgICAgICAgbGFiZWw6ICLmkJzntKLova/ku7bljIUiLAogICAgICAgIGhpbnQ6ICJscG0gc2VhcmNoIiwKICAgICAgICBjb21tYW5kOiBTb21lKCJzZWFyY2giKSwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIGVsZXZhdGU6IGZhbHNlLAogICAgICAgIHByb21wdDogU29tZSgi6K+36L6T5YWl5pCc57Si5YWz6ZSu5a2X77yaIiksCiAgICAgICAgbXVsdGk6IGZhbHNlLAogICAgfSwKICAgIEl0ZW0gewogICAgICAgIGxhYmVsOiAi5p+l6K+i6L2v5Lu25YyF6K+m5oOFIiwKICAgICAgICBoaW50OiAibHBtIGluZm8iLAogICAgICAgIGNvbW1hbmQ6IFNvbWUoImluZm8iKSwKICAgICAgICBuZWVkc19yb290OiBmYWxzZSwKICAgICAgICBlbGV2YXRlOiBmYWxzZSwKICAgICAgICBwcm9tcHQ6IFNvbWUoIuivt+i+k+WFpei9r+S7tuWMheWQjeensO+8miIpLAogICAgICAgIG11bHRpOiBmYWxzZSwKICAgIH0sCiAgICBJdGVtIHsKICAgICAgICBsYWJlbDogIuWbuuWumueJiOacrOabtOaWsCIsCiAgICAgICAgaGludDogImxwbSB1cGRhdGUtc3lzdGVtIiwKICAgICAgICBjb21tYW5kOiBTb21lKCJ1cGRhdGUtc3lzdGVtIiksCiAgICAgICAgbmVlZHNfcm9vdDogdHJ1ZSwKICAgICAgICBlbGV2YXRlOiBmYWxzZSwKICAgICAgICBwcm9tcHQ6IE5vbmUsCiAgICAgICAgbXVsdGk6IGZhbHNlLAogICAgfSwKICAgIEl0ZW0gewogICAgICAgIGxhYmVsOiAi5rua5Yqo5pu05pawIiwKICAgICAgICBoaW50OiAibHBtIHJvbGxpbmciLAogICAgICAgIGNvbW1hbmQ6IFNvbWUoInJvbGxpbmciKSwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIGVsZXZhdGU6IGZhbHNlLAogICAgICAgIHByb21wdDogTm9uZSwKICAgICAgICBtdWx0aTogZmFsc2UsCiAgICB9LAogICAgSXRlbSB7CiAgICAgICAgbGFiZWw6ICLliLfmlrDku5PlupPlhYPmlbDmja4iLAogICAgICAgIGhpbnQ6ICJscG0gcmVmcmVzaCIsCiAgICAgICAgY29tbWFuZDogU29tZSgicmVmcmVzaCIpLAogICAgICAgIG5lZWRzX3Jvb3Q6IHRydWUsCiAgICAgICAgZWxldmF0ZTogZmFsc2UsCiAgICAgICAgcHJvbXB0OiBOb25lLAogICAgICAgIG11bHRpOiBmYWxzZSwKICAgIH0sCiAgICBJdGVtIHsKICAgICAgICBsYWJlbDogIuWOn+eUn+mAj+S8oCIsCiAgICAgICAgaGludDogImxwbSBuYXRpdmUiLAogICAgICAgIGNvbW1hbmQ6IFNvbWUoIm5hdGl2ZSIpLAogICAgICAgIG5lZWRzX3Jvb3Q6IHRydWUsCiAgICAgICAgZWxldmF0ZTogZmFsc2UsCiAgICAgICAgcHJvbXB0OiBTb21lKCLor7fovpPlhaXopoHpgI/kvKDnu5nlkI7nq6/nmoTljp/nlJ/lkb3ku6TvvIjkvovlpoIgcHPvvInvvJoiKSwKICAgICAgICBtdWx0aTogdHJ1ZSwKICAgIH0sCiAgICBJdGVtIHsKICAgICAgICBsYWJlbDogIuS7pSByb290IOmHjeaWsOi/kOihjCIsCiAgICAgICAgaGludDogInN1ZG8gbHBtIHR1aSIsCiAgICAgICAgY29tbWFuZDogTm9uZSwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIGVsZXZhdGU6IHRydWUsCiAgICAgICAgcHJvbXB0OiBOb25lLAogICAgICAgIG11bHRpOiBmYWxzZSwKICAgIH0sCl07CgovLy8gVFVJIOeahOS6p+WHugojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIFBhcnRpYWxFcSwgRXEpXQpwdWIgZW51bSBUdWlBY3Rpb24gewogICAgLy8vIOaJp+ihjOafkOS4quWRveS7pO+8iOWPguaVsOeUseeUqOaIt+WcqCBUVUkg5Lit6L6T5YWl77yJCiAgICBSdW4gewogICAgICAgIGNvbW1hbmQ6ICYnc3RhdGljIHN0ciwKICAgICAgICBhcmdzOiBWZWM8U3RyaW5nPiwKICAgIH0sCiAgICAvLy8g5o+Q5p2D6YeN5ZCvCiAgICBFbGV2YXRlLAogICAgLy8vIOmAgOWHugogICAgUXVpdCwKfQoKLy8vIOi/kOihjCBUVUkKLy8vCi8vLyBgcnVubmVyYCDotJ/otKPnnJ/mraPmiafooYzliqjkvZzvvIjkuLvnqIvluo/miormqKHlnZcgRUxGIOi3kei1t+adpe+8ie+8jOi/lOWbnui/m+eoi+mAgOWHuueggeOAggovLy8gVFVJIOWPqui0n+i0o+S6pOS6kuS4juWRiOeOsCDigJTigJQgwqc4LjIg55qE44CM6JaE5aOz6ZOB5b6L44CN44CCCnB1YiBmbiBydW48Rj4oY3R4OiAmQ3R4LCBtdXQgcnVubmVyOiBGKSAtPiBSZXN1bHQ8VHVpQWN0aW9uLCBjcmF0ZTo6ZXJyb3I6OkxwbUVycm9yPgp3aGVyZQogICAgRjogRm5NdXQoJidzdGF0aWMgc3RyLCAmW1N0cmluZ10pIC0+IGkzMiwKewogICAgbGV0IG11dCBndWFyZCA9IG1hdGNoIFRlcm1pbmFsR3VhcmQ6OmVudGVyKCkgewogICAgICAgIFNvbWUoZykgPT4gZywKICAgICAgICBOb25lID0+IHsKICAgICAgICAgICAgLy8g6Z2eIFRUWe+8muS8mOmbhemAgOWHuu+8jOS4jei/m+WFpeS6pOS6kuW+queOr++8iOmZhOW9lSBBICMy77ya5LiN6K645q275b6q546v77yJCiAgICAgICAgICAgIG91dDo6aGludCgi5qCH5YeG6L6T5YWl5LiN5piv57uI56uv77yMVFVJIOmcgOimgeS6pOS6kuW8j+e7iOerr+OAgiIpOwogICAgICAgICAgICBvdXQ6OmhpbnQoIuWPr+aUueeUqCBDTEk6IGxwbSAtLWhlbHAiKTsKICAgICAgICAgICAgcmV0dXJuIE9rKFR1aUFjdGlvbjo6UXVpdCk7CiAgICAgICAgfQogICAgfTsKCiAgICBsZXQgaXNfcm9vdCA9IGN0eC5pc19yb290KCk7CiAgICBsZXQgcmVzdWx0ID0gbWVudV9sb29wKGN0eCwgaXNfcm9vdCwgJm11dCBndWFyZCwgJm11dCBydW5uZXIpOwogICAgLy8g6YCA5Ye65YmN5YWI5oGi5aSN57uI56uv77yIY2xlYW51cCDlj6rlgZrmgaLlpI3vvIznu53kuI0gZXhpdCAw77yJCiAgICBndWFyZC5yZXN0b3JlKCk7CiAgICByZXN1bHQKfQoKZm4gbWVudV9sb29wPEY+KAogICAgY3R4OiAmQ3R4LAogICAgaXNfcm9vdDogYm9vbCwKICAgIGd1YXJkOiAmbXV0IFRlcm1pbmFsR3VhcmQsCiAgICBydW5uZXI6ICZtdXQgRiwKKSAtPiBSZXN1bHQ8VHVpQWN0aW9uLCBjcmF0ZTo6ZXJyb3I6OkxwbUVycm9yPgp3aGVyZQogICAgRjogRm5NdXQoJidzdGF0aWMgc3RyLCAmW1N0cmluZ10pIC0+IGkzMiwKewogICAgbG9vcCB7CiAgICAgICAgLy8gwqc4IOinhOiMgyAxMe+8muavj+i9rumHjee7mOa4heWxjwogICAgICAgIGd1YXJkLmFsdF9zY3JlZW4oKTsKICAgICAgICB0ZXJtOjpjbGVhcl9zY3JlZW4oKTsKICAgICAgICBkcmF3KGN0eCwgaXNfcm9vdCk7CgogICAgICAgIHByaW50ISgi6K+36YCJ5oup5pON5L2cICgxLXt9L3EpOiAiLCBJVEVNUy5sZW4oKSk7CiAgICAgICAgbGV0IF8gPSBzdGQ6OmlvOjpzdGRvdXQoKS5mbHVzaCgpOwoKICAgICAgICBsZXQgY2hvaWNlID0gbWF0Y2ggcmVhZF9saW5lKCk/IHsKICAgICAgICAgICAgU29tZShjKSA9PiBjLAogICAgICAgICAgICBOb25lID0+IHsKICAgICAgICAgICAgICAgIC8vIEVPRu+8muS8mOmbhemAgOWHuu+8iOmZhOW9lSBBICMy77yJCiAgICAgICAgICAgICAgICBwcmludGxuISgpOwogICAgICAgICAgICAgICAgb3V0OjppbmZvKCLovpPlhaXnu5PmnZ/vvIzpgIDlh7ogVFVJ44CCIik7CiAgICAgICAgICAgICAgICByZXR1cm4gT2soVHVpQWN0aW9uOjpRdWl0KTsKICAgICAgICAgICAgfQogICAgICAgIH07CgogICAgICAgIGxldCB0cmltbWVkID0gY2hvaWNlLnRyaW0oKTsKICAgICAgICBpZiB0cmltbWVkLmlzX2VtcHR5KCkgewogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgaWYgdHJpbW1lZC5lcV9pZ25vcmVfYXNjaWlfY2FzZSgicSIpIHsKICAgICAgICAgICAgb3V0OjppbmZvKCJFeGl0IFRVSS4gQnllISIpOwogICAgICAgICAgICByZXR1cm4gT2soVHVpQWN0aW9uOjpRdWl0KTsKICAgICAgICB9CiAgICAgICAgbGV0IGlkeDogdXNpemUgPSBtYXRjaCB0cmltbWVkLnBhcnNlKCkgewogICAgICAgICAgICBPayhuKSA9PiBuLAogICAgICAgICAgICBFcnIoXykgPT4gewogICAgICAgICAgICAgICAgb3V0OjplcnJvcigi5peg5pWI6L6T5YWl77yM6K+36YeN5paw6YCJ5oup44CCIik7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgIH07CiAgICAgICAgaWYgaWR4ID09IDAgfHwgaWR4ID4gSVRFTVMubGVuKCkgewogICAgICAgICAgICBvdXQ6OmVycm9yKCLml6DmlYjovpPlhaXvvIzor7fph43mlrDpgInmi6njgIIiKTsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQoKICAgICAgICBsZXQgaXRlbSA9ICZJVEVNU1tpZHggLSAxXTsKICAgICAgICBpZiBpdGVtLmVsZXZhdGUgewogICAgICAgICAgICByZXR1cm4gT2soVHVpQWN0aW9uOjpFbGV2YXRlKTsKICAgICAgICB9CiAgICAgICAgbGV0IFNvbWUoY29tbWFuZCkgPSBpdGVtLmNvbW1hbmQgZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBPayhUdWlBY3Rpb246OlF1aXQpOwogICAgICAgIH07CiAgICAgICAgaWYgaXRlbS5uZWVkc19yb290ICYmICFpc19yb290IHsKICAgICAgICAgICAgLy8gwqcyLjXvvJrpnZ4gcm9vdCDnpoHnlKjpnIAgcm9vdCDnmoTlip/og70KICAgICAgICAgICAgb3V0OjpoaW50KCLor6Xmk43kvZzpnIDopoHnrqHnkIblkZjmnYPpmZDvvIzor7flhYjku6Ugcm9vdCDph43mlrDov5DooYwgbHBtIHR1aeOAgiIpOwogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CgogICAgICAgIC8vIOmcgOimgei+k+WFpeeahOWKqOS9nO+8muWwseWcqOWkh+eUqOWxj+W5lemHjOW8uei+k+WFpeahhu+8iOS4jeWGjemAgOWHuiBUVUnvvIkKICAgICAgICBsZXQgYXJncyA9IG1hdGNoIGNvbGxlY3RfYXJncyhpdGVtKSB7CiAgICAgICAgICAgIFNvbWUoYSkgPT4gYSwKICAgICAgICAgICAgTm9uZSA9PiB7CiAgICAgICAgICAgICAgICBvdXQ6OmluZm8oIuW3suWPlua2iOOAgiIpOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICB9OwoKICAgICAgICAvLyDmiafooYzvvJrnlZnlnKjlpIfnlKjlsY/luZXlhoXvvIzlkI7nq6/ovpPlh7rnm7TmjqXokL3lnKggVFVJIOmHjAogICAgICAgIHRlcm06OmNsZWFyX3NjcmVlbigpOwogICAgICAgIGRyYXdfcnVuX2hlYWRlcihjb21tYW5kLCAmYXJncyk7CiAgICAgICAgbGV0IHJjID0gcnVubmVyKGNvbW1hbmQsICZhcmdzKTsKICAgICAgICBkcmF3X3J1bl9mb290ZXIocmMpOwoKICAgICAgICAvLyDmjInlm57ovabnu6fnu63vvIjku43lnKjlpIfnlKjlsY/luZXlhoXvvIkKICAgICAgICBwcmludGxuISgpOwogICAgICAgIHByaW50ISgi5oyJ5Zue6L2m57un57utLi4uIik7CiAgICAgICAgbGV0IF8gPSBzdGQ6OmlvOjpzdGRvdXQoKS5mbHVzaCgpOwogICAgICAgIGlmIHJlYWRfbGluZSgpPy5pc19ub25lKCkgewogICAgICAgICAgICBvdXQ6OmluZm8oIui+k+WFpee7k+adn++8jOmAgOWHuiBUVUnjgIIiKTsKICAgICAgICAgICAgcmV0dXJuIE9rKFR1aUFjdGlvbjo6UXVpdCk7CiAgICAgICAgfQogICAgfQp9CgovLy8g57uY5Yi255WM6Z2iCmZuIGRyYXcoY3R4OiAmQ3R4LCBpc19yb290OiBib29sKSB7CiAgICBsZXQgY29scyA9IHRlcm06OnRlcm1fY29scygpOwoKICAgIC8vIGJhbm5lcu+8muWuveW6puS4jeWkn+WwsemZjee6p+e6r+aWh+acrO+8iMKnOCDop4TojIMgMTDvvIkKICAgIGlmIGNvbHMgPj0gQkFOTkVSX01JTl9DT0xTIHsKICAgICAgICBmb3IgbCBpbiBCQU5ORVIgewogICAgICAgICAgICBvdXQ6OnJhdyhsKTsKICAgICAgICB9CiAgICAgICAgb3V0OjpyYXcoIiIpOwogICAgfQoKICAgIGlmIGNvbHMgPj0gV0lERV9NSU5fQ09MUyB7CiAgICAgICAgb3V0OjpyYXcoZm9ybWF0ISgKICAgICAgICAgICAgImxwbSB7fSDigJTigJQgTGludXggUGFja2FnZXMgTWFuYWdlciIsCiAgICAgICAgICAgIGNyYXRlOjp2ZXJzaW9uKCkKICAgICAgICApKTsKICAgICAgICBvdXQ6OnJhdyhmb3JtYXQhKAogICAgICAgICAgICAi5ZCO56uvOiB7fSAgIOezu+e7nzoge30gICDmqKHlnos6IHt9IiwKICAgICAgICAgICAgY3R4LmJhY2tlbmQsCiAgICAgICAgICAgIGN0eC5wcm9maWxlLmRpc3BsYXlfbmFtZSgpLAogICAgICAgICAgICBjdHgubW9kZWwoKS5uYW1lKCkKICAgICAgICApKTsKICAgIH0gZWxzZSB7CiAgICAgICAgLy8g56qE57uI56uv77ya5YiG6KGM6L6T5Ye677yM6YG/5YWN5oqY6KGM6ZSZ5L2NCiAgICAgICAgb3V0OjpyYXcoZm9ybWF0ISgibHBtIHt9IiwgY3JhdGU6OnZlcnNpb24oKSkpOwogICAgICAgIG91dDo6cmF3KCJMaW51eCBQYWNrYWdlcyBNYW5hZ2VyIik7CiAgICAgICAgb3V0OjpyYXcoZm9ybWF0ISgi5ZCO56uvOiB7fSIsIGN0eC5iYWNrZW5kKSk7CiAgICAgICAgb3V0OjpyYXcoZm9ybWF0ISgi57O757ufOiB7fSIsIGN0eC5wcm9maWxlLmRpc3BsYXlfbmFtZSgpKSk7CiAgICAgICAgb3V0OjpyYXcoZm9ybWF0ISgi5qih5Z6LOiB7fSIsIGN0eC5tb2RlbCgpLm5hbWUoKSkpOwogICAgfQogICAgaWYgIWlzX3Jvb3QgewogICAgICAgIG91dDo6cmF3KCLlvZPliY3pnZ4gcm9vdO+8mumcgCByb290IOeahOWKn+iDveW3suemgeeUqO+8jOWPr+eUqOOAjOS7pSByb290IOmHjeaWsOi/kOihjOOAjeaPkOadg+OAgiIpOwogICAgfQogICAgb3V0OjpyYXcoIiIpOwoKICAgIGxldCB3aWRlID0gY29scyA+PSBXSURFX01JTl9DT0xTOwogICAgaWYgd2lkZSB7CiAgICAgICAgLy8gQ0pLIOaYr+WPjOWuveWtl+espiDigJTigJQg5oyJ5pi+56S65a695bqm5a+56b2Q77yM5LiN6IO955So5a2X56ym5pWwCiAgICAgICAgbGV0IGxhYmVsX3cgPSBJVEVNUwogICAgICAgICAgICAuaXRlcigpCiAgICAgICAgICAgIC5tYXAofGl8IGRpc3BsYXlfd2lkdGgoaS5sYWJlbCkpCiAgICAgICAgICAgIC5tYXgoKQogICAgICAgICAgICAudW53cmFwX29yKDApCiAgICAgICAgICAgICsgMjsKICAgICAgICBmb3IgKGksIGl0ZW0pIGluIElURU1TLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgICAgIGxldCBkaXNhYmxlZCA9IGlmIGl0ZW0ubmVlZHNfcm9vdCAmJiAhaXNfcm9vdCAmJiAhaXRlbS5lbGV2YXRlIHsKICAgICAgICAgICAgICAgICIgICjpnIDopoEgcm9vdCkiCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAiIgogICAgICAgICAgICB9OwogICAgICAgICAgICBvdXQ6OnJhdyhmb3JtYXQhKAogICAgICAgICAgICAgICAgIiAgezo+Mn0uIHt9KHt9KXtkaXNhYmxlZH0iLAogICAgICAgICAgICAgICAgaSArIDEsCiAgICAgICAgICAgICAgICBwYWRfdG8oaXRlbS5sYWJlbCwgbGFiZWxfdyksCiAgICAgICAgICAgICAgICBpdGVtLmhpbnQKICAgICAgICAgICAgKSk7CiAgICAgICAgfQogICAgfSBlbHNlIHsKICAgICAgICBmb3IgKGksIGl0ZW0pIGluIElURU1TLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgICAgIGxldCBkaXNhYmxlZCA9IGlmIGl0ZW0ubmVlZHNfcm9vdCAmJiAhaXNfcm9vdCAmJiAhaXRlbS5lbGV2YXRlIHsKICAgICAgICAgICAgICAgICIgICjpnIDopoEgcm9vdCkiCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAiIgogICAgICAgICAgICB9OwogICAgICAgICAgICBvdXQ6OnJhdyhmb3JtYXQhKCIgIHs6PjJ9LiB7fXtkaXNhYmxlZH0iLCBpICsgMSwgaXRlbS5sYWJlbCkpOwogICAgICAgIH0KICAgIH0KICAgIG91dDo6cmF3KCIgICBxLiDpgIDlh7oiKTsKICAgIG91dDo6cmF3KCIiKTsKfQoKLy8vIOaJp+ihjOinhuWbvueahOagh+mimOagjwpmbiBkcmF3X3J1bl9oZWFkZXIoY29tbWFuZDogJnN0ciwgYXJnczogJltTdHJpbmddKSB7CiAgICBsZXQgbXV0IGxpbmUgPSBmb3JtYXQhKCLilrYg5q2j5Zyo5omn6KGMOiBscG0ge2NvbW1hbmR9Iik7CiAgICBpZiAhYXJncy5pc19lbXB0eSgpIHsKICAgICAgICBsaW5lLnB1c2goJyAnKTsKICAgICAgICBsaW5lLnB1c2hfc3RyKCZhcmdzLmpvaW4oIiAiKSk7CiAgICB9CiAgICBvdXQ6OnJhdyhsaW5lKTsKICAgIG91dDo6cmF3KHNlcGFyYXRvcigpKTsKfQoKLy8vIOaJp+ihjOinhuWbvueahOaUtuWwvuagjwpmbiBkcmF3X3J1bl9mb290ZXIocmM6IGkzMikgewogICAgb3V0OjpyYXcoc2VwYXJhdG9yKCkpOwogICAgbGV0IGxhYmVsID0gaWYgcmMgPT0gMCB7ICLmiJDlip8iIH0gZWxzZSB7ICLlpLHotKUiIH07CiAgICBvdXQ6OnJhdyhmb3JtYXQhKCLilqAg6YCA5Ye656CBOiB7cmN977yIe2xhYmVsfe+8iSIpKTsKfQoKLy8vIOWIhumalOe6v+WuveW6pu+8iOi3n+maj+e7iOerr+WuveW6pu+8iQpmbiBzZXBhcmF0b3IoKSAtPiBTdHJpbmcgewogICAgbGV0IHcgPSAodGVybTo6dGVybV9jb2xzKCkgYXMgdXNpemUpLmNsYW1wKDIwLCA3OCk7CiAgICAi4pSAIi5yZXBlYXQodykKfQoKLy8vIOaYvuekuuWuveW6pu+8iOS4nOS6muWuveWtl+espuaMiSAyIOWIl+eul++8iQpmbiBkaXNwbGF5X3dpZHRoKHM6ICZzdHIpIC0+IHVzaXplIHsKICAgIHMuY2hhcnMoKQogICAgICAgIC5tYXAofGN8IHsKICAgICAgICAgICAgbGV0IGNwID0gYyBhcyB1MzI7CiAgICAgICAgICAgIGlmICgweDExMDAuLj0weDExNUYpLmNvbnRhaW5zKCZjcCkgICAgICAvLyDosJrmloflrZfmr40KICAgICAgICAgICAgICAgIHx8ICgweDJFODAuLj0weDMwM0UpLmNvbnRhaW5zKCZjcCkgIC8vIENKSyDpg6jpppbkuI7moIfngrkKICAgICAgICAgICAgICAgIHx8ICgweDMwNDEuLj0weDMzRkYpLmNvbnRhaW5zKCZjcCkgIC8vIOWBh+WQjeOAgeWFvOWuueWtl+espgogICAgICAgICAgICAgICAgfHwgKDB4MzQwMC4uPTB4NERCRikuY29udGFpbnMoJmNwKSAgLy8gQ0pLIOaJqeWxlSBBCiAgICAgICAgICAgICAgICB8fCAoMHg0RTAwLi49MHg5RkZGKS5jb250YWlucygmY3ApICAvLyBDSksg57uf5LiA6KGo5oSP5paH5a2XCiAgICAgICAgICAgICAgICB8fCAoMHhGOTAwLi49MHhGQUZGKS5jb250YWlucygmY3ApICAvLyBDSksg5YW85a656KGo5oSP5paH5a2XCiAgICAgICAgICAgICAgICB8fCAoMHhGRjAwLi49MHhGRjYwKS5jb250YWlucygmY3ApICAvLyDlhajop5LlvaLlvI8KICAgICAgICAgICAgICAgIHx8ICgweEZGRTAuLj0weEZGRTYpLmNvbnRhaW5zKCZjcCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgMgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgMQogICAgICAgICAgICB9CiAgICAgICAgfSkKICAgICAgICAuc3VtKCkKfQoKLy8vIOWPs+S+p+ihpeepuuagvOWIsOaMh+WumuaYvuekuuWuveW6pgpmbiBwYWRfdG8oczogJnN0ciwgd2lkdGg6IHVzaXplKSAtPiBTdHJpbmcgewogICAgbGV0IHcgPSBkaXNwbGF5X3dpZHRoKHMpOwogICAgbGV0IG11dCBvdXQgPSBTdHJpbmc6OmZyb20ocyk7CiAgICBmb3IgXyBpbiB3Li53aWR0aCB7CiAgICAgICAgb3V0LnB1c2goJyAnKTsKICAgIH0KICAgIG91dAp9CgovLy8g6L6T5YWl5qGG55qE5YaF5a655a695bqmCmZuIGlucHV0X2JveF93aWR0aChjb2xzOiB1MTYpIC0+IHVzaXplIHsKICAgIChjb2xzIGFzIHVzaXplKS5zYXR1cmF0aW5nX3N1Yig2KS5jbGFtcCgyNCwgNjQpCn0KCi8vLyDlnKjlpIfnlKjlsY/luZXlhoXmlLbpm4blj4LmlbDvvIjlvLnovpPlhaXmoYbvvIkKLy8vCi8vLyDov5Tlm54gYE5vbmVgID0g55So5oi35Y+W5raI77yI56m66L6T5YWl77yJ44CCCmZuIGNvbGxlY3RfYXJncyhpdGVtOiAmSXRlbSkgLT4gT3B0aW9uPFZlYzxTdHJpbmc+PiB7CiAgICBsZXQgU29tZShwcm9tcHQpID0gaXRlbS5wcm9tcHQgZWxzZSB7CiAgICAgICAgLy8g5LiN6ZyA6KaB6L6T5YWl55qE5Yqo5L2c77yI5Zu65a6a54mI5pys5pu05pawIC8g5rua5Yqo5pu05pawIC8g5Yi35paw6L2v5Lu25YyF77yJCiAgICAgICAgcmV0dXJuIFNvbWUoVmVjOjpuZXcoKSk7CiAgICB9OwoKICAgIGxldCBpbm5lciA9IGlucHV0X2JveF93aWR0aCh0ZXJtOjp0ZXJtX2NvbHMoKSk7CiAgICBvdXQ6OnJhdyhmb3JtYXQhKCLila17feKVriIsICLilIAiLnJlcGVhdChpbm5lciArIDIpKSk7CiAgICBvdXQ6OnJhdyhmb3JtYXQhKCLilIIge3Byb21wdH0iKSk7CiAgICBsZXQgXyA9IHN0ZDo6aW86OnN0ZG91dCgpLmZsdXNoKCk7CgogICAgbGV0IGxpbmUgPSBtYXRjaCByZWFkX2xpbmUoKSB7CiAgICAgICAgT2soU29tZShsKSkgPT4gbCwKICAgICAgICBfID0+IHsKICAgICAgICAgICAgLy8gRU9G77ya5oqK5qGG6KGl6b2Q5YaN6YCA5Ye677yM5YWN5b6X55WM6Z2i57y65LiA5Z2XCiAgICAgICAgICAgIHByaW50bG4hKCk7CiAgICAgICAgICAgIG91dDo6cmF3KGZvcm1hdCEoIuKUgnt94pSCIiwgIiAiLnJlcGVhdChpbm5lcikpKTsKICAgICAgICAgICAgb3V0OjpyYXcoZm9ybWF0ISgi4pWwe33ila8iLCAi4pSAIi5yZXBlYXQoaW5uZXIgKyAyKSkpOwogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICB9OwoKICAgIC8vIOihpem9kOi+k+WFpeahhuWPs+i+ueeVjO+8iOeUqOaIt+i+k+WFpeeahOWGheWuueW3sue7j+eUsee7iOerr+WbnuaYvuWcqOaPkOekuuWQjumdou+8iQogICAgbGV0IHVzZWQgPSBkaXNwbGF5X3dpZHRoKCZmb3JtYXQhKCJ7cHJvbXB0fXtsaW5lfSIpKTsKICAgIGxldCBwYWQgPSBpbm5lci5zYXR1cmF0aW5nX3N1Yih1c2VkKTsKICAgIG91dDo6cmF3KGZvcm1hdCEoInt94pSCIiwgIiAiLnJlcGVhdChwYWQpKSk7CiAgICBvdXQ6OnJhdyhmb3JtYXQhKCLilbB7feKVryIsICLilIAiLnJlcGVhdChpbm5lciArIDIpKSk7CgogICAgaWYgbGluZS50cmltKCkuaXNfZW1wdHkoKSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBpZiBpdGVtLm11bHRpIHsKICAgICAgICBTb21lKGxpbmUuc3BsaXRfd2hpdGVzcGFjZSgpLm1hcCh8eHwgeC50b19zdHJpbmcoKSkuY29sbGVjdCgpKQogICAgfSBlbHNlIHsKICAgICAgICBTb21lKHZlYyFbbGluZS50cmltKCkudG9fc3RyaW5nKCldKQogICAgfQp9CgovLy8g6YCQ5a2X6IqC6K+75LiA6KGM77yIRU9GIOi/lOWbniBOb25l77yJCi8vLwovLy8g5LiN55SoIGBzdGRpbigpLnJlYWRfbGluZSgpYO+8mlJ1c3Qg55qEIGBTdGRpbmAg5YaF6YOo5pyJ5YWx5Lqr57yT5Yay77yM5Lya5oqK55So5oi3Ci8vLyDjgIzmj5DliY3mlbLlpb3jgI3nmoTkuIvkuIDooYzmiKrnlZnlnKjniLbov5vnqIvph4wg4oCU4oCUIOmaj+WQjuivuyBzdGRpbiDnmoTlrZDmqKHlnZflsLHmsLjov5znrYnkuI3liLAKLy8vIOi+k+WFpeOAgumAkOWtl+iKguivu+WImeaKiuWkmuS9mei+k+WFpeeVmeWcqOWGheaguOeahCB0dHkg57yT5Yay6YeM77yM5a2Q5qih5Z2X6IO95o6l552A6K+75Yiw44CCCmZuIHJlYWRfbGluZSgpIC0+IFJlc3VsdDxPcHRpb248U3RyaW5nPiwgY3JhdGU6OmVycm9yOjpMcG1FcnJvcj4gewogICAgbGV0IG11dCBieXRlczogVmVjPHU4PiA9IFZlYzo6bmV3KCk7CiAgICBsZXQgbXV0IGJ1ZiA9IFswdTg7IDFdOwogICAgbG9vcCB7CiAgICAgICAgLy8gU0FGRVRZOiBidWYg5piv5ZCI5rOV55qEIDEg5a2X6IqC57yT5Yay77yMU1RESU5fRklMRU5PIOacieaViAogICAgICAgIGxldCBuID0gdW5zYWZlIHsKICAgICAgICAgICAgbGliYzo6cmVhZCgKICAgICAgICAgICAgICAgIGxpYmM6OlNURElOX0ZJTEVOTywKICAgICAgICAgICAgICAgIGJ1Zi5hc19tdXRfcHRyKCkgYXMgKm11dCBsaWJjOjpjX3ZvaWQsCiAgICAgICAgICAgICAgICBidWYubGVuKCksCiAgICAgICAgICAgICkKICAgICAgICB9OwogICAgICAgIGlmIG4gPT0gMCB7CiAgICAgICAgICAgIC8vIEVPRgogICAgICAgICAgICByZXR1cm4gT2soaWYgYnl0ZXMuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgICAgICBOb25lCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBTb21lKFN0cmluZzo6ZnJvbV91dGY4X2xvc3N5KCZieXRlcykudG9fc3RyaW5nKCkpCiAgICAgICAgICAgIH0pOwogICAgICAgIH0KICAgICAgICBpZiBuIDwgMCB7CiAgICAgICAgICAgIGxldCBlcnIgPSBzdGQ6OmlvOjpFcnJvcjo6bGFzdF9vc19lcnJvcigpOwogICAgICAgICAgICBtYXRjaCBlcnIua2luZCgpIHsKICAgICAgICAgICAgICAgIHN0ZDo6aW86OkVycm9yS2luZDo6SW50ZXJydXB0ZWQgPT4gY29udGludWUsCiAgICAgICAgICAgICAgICBzdGQ6OmlvOjpFcnJvcktpbmQ6OldvdWxkQmxvY2sgPT4gewogICAgICAgICAgICAgICAgICAgIHN0ZDo6dGhyZWFkOjpzbGVlcChzdGQ6OnRpbWU6OkR1cmF0aW9uOjpmcm9tX21pbGxpcygyMCkpOwogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgXyA9PiB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIEVycihjcmF0ZTo6ZXJyb3I6OkxwbUVycm9yOjpJbyB7CiAgICAgICAgICAgICAgICAgICAgICAgIG1zZzogZm9ybWF0ISgi6K+75Y+W6L6T5YWl5aSx6LSlOiB7ZXJyfSIpLAogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbWF0Y2ggYnVmWzBdIHsKICAgICAgICAgICAgYidcbicgPT4gcmV0dXJuIE9rKFNvbWUoU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJmJ5dGVzKS50b19zdHJpbmcoKSkpLAogICAgICAgICAgICBiJ1xyJyA9PiBjb250aW51ZSwKICAgICAgICAgICAgYyA9PiBieXRlcy5wdXNoKGMpLAogICAgICAgIH0KICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gYmFubmVyX2ZpdHNfZGVjbGFyZWRfd2lkdGgoKSB7CiAgICAgICAgLy8gYmFubmVyIOWjsOaYjiAxMjIg5YiX77yM6ZiI5YC85b+F6aG755WZ5Ye65L2Z6YePCiAgICAgICAgbGV0IHcgPSBCQU5ORVIuaXRlcigpLm1hcCh8bHwgbC5jaGFycygpLmNvdW50KCkpLm1heCgpLnVud3JhcF9vcigwKTsKICAgICAgICBhc3NlcnQhKCgxMjIuLj0xMjQpLmNvbnRhaW5zKCZ3KSwgImJhbm5lciDlrp7pmYXlrr3luqYge3d9Iik7CiAgICAgICAgYXNzZXJ0IShCQU5ORVJfTUlOX0NPTFMgYXMgdXNpemUgPj0gdyk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbWVudV9oYXNfb3VyX293bl9vcHRpb25zKCkgewogICAgICAgIGxldCBsYWJlbHM6IFZlYzwmc3RyPiA9IElURU1TLml0ZXIoKS5tYXAofGl8IGkubGFiZWwpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKGxhYmVscy5sZW4oKSwgOSk7CiAgICAgICAgYXNzZXJ0IShsYWJlbHMuY29udGFpbnMoJiLlronoo4Xova/ku7bljIUiKSk7CiAgICAgICAgYXNzZXJ0IShsYWJlbHMuY29udGFpbnMoJiLljp/nlJ/pgI/kvKAiKSk7CiAgICAgICAgYXNzZXJ0IShsYWJlbHMuY29udGFpbnMoJiLku6Ugcm9vdCDph43mlrDov5DooYwiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZGlzcGxheV93aWR0aF9jb3VudHNfY2prX2FzX3R3b19jb2x1bW5zKCkgewogICAgICAgIGFzc2VydF9lcSEoZGlzcGxheV93aWR0aCgiYWJjIiksIDMpOwogICAgICAgIGFzc2VydF9lcSEoZGlzcGxheV93aWR0aCgi5a6J6KOF6L2v5Lu25YyFIiksIDEwKTsKICAgICAgICBhc3NlcnRfZXEhKGRpc3BsYXlfd2lkdGgoIuS7pSByb290IOmHjeaWsOi/kOihjCIpLCAxNik7CiAgICAgICAgLy8g6KGl6b2Q5ZCO5pi+56S65a695bqm5LiA6Ie0CiAgICAgICAgbGV0IHcgPSBkaXNwbGF5X3dpZHRoKCLmn6Xor6Lova/ku7bljIXor6bmg4UiKTsKICAgICAgICBhc3NlcnRfZXEhKGRpc3BsYXlfd2lkdGgoJnBhZF90bygi5p+l6K+i6L2v5Lu25YyF6K+m5oOFIiwgdykpLCB3KTsKICAgICAgICBhc3NlcnRfZXEhKGRpc3BsYXlfd2lkdGgoJnBhZF90bygi5rua5Yqo5pu05pawIiwgdykpLCB3KTsKICAgIH0KCiAgICAvLy8g5a6J6KOFIC8g5Y246L29IC8g5pCc57SiIC8g5p+l6K+i5b+F6aG75ZyoIFRVSSDlhoXmnInovpPlhaXmoYYKICAgICNbdGVzdF0KICAgIGZuIHBhY2thZ2Vfb3BlcmF0aW9uc19oYXZlX2lucHV0X2JveCgpIHsKICAgICAgICBmb3IgY21kIGluIFsiaW5zdGFsbCIsICJyZW1vdmUiLCAic2VhcmNoIiwgImluZm8iXSB7CiAgICAgICAgICAgIGxldCBpdGVtID0gSVRFTVMKICAgICAgICAgICAgICAgIC5pdGVyKCkKICAgICAgICAgICAgICAgIC5maW5kKHxpfCBpLmNvbW1hbmQgPT0gU29tZShjbWQpKQogICAgICAgICAgICAgICAgLnVud3JhcF9vcl9lbHNlKHx8IHBhbmljISgie2NtZH0g6I+c5Y2V6aG557y65aSxIikpOwogICAgICAgICAgICBsZXQgcHJvbXB0ID0gaXRlbS5wcm9tcHQudW53cmFwX29yX2Vsc2UofHwgcGFuaWMhKCJ7Y21kfSDnvLrlsJHovpPlhaXmoYYiKSk7CiAgICAgICAgICAgIGFzc2VydCEocHJvbXB0LmVuZHNfd2l0aCgn77yaJyksICLmj5DnpLrlupTku6Xlhajop5LlhpLlj7fnu5PlsL46IHtwcm9tcHR9Iik7CiAgICAgICAgICAgIGFzc2VydCEocHJvbXB0LmNvbnRhaW5zKCLor7fovpPlhaUiKSwgIuaPkOekuuaWh+ahiOW8guW4uDoge3Byb21wdH0iKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0IShJVEVNUwogICAgICAgICAgICAuaXRlcigpCiAgICAgICAgICAgIC5maW5kKHxpfCBpLmNvbW1hbmQgPT0gU29tZSgiaW5mbyIpKQogICAgICAgICAgICAudW53cmFwKCkKICAgICAgICAgICAgLnByb21wdAogICAgICAgICAgICAudW53cmFwKCkKICAgICAgICAgICAgLmNvbnRhaW5zKCLova/ku7bljIXlkI3np7AiKSk7CiAgICB9CgogICAgLy8vIOWbuuWumueJiOacrOabtOaWsCAvIOa7muWKqOabtOaWsCAvIOWIt+aWsOS4jemcgOimgei+k+WFpe+8jOebtOaOpeaJp+ihjAogICAgI1t0ZXN0XQogICAgZm4gdXBkYXRlX29wZXJhdGlvbnNfbmVlZF9ub19pbnB1dCgpIHsKICAgICAgICBmb3IgY21kIGluIFsidXBkYXRlLXN5c3RlbSIsICJyb2xsaW5nIiwgInJlZnJlc2giXSB7CiAgICAgICAgICAgIGxldCBpdGVtID0gSVRFTVMKICAgICAgICAgICAgICAgIC5pdGVyKCkKICAgICAgICAgICAgICAgIC5maW5kKHxpfCBpLmNvbW1hbmQgPT0gU29tZShjbWQpKQogICAgICAgICAgICAgICAgLnVud3JhcF9vcl9lbHNlKHx8IHBhbmljISgie2NtZH0g6I+c5Y2V6aG557y65aSxIikpOwogICAgICAgICAgICBhc3NlcnQhKGl0ZW0ucHJvbXB0LmlzX25vbmUoKSwgIntjbWR9IOS4jeW6lOivpeaciei+k+WFpeahhiIpOwogICAgICAgIH0KICAgIH0KCiAgICAvLy8g5aSa5YyF6L6T5YWl5oyJ56m655m95ouG5YiG77yM5Y2V5YC86L6T5YWl5pW05L2T5L+d55WZCiAgICAjW3Rlc3RdCiAgICBmbiBtdWx0aV9mbGFnX21hdGNoZXNfY29tbWFuZF9zZW1hbnRpY3MoKSB7CiAgICAgICAgbGV0IGluc3RhbGwgPSBJVEVNUy5pdGVyKCkuZmluZCh8aXwgaS5jb21tYW5kID09IFNvbWUoImluc3RhbGwiKSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0IShpbnN0YWxsLm11bHRpKTsKICAgICAgICBsZXQgaW5mbyA9IElURU1TLml0ZXIoKS5maW5kKHxpfCBpLmNvbW1hbmQgPT0gU29tZSgiaW5mbyIpKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKCFpbmZvLm11bHRpKTsKICAgIH0KfQo=
+//! §7.2 内置保底 TUI
+//!
+//! 主线曾内置 TUI；现已从主线剥离，1.x 起由 extra-tui 扩展提供。
+//! 本文件是剥离前的底稿（不参与编译）。
+//!
+//! 布局参照 Shell 版 TUI（`lpm/tui.sh`）：
+//! ```text
+//! <ASCII banner>
+//!
+//! lpm 26.1 —— Linux Packages Manager
+//! 后端: zypper   系统: openSUSE Tumbleweed   模型: rolling
+//!
+//!   1. 安装软件包              (lpm install)
+//!   ...
+//!   q. 退出
+//!
+//! 请选择操作 (1-9/q):
+//! ```
+//!
+//! 交互约定（本次改版）：
+//! - **所有输入都在备用屏幕内完成**：选完菜单项就地弹出输入框
+//!   （`请输入软件包名称：`），不再「退出 TUI → 普通屏幕输入 → 再回到 TUI」；
+//! - **所有执行都留在备用屏幕内**：后端输出直接落在 TUI 里（固定版本更新 /
+//!   滚动更新 / 刷新软件包同样如此），执行完再回菜单；
+//! - 输入逐字节读：Rust 的 `Stdin` 内部缓冲会把用户「提前敲好」的下一行
+//!   截留在父进程，导致随后读 stdin 的子模块永远等不到输入。
+//!
+//! 规范落点：
+//! - §2.5：非 root 启动时禁用需 root 的功能，并提供提权入口
+//! - §8 规范 10：banner 宽度不够时降级纯文本（ASCII 画 122 列，窄终端必须降级）
+//! - §8 规范 11：每轮重绘清屏；长输出走分页器
+//! - §5.2 / §10.1 #6：TUI 内执行动作一律降级直 exec，不走 expect PTY 桥
+//! - 附录 A #2/#3：read 带 EOF 保护，任何退出路径都恢复终端
+
+use crate::ctx::Ctx;
+use crate::out;
+use crate::term::{self, TerminalGuard};
+use std::io::Write;
+
+/// ASCII banner（122 列宽）
+const BANNER: [&str; 6] = [
+    "██████╗  █████╗  ██████╗██╗  ██╗ █████╗  ██████╗ ███████╗    ███╗   ███╗ █████╗ ███╗   ██╗ █████╗  ██████╗ ███████╗██████╗",
+    "██╔══██╗██╔══██╗██╔════╝██║ ██╔╝██╔══██╗██╔════╝ ██╔════╝    ████╗ ████║██╔══██╗████╗  ██║██╔══██╗██╔════╝ ██╔════╝██╔══██╗",
+    "██████╔╝███████║██║     █████╔╝ ███████║██║  ███╗█████╗      ██╔████╔██║███████║██╔██╗ ██║███████║██║  ███╗█████╗  ██████╔╝",
+    "██╔═══╝ ██╔══██║██║     ██╔═██╗ ██╔══██║██║   ██║██╔══╝      ██║╚██╔╝██║██╔══██║██║╚██╗██║██╔══██║██║   ██║██╔══╝  ██╔══██╗",
+    "██║     ██║  ██║╚██████╗██║  ██╗██║  ██║╚██████╔╝███████╗    ██║ ╚═╝ ██║██║  ██║██║ ╚████║██║  ██║╚██████╔╝███████╗██║  ██║",
+    "╚═╝     ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝",
+];
+
+/// banner 最小可用宽度（ASCII 画 122 列 + 缩进余量）
+const BANNER_MIN_COLS: u16 = 124;
+/// 单行信息区的最小宽度
+const WIDE_MIN_COLS: u16 = 60;
+
+/// 菜单项
+struct Item {
+    /// 显示文本
+    label: &'static str,
+    /// 对应的 CLI 等价命令（宽终端时括号里显示）
+    hint: &'static str,
+    /// 对应命令（None = 提权入口）
+    command: Option<&'static str>,
+    /// 是否需要 root
+    needs_root: bool,
+    /// 是否为提权入口
+    elevate: bool,
+    /// TUI 内输入框的提示文案（None = 该项不需要输入）
+    prompt: Option<&'static str>,
+    /// 输入是否按空白拆成多个参数（包名 / 透传参数）
+    multi: bool,
+}
+
+const ITEMS: [Item; 9] = [
+    Item {
+        label: "安装软件包",
+        hint: "lpm install",
+        command: Some("install"),
+        needs_root: true,
+        elevate: false,
+        prompt: Some("请输入软件包名称（空格分隔多包）："),
+        multi: true,
+    },
+    Item {
+        label: "卸载软件包",
+        hint: "lpm remove",
+        command: Some("remove"),
+        needs_root: true,
+        elevate: false,
+        prompt: Some("请输入软件包名称（空格分隔多包）："),
+        multi: true,
+    },
+    Item {
+        label: "搜索软件包",
+        hint: "lpm search",
+        command: Some("search"),
+        needs_root: true,
+        elevate: false,
+        prompt: Some("请输入搜索关键字："),
+        multi: false,
+    },
+    Item {
+        label: "查询软件包详情",
+        hint: "lpm info",
+        command: Some("info"),
+        needs_root: false,
+        elevate: false,
+        prompt: Some("请输入软件包名称："),
+        multi: false,
+    },
+    Item {
+        label: "固定版本更新",
+        hint: "lpm update-system",
+        command: Some("update-system"),
+        needs_root: true,
+        elevate: false,
+        prompt: None,
+        multi: false,
+    },
+    Item {
+        label: "滚动更新",
+        hint: "lpm rolling",
+        command: Some("rolling"),
+        needs_root: true,
+        elevate: false,
+        prompt: None,
+        multi: false,
+    },
+    Item {
+        label: "刷新仓库元数据",
+        hint: "lpm refresh",
+        command: Some("refresh"),
+        needs_root: true,
+        elevate: false,
+        prompt: None,
+        multi: false,
+    },
+    Item {
+        label: "原生透传",
+        hint: "lpm native",
+        command: Some("native"),
+        needs_root: true,
+        elevate: false,
+        prompt: Some("请输入要透传给后端的原生命令（例如 ps）："),
+        multi: true,
+    },
+    Item {
+        label: "以 root 重新运行",
+        hint: "sudo lpm tui",
+        command: None,
+        needs_root: true,
+        elevate: true,
+        prompt: None,
+        multi: false,
+    },
+];
+
+/// TUI 的产出
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum TuiAction {
+    /// 执行某个命令（参数由用户在 TUI 中输入）
+    Run {
+        command: &'static str,
+        args: Vec<String>,
+    },
+    /// 提权重启
+    Elevate,
+    /// 退出
+    Quit,
+}
+
+/// 运行 TUI
+///
+/// `runner` 负责真正执行动作（主程序把模块 ELF 跑起来），返回进程退出码。
+/// TUI 只负责交互与呈现 —— §8.2 的「薄壳铁律」。
+pub fn run<F>(ctx: &Ctx, mut runner: F) -> Result<TuiAction, crate::error::LpmError>
+where
+    F: FnMut(&'static str, &[String]) -> i32,
+{
+    let mut guard = match TerminalGuard::enter() {
+        Some(g) => g,
+        None => {
+            // 非 TTY：优雅退出，不进入交互循环（附录 A #2：不许死循环）
+            out::hint("标准输入不是终端，TUI 需要交互式终端。");
+            out::hint("可改用 CLI: lpm --help");
+            return Ok(TuiAction::Quit);
+        }
+    };
+
+    let is_root = ctx.is_root();
+    let result = menu_loop(ctx, is_root, &mut guard, &mut runner);
+    // 退出前先恢复终端（cleanup 只做恢复，绝不 exit 0）
+    guard.restore();
+    result
+}
+
+fn menu_loop<F>(
+    ctx: &Ctx,
+    is_root: bool,
+    guard: &mut TerminalGuard,
+    runner: &mut F,
+) -> Result<TuiAction, crate::error::LpmError>
+where
+    F: FnMut(&'static str, &[String]) -> i32,
+{
+    loop {
+        // §8 规范 11：每轮重绘清屏
+        guard.alt_screen();
+        term::clear_screen();
+        draw(ctx, is_root);
+
+        print!("请选择操作 (1-{}/q): ", ITEMS.len());
+        let _ = std::io::stdout().flush();
+
+        let choice = match read_line()? {
+            Some(c) => c,
+            None => {
+                // EOF：优雅退出（附录 A #2）
+                println!();
+                out::info("输入结束，退出 TUI。");
+                return Ok(TuiAction::Quit);
+            }
+        };
+
+        let trimmed = choice.trim();
+        if trimmed.is_empty() {
+            continue;
+        }
+        if trimmed.eq_ignore_ascii_case("q") {
+            out::info("Exit TUI. Bye!");
+            return Ok(TuiAction::Quit);
+        }
+        let idx: usize = match trimmed.parse() {
+            Ok(n) => n,
+            Err(_) => {
+                out::error("无效输入，请重新选择。");
+                continue;
+            }
+        };
+        if idx == 0 || idx > ITEMS.len() {
+            out::error("无效输入，请重新选择。");
+            continue;
+        }
+
+        let item = &ITEMS[idx - 1];
+        if item.elevate {
+            return Ok(TuiAction::Elevate);
+        }
+        let Some(command) = item.command else {
+            return Ok(TuiAction::Quit);
+        };
+        if item.needs_root && !is_root {
+            // §2.5：非 root 禁用需 root 的功能
+            out::hint("该操作需要管理员权限，请先以 root 重新运行 lpm tui。");
+            continue;
+        }
+
+        // 需要输入的动作：就在备用屏幕里弹输入框（不再退出 TUI）
+        let args = match collect_args(item) {
+            Some(a) => a,
+            None => {
+                out::info("已取消。");
+                continue;
+            }
+        };
+
+        // 执行：留在备用屏幕内，后端输出直接落在 TUI 里
+        term::clear_screen();
+        draw_run_header(command, &args);
+        let rc = runner(command, &args);
+        draw_run_footer(rc);
+
+        // 按回车继续（仍在备用屏幕内）
+        println!();
+        print!("按回车继续...");
+        let _ = std::io::stdout().flush();
+        if read_line()?.is_none() {
+            out::info("输入结束，退出 TUI。");
+            return Ok(TuiAction::Quit);
+        }
+    }
+}
+
+/// 绘制界面
+fn draw(ctx: &Ctx, is_root: bool) {
+    let cols = term::term_cols();
+
+    // banner：宽度不够就降级纯文本（§8 规范 10）
+    if cols >= BANNER_MIN_COLS {
+        for l in BANNER {
+            out::raw(l);
+        }
+        out::raw("");
+    }
+
+    if cols >= WIDE_MIN_COLS {
+        out::raw(format!(
+            "lpm {} —— Linux Packages Manager",
+            crate::version()
+        ));
+        out::raw(format!(
+            "后端: {}   系统: {}   模型: {}",
+            ctx.backend,
+            ctx.profile.display_name(),
+            ctx.model().name()
+        ));
+    } else {
+        // 窄终端：分行输出，避免折行错位
+        out::raw(format!("lpm {}", crate::version()));
+        out::raw("Linux Packages Manager");
+        out::raw(format!("后端: {}", ctx.backend));
+        out::raw(format!("系统: {}", ctx.profile.display_name()));
+        out::raw(format!("模型: {}", ctx.model().name()));
+    }
+    if !is_root {
+        out::raw("当前非 root：需 root 的功能已禁用，可用「以 root 重新运行」提权。");
+    }
+    out::raw("");
+
+    let wide = cols >= WIDE_MIN_COLS;
+    if wide {
+        // CJK 是双宽字符 —— 按显示宽度对齐，不能用字符数
+        let label_w = ITEMS
+            .iter()
+            .map(|i| display_width(i.label))
+            .max()
+            .unwrap_or(0)
+            + 2;
+        for (i, item) in ITEMS.iter().enumerate() {
+            let disabled = if item.needs_root && !is_root && !item.elevate {
+                "  (需要 root)"
+            } else {
+                ""
+            };
+            out::raw(format!(
+                "  {:>2}. {}({}){disabled}",
+                i + 1,
+                pad_to(item.label, label_w),
+                item.hint
+            ));
+        }
+    } else {
+        for (i, item) in ITEMS.iter().enumerate() {
+            let disabled = if item.needs_root && !is_root && !item.elevate {
+                "  (需要 root)"
+            } else {
+                ""
+            };
+            out::raw(format!("  {:>2}. {}{disabled}", i + 1, item.label));
+        }
+    }
+    out::raw("   q. 退出");
+    out::raw("");
+}
+
+/// 执行视图的标题栏
+fn draw_run_header(command: &str, args: &[String]) {
+    let mut line = format!("▶ 正在执行: lpm {command}");
+    if !args.is_empty() {
+        line.push(' ');
+        line.push_str(&args.join(" "));
+    }
+    out::raw(line);
+    out::raw(separator());
+}
+
+/// 执行视图的收尾栏
+fn draw_run_footer(rc: i32) {
+    out::raw(separator());
+    let label = if rc == 0 { "成功" } else { "失败" };
+    out::raw(format!("■ 退出码: {rc}（{label}）"));
+}
+
+/// 分隔线宽度（跟随终端宽度）
+fn separator() -> String {
+    let w = (term::term_cols() as usize).clamp(20, 78);
+    "─".repeat(w)
+}
+
+/// 显示宽度（东亚宽字符按 2 列算）
+fn display_width(s: &str) -> usize {
+    s.chars()
+        .map(|c| {
+            let cp = c as u32;
+            if (0x1100..=0x115F).contains(&cp)      // 谚文字母
+                || (0x2E80..=0x303E).contains(&cp)  // CJK 部首与标点
+                || (0x3041..=0x33FF).contains(&cp)  // 假名、兼容字符
+                || (0x3400..=0x4DBF).contains(&cp)  // CJK 扩展 A
+                || (0x4E00..=0x9FFF).contains(&cp)  // CJK 统一表意文字
+                || (0xF900..=0xFAFF).contains(&cp)  // CJK 兼容表意文字
+                || (0xFF00..=0xFF60).contains(&cp)  // 全角形式
+                || (0xFFE0..=0xFFE6).contains(&cp)
+            {
+                2
+            } else {
+                1
+            }
+        })
+        .sum()
+}
+
+/// 右侧补空格到指定显示宽度
+fn pad_to(s: &str, width: usize) -> String {
+    let w = display_width(s);
+    let mut out = String::from(s);
+    for _ in w..width {
+        out.push(' ');
+    }
+    out
+}
+
+/// 输入框的内容宽度
+fn input_box_width(cols: u16) -> usize {
+    (cols as usize).saturating_sub(6).clamp(24, 64)
+}
+
+/// 在备用屏幕内收集参数（弹输入框）
+///
+/// 返回 `None` = 用户取消（空输入）。
+fn collect_args(item: &Item) -> Option<Vec<String>> {
+    let Some(prompt) = item.prompt else {
+        // 不需要输入的动作（固定版本更新 / 滚动更新 / 刷新软件包）
+        return Some(Vec::new());
+    };
+
+    let inner = input_box_width(term::term_cols());
+    out::raw(format!("╭{}╮", "─".repeat(inner + 2)));
+    out::raw(format!("│ {prompt}"));
+    let _ = std::io::stdout().flush();
+
+    let line = match read_line() {
+        Ok(Some(l)) => l,
+        _ => {
+            // EOF：把框补齐再退出，免得界面缺一块
+            println!();
+            out::raw(format!("│{}│", " ".repeat(inner)));
+            out::raw(format!("╰{}╯", "─".repeat(inner + 2)));
+            return None;
+        }
+    };
+
+    // 补齐输入框右边界（用户输入的内容已经由终端回显在提示后面）
+    let used = display_width(&format!("{prompt}{line}"));
+    let pad = inner.saturating_sub(used);
+    out::raw(format!("{}│", " ".repeat(pad)));
+    out::raw(format!("╰{}╯", "─".repeat(inner + 2)));
+
+    if line.trim().is_empty() {
+        return None;
+    }
+    if item.multi {
+        Some(line.split_whitespace().map(|x| x.to_string()).collect())
+    } else {
+        Some(vec![line.trim().to_string()])
+    }
+}
+
+/// 逐字节读一行（EOF 返回 None）
+///
+/// 不用 `stdin().read_line()`：Rust 的 `Stdin` 内部有共享缓冲，会把用户
+/// 「提前敲好」的下一行截留在父进程里 —— 随后读 stdin 的子模块就永远等不到
+/// 输入。逐字节读则把多余输入留在内核的 tty 缓冲里，子模块能接着读到。
+fn read_line() -> Result<Option<String>, crate::error::LpmError> {
+    let mut bytes: Vec<u8> = Vec::new();
+    let mut buf = [0u8; 1];
+    loop {
+        // SAFETY: buf 是合法的 1 字节缓冲，STDIN_FILENO 有效
+        let n = unsafe {
+            libc::read(
+                libc::STDIN_FILENO,
+                buf.as_mut_ptr() as *mut libc::c_void,
+                buf.len(),
+            )
+        };
+        if n == 0 {
+            // EOF
+            return Ok(if bytes.is_empty() {
+                None
+            } else {
+                Some(String::from_utf8_lossy(&bytes).to_string())
+            });
+        }
+        if n < 0 {
+            let err = std::io::Error::last_os_error();
+            match err.kind() {
+                std::io::ErrorKind::Interrupted => continue,
+                std::io::ErrorKind::WouldBlock => {
+                    std::thread::sleep(std::time::Duration::from_millis(20));
+                    continue;
+                }
+                _ => {
+                    return Err(crate::error::LpmError::Io {
+                        msg: format!("读取输入失败: {err}"),
+                    })
+                }
+            }
+        }
+        match buf[0] {
+            b'\n' => return Ok(Some(String::from_utf8_lossy(&bytes).to_string())),
+            b'\r' => continue,
+            c => bytes.push(c),
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn banner_fits_declared_width() {
+        // banner 声明 122 列，阈值必须留出余量
+        let w = BANNER.iter().map(|l| l.chars().count()).max().unwrap_or(0);
+        assert!((122..=124).contains(&w), "banner 实际宽度 {w}");
+        assert!(BANNER_MIN_COLS as usize >= w);
+    }
+
+    #[test]
+    fn menu_has_our_own_options() {
+        let labels: Vec<&str> = ITEMS.iter().map(|i| i.label).collect();
+        assert_eq!(labels.len(), 9);
+        assert!(labels.contains(&"安装软件包"));
+        assert!(labels.contains(&"原生透传"));
+        assert!(labels.contains(&"以 root 重新运行"));
+    }
+
+    #[test]
+    fn display_width_counts_cjk_as_two_columns() {
+        assert_eq!(display_width("abc"), 3);
+        assert_eq!(display_width("安装软件包"), 10);
+        assert_eq!(display_width("以 root 重新运行"), 16);
+        // 补齐后显示宽度一致
+        let w = display_width("查询软件包详情");
+        assert_eq!(display_width(&pad_to("查询软件包详情", w)), w);
+        assert_eq!(display_width(&pad_to("滚动更新", w)), w);
+    }
+
+    /// 安装 / 卸载 / 搜索 / 查询必须在 TUI 内有输入框
+    #[test]
+    fn package_operations_have_input_box() {
+        for cmd in ["install", "remove", "search", "info"] {
+            let item = ITEMS
+                .iter()
+                .find(|i| i.command == Some(cmd))
+                .unwrap_or_else(|| panic!("{cmd} 菜单项缺失"));
+            let prompt = item.prompt.unwrap_or_else(|| panic!("{cmd} 缺少输入框"));
+            assert!(prompt.ends_with('：'), "提示应以全角冒号结尾: {prompt}");
+            assert!(prompt.contains("请输入"), "提示文案异常: {prompt}");
+        }
+        assert!(ITEMS
+            .iter()
+            .find(|i| i.command == Some("info"))
+            .unwrap()
+            .prompt
+            .unwrap()
+            .contains("软件包名称"));
+    }
+
+    /// 固定版本更新 / 滚动更新 / 刷新不需要输入，直接执行
+    #[test]
+    fn update_operations_need_no_input() {
+        for cmd in ["update-system", "rolling", "refresh"] {
+            let item = ITEMS
+                .iter()
+                .find(|i| i.command == Some(cmd))
+                .unwrap_or_else(|| panic!("{cmd} 菜单项缺失"));
+            assert!(item.prompt.is_none(), "{cmd} 不应该有输入框");
+        }
+    }
+
+    /// 多包输入按空白拆分，单值输入整体保留
+    #[test]
+    fn multi_flag_matches_command_semantics() {
+        let install = ITEMS.iter().find(|i| i.command == Some("install")).unwrap();
+        assert!(install.multi);
+        let info = ITEMS.iter().find(|i| i.command == Some("info")).unwrap();
+        assert!(!info.multi);
+    }
+}

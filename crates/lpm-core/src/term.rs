@@ -1,1 +1,140 @@
-Ly8hIOe7iOerr+iDveWKm++8mlRUWSDmo4DmtYvjgIFyYXcg5qih5byP44CB56qX5Y+j5bC65a+444CB5L+h5Y+35YWc5bqVCi8vIQovLyEg6ZmE5b2VIEEgIzMvIzQg55qEIFJ1c3Qg6JC954K577ya5Lu75L2V6YCA5Ye66Lev5b6E6YO95b+F6aG75oGi5aSN57uI56uv77ybCi8vISBjbGVhbnVwIOWPquWBmuaBouWkjeWKqOS9nO+8jOe7neS4jSBgZXhpdCAwYCDlkJ7mjonnnJ/lrp7pgIDlh7rnoIHjgIIKCnVzZSBzdGQ6OnN5bmM6Ok9uY2VMb2NrOwoKcHViIGNvbnN0IFNURElOX0ZJTEVOTzogaTMyID0gbGliYzo6U1RESU5fRklMRU5POwpwdWIgY29uc3QgU1RET1VUX0ZJTEVOTzogaTMyID0gbGliYzo6U1RET1VUX0ZJTEVOTzsKcHViIGNvbnN0IFNUREVSUl9GSUxFTk86IGkzMiA9IGxpYmM6OlNUREVSUl9GSUxFTk87CgovLy8g5piv5ZCm5piv57uI56uvCnB1YiBmbiBpc190dHkoZmQ6IGkzMikgLT4gYm9vbCB7CiAgICB1bnNhZmUgeyBsaWJjOjppc2F0dHkoZmQpID09IDEgfQp9CgovLy8gc3RkaW4g5piv5ZCm5piv57uI56uvCnB1YiBmbiBzdGRpbl9pc190dHkoKSAtPiBib29sIHsKICAgIGlzX3R0eShTVERJTl9GSUxFTk8pCn0KCi8vLyBzdGRvdXQg5piv5ZCm5piv57uI56uvCnB1YiBmbiBzdGRvdXRfaXNfdHR5KCkgLT4gYm9vbCB7CiAgICBpc190dHkoU1RET1VUX0ZJTEVOTykKfQoKLy8vIOe7iOerr+WuveW6pu+8iOWIl+aVsO+8ie+8jOmdnue7iOerr+aXtuWbnumAgCA4MApwdWIgZm4gdGVybV9jb2xzKCkgLT4gdTE2IHsKICAgIHRlcm1fc2l6ZSgpLjEKfQoKLy8vIOe7iOerr+mrmOW6pu+8iOihjOaVsO+8ie+8jOmdnue7iOerr+aXtuWbnumAgCAyNApwdWIgZm4gdGVybV9yb3dzKCkgLT4gdTE2IHsKICAgIHRlcm1fc2l6ZSgpLjAKfQoKLy8vICjooYwsIOWIlykKcHViIGZuIHRlcm1fc2l6ZSgpIC0+ICh1MTYsIHUxNikgewogICAgbGV0IG11dCB3czogbGliYzo6d2luc2l6ZSA9IHVuc2FmZSB7IHN0ZDo6bWVtOjp6ZXJvZWQoKSB9OwogICAgbGV0IHJjID0gdW5zYWZlIHsgbGliYzo6aW9jdGwoU1RET1VUX0ZJTEVOTywgbGliYzo6VElPQ0dXSU5TWiwgJm11dCB3cykgfTsKICAgIGlmIHJjID09IDAgJiYgd3Mud3NfY29sID4gMCB7CiAgICAgICAgKHdzLndzX3Jvdy5tYXgoMSksIHdzLndzX2NvbCkKICAgIH0gZWxzZSB7CiAgICAgICAgKDI0LCA4MCkKICAgIH0KfQoKc3RhdGljIFNBVkVEX1RFUk1JT1M6IE9uY2VMb2NrPGxpYmM6OnRlcm1pb3M+ID0gT25jZUxvY2s6Om5ldygpOwoKLy8vIOS4tOaXtuWIh+WIsOOAjOW8sSByYXfjgI3vvIzov5Tlm57ljp/lp4sgdGVybWlvc++8iGBOb25lYCDooajnpLrlvZPliY3kuI3mmK/nu4jnq6/vvIkKLy8vCi8vLyDkuI4gW2BUZXJtaW5hbEd1YXJkOjplbnRlcl9yYXdgXSDnmoTljLrliKvvvJrlvLEgcmF3ICoq5L+d55WZKiogYE9QT1NUYO+8iOi+k+WHuuaNouihjAovLy8g5aSE55CG54Wn5bi477yJ77yM5Y+q5YWz5o6J5Zue5pi+44CB6KeE6IyD5qih5byP5LiOIGBJU0lHYOOAggovLy8KLy8vIOeUqOmAlO+8mlBUWSDmoaXvvIhbYGNyYXRlOjpwdHlgXe+8iemcgOimgeaKiumUruebmOi+k+WFpeWOn+agt+i9rOWPkee7meWtkOi/m+eoiyDigJTigJQKLy8vIOacrOWcsOWbnuaYvuS8muiuqeeUqOaIt+eci+WIsOS4pOS7vei+k+WFpe+8jGBJU0lHYCDkvJrorqkgQ3RybC1DIOaJk+aWreeItui/m+eoi+iAjOS4jeaYr+WtkOi/m+eoi+OAggpwdWIgZm4gd2Vha19yYXdfb24oKSAtPiBPcHRpb248bGliYzo6dGVybWlvcz4gewogICAgaWYgIXN0ZGluX2lzX3R0eSgpIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCBtdXQgb3JpZzogbGliYzo6dGVybWlvcyA9IHVuc2FmZSB7IHN0ZDo6bWVtOjp6ZXJvZWQoKSB9OwogICAgaWYgdW5zYWZlIHsgbGliYzo6dGNnZXRhdHRyKFNURElOX0ZJTEVOTywgJm11dCBvcmlnKSB9ICE9IDAgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgLy8g6K6w5b2V5Y6f5aeL54q25oCB77yM5L6b5L+h5Y+35YWc5bqV5oGi5aSNCiAgICBsZXQgXyA9IFNBVkVEX1RFUk1JT1Muc2V0KG9yaWcpOwoKICAgIGxldCBtdXQgcmF3ID0gb3JpZzsKICAgIHJhdy5jX2xmbGFnICY9ICEobGliYzo6RUNITyB8IGxpYmM6OkVDSE9OTCB8IGxpYmM6OklDQU5PTiB8IGxpYmM6OklTSUcgfCBsaWJjOjpJRVhURU4pOwogICAgcmF3LmNfaWZsYWcgJj0gIShsaWJjOjpJWE9OKTsKICAgIHJhdy5jX2NjW2xpYmM6OlZNSU5dID0gMTsKICAgIHJhdy5jX2NjW2xpYmM6OlZUSU1FXSA9IDA7CgogICAgaWYgdW5zYWZlIHsgbGliYzo6dGNzZXRhdHRyKFNURElOX0ZJTEVOTywgbGliYzo6VENTQU5PVywgJnJhdykgfSAhPSAwIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIFNvbWUob3JpZykKfQoKLy8vIOaBouWkjee7iOerr+eKtuaAgQpwdWIgZm4gcmVzdG9yZShzYXZlZDogJmxpYmM6OnRlcm1pb3MpIHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGliYzo6dGNzZXRhdHRyKFNURElOX0ZJTEVOTywgbGliYzo6VENTQU5PVywgc2F2ZWQpOwogICAgfQp9CgovLy8gU0lHSU5UIC8gU0lHVEVSTSDlhZzlupXvvJrmgaLlpI3nu4jnq6/lkI7ku6UgMTMwIC8gMTQzIOmAgOWHuuOAggovLy8KLy8vIHJhdyDmqKHlvI/kuIvmiJHku6zlhbPmjonkuoYgSVNJR++8jEN0cmwrQyDnlLHmjInplK7lvqrnjq/oh6rooYzlpITnkIbvvJsKLy8vIOi/memHjOimhueblueahOaYryBQVFkg5qGl5omn6KGM5pyf6Ze06KKr5L+h5Y+35omT5pat55qE6Lev5b6E44CCCnB1YiBmbiBpbnN0YWxsX3NpZ25hbF9ndWFyZCgpIHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGliYzo6c2lnbmFsKAogICAgICAgICAgICBsaWJjOjpTSUdJTlQsCiAgICAgICAgICAgIGhhbmRsZV9zaWdpbnQgYXMgKmNvbnN0ICgpIGFzIGxpYmM6OnNpZ2hhbmRsZXJfdCwKICAgICAgICApOwogICAgICAgIGxpYmM6OnNpZ25hbCgKICAgICAgICAgICAgbGliYzo6U0lHVEVSTSwKICAgICAgICAgICAgaGFuZGxlX3NpZ3Rlcm0gYXMgKmNvbnN0ICgpIGFzIGxpYmM6OnNpZ2hhbmRsZXJfdCwKICAgICAgICApOwogICAgfQp9CgpleHRlcm4gIkMiIGZuIGhhbmRsZV9zaWdpbnQoX3NpZzogbGliYzo6Y19pbnQpIHsKICAgIHJlc3RvcmVfdGVybWluYWxfZnJvbV9zaWduYWwoKTsKICAgIHVuc2FmZSB7IGxpYmM6Ol9leGl0KDEzMCkgfTsKfQoKZXh0ZXJuICJDIiBmbiBoYW5kbGVfc2lndGVybShfc2lnOiBsaWJjOjpjX2ludCkgewogICAgcmVzdG9yZV90ZXJtaW5hbF9mcm9tX3NpZ25hbCgpOwogICAgdW5zYWZlIHsgbGliYzo6X2V4aXQoMTQzKSB9Owp9CgovLy8g5L+h5Y+35LiK5LiL5paH6YeM5Y+q5YGaIGFzeW5jLXNpZ25hbC1zYWZlIOeahOWKqOS9nO+8muWGmei9rOS5ieW6j+WIlyArIOWkjeS9jSB0ZXJtaW9zCmZuIHJlc3RvcmVfdGVybWluYWxfZnJvbV9zaWduYWwoKSB7CiAgICBpZiBsZXQgU29tZSh0KSA9IFNBVkVEX1RFUk1JT1MuZ2V0KCkgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxpYmM6OnRjc2V0YXR0cihTVERJTl9GSUxFTk8sIGxpYmM6OlRDU0FOT1csIHQpOwogICAgICAgIH0KICAgIH0KICAgIGxldCBzZXE6ICZbdThdID0gYiJceDFiWz8yNWhceDFiWz8xMDQ5bFx4MWJbMG0iOwogICAgdW5zYWZlIHsKICAgICAgICBsaWJjOjp3cml0ZSgKICAgICAgICAgICAgU1RET1VUX0ZJTEVOTywKICAgICAgICAgICAgc2VxLmFzX3B0cigpIGFzICpjb25zdCBsaWJjOjpjX3ZvaWQsCiAgICAgICAgICAgIHNlcS5sZW4oKSwKICAgICAgICApOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiB0ZXJtX3NpemVfaGFzX3NhbmVfZmFsbGJhY2soKSB7CiAgICAgICAgbGV0IChyb3dzLCBjb2xzKSA9IHRlcm1fc2l6ZSgpOwogICAgICAgIGFzc2VydCEocm93cyA+IDAgJiYgY29scyA+IDApOwogICAgfQp9Cg==
+//! 终端能力：TTY 检测、raw 模式、窗口尺寸、信号兜底
+//!
+//! 附录 A #3/#4 的 Rust 落点：任何退出路径都必须恢复终端；
+//! cleanup 只做恢复动作，绝不 `exit 0` 吞掉真实退出码。
+
+use std::sync::OnceLock;
+
+pub const STDIN_FILENO: i32 = libc::STDIN_FILENO;
+pub const STDOUT_FILENO: i32 = libc::STDOUT_FILENO;
+pub const STDERR_FILENO: i32 = libc::STDERR_FILENO;
+
+/// 是否是终端
+pub fn is_tty(fd: i32) -> bool {
+    unsafe { libc::isatty(fd) == 1 }
+}
+
+/// stdin 是否是终端
+pub fn stdin_is_tty() -> bool {
+    is_tty(STDIN_FILENO)
+}
+
+/// stdout 是否是终端
+pub fn stdout_is_tty() -> bool {
+    is_tty(STDOUT_FILENO)
+}
+
+/// 终端宽度（列数），非终端时回退 80
+pub fn term_cols() -> u16 {
+    term_size().1
+}
+
+/// 终端高度（行数），非终端时回退 24
+pub fn term_rows() -> u16 {
+    term_size().0
+}
+
+/// (行, 列)
+pub fn term_size() -> (u16, u16) {
+    let mut ws: libc::winsize = unsafe { std::mem::zeroed() };
+    let rc = unsafe { libc::ioctl(STDOUT_FILENO, libc::TIOCGWINSZ, &mut ws) };
+    if rc == 0 && ws.ws_col > 0 {
+        (ws.ws_row.max(1), ws.ws_col)
+    } else {
+        (24, 80)
+    }
+}
+
+static SAVED_TERMIOS: OnceLock<libc::termios> = OnceLock::new();
+
+/// 临时切到「弱 raw」，返回原始 termios（`None` 表示当前不是终端）
+///
+/// 与 [`TerminalGuard::enter_raw`] 的区别：弱 raw **保留** `OPOST`（输出换行
+/// 处理照常），只关掉回显、规范模式与 `ISIG`。
+///
+/// 用途：PTY 桥（[`crate::pty`]）需要把键盘输入原样转发给子进程 ——
+/// 本地回显会让用户看到两份输入，`ISIG` 会让 Ctrl-C 打断父进程而不是子进程。
+pub fn weak_raw_on() -> Option<libc::termios> {
+    if !stdin_is_tty() {
+        return None;
+    }
+    let mut orig: libc::termios = unsafe { std::mem::zeroed() };
+    if unsafe { libc::tcgetattr(STDIN_FILENO, &mut orig) } != 0 {
+        return None;
+    }
+    // 记录原始状态，供信号兜底恢复
+    let _ = SAVED_TERMIOS.set(orig);
+
+    let mut raw = orig;
+    raw.c_lflag &= !(libc::ECHO | libc::ECHONL | libc::ICANON | libc::ISIG | libc::IEXTEN);
+    raw.c_iflag &= !(libc::IXON);
+    raw.c_cc[libc::VMIN] = 1;
+    raw.c_cc[libc::VTIME] = 0;
+
+    if unsafe { libc::tcsetattr(STDIN_FILENO, libc::TCSANOW, &raw) } != 0 {
+        return None;
+    }
+    Some(orig)
+}
+
+/// 恢复终端状态
+pub fn restore(saved: &libc::termios) {
+    unsafe {
+        libc::tcsetattr(STDIN_FILENO, libc::TCSANOW, saved);
+    }
+}
+
+/// SIGINT / SIGTERM 兜底：恢复终端后以 130 / 143 退出。
+///
+/// raw 模式下我们关掉了 ISIG，Ctrl+C 由按键循环自行处理；
+/// 这里覆盖的是 PTY 桥执行期间被信号打断的路径。
+pub fn install_signal_guard() {
+    unsafe {
+        libc::signal(
+            libc::SIGINT,
+            handle_sigint as *const () as libc::sighandler_t,
+        );
+        libc::signal(
+            libc::SIGTERM,
+            handle_sigterm as *const () as libc::sighandler_t,
+        );
+    }
+}
+
+extern "C" fn handle_sigint(_sig: libc::c_int) {
+    restore_terminal_from_signal();
+    unsafe { libc::_exit(130) };
+}
+
+extern "C" fn handle_sigterm(_sig: libc::c_int) {
+    restore_terminal_from_signal();
+    unsafe { libc::_exit(143) };
+}
+
+/// 信号上下文里只做 async-signal-safe 的动作：写转义序列 + 复位 termios
+fn restore_terminal_from_signal() {
+    if let Some(t) = SAVED_TERMIOS.get() {
+        unsafe {
+            libc::tcsetattr(STDIN_FILENO, libc::TCSANOW, t);
+        }
+    }
+    let seq: &[u8] = b"\x1b[?25h\x1b[?1049l\x1b[0m";
+    unsafe {
+        libc::write(
+            STDOUT_FILENO,
+            seq.as_ptr() as *const libc::c_void,
+            seq.len(),
+        );
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn term_size_has_sane_fallback() {
+        let (rows, cols) = term_size();
+        assert!(rows > 0 && cols > 0);
+    }
+}

@@ -1,1 +1,27 @@
-W3dvcmtzcGFjZV0KcmVzb2x2ZXIgPSAiMiIKbWVtYmVycyA9IFsKICAgICJjcmF0ZXMvbHBtLWNvcmUiLAogICAgImNyYXRlcy9scG0iLAogICAgImNyYXRlcy9scG0tbW9kdWxlcyIsCiAgICAiY3JhdGVzL2xwbS10b29scyIsCl0KClt3b3Jrc3BhY2UucGFja2FnZV0KdmVyc2lvbiA9ICIwLjEuMCIKZWRpdGlvbiA9ICIyMDIxIgpydXN0LXZlcnNpb24gPSAiMS43MCIKbGljZW5zZSA9ICJHUEwtMy4wLW9ubHkiCmF1dGhvcnMgPSBbImxwbS1ycyBjb250cmlidXRvcnMiXQpyZXBvc2l0b3J5ID0gImh0dHBzOi8vZ2l0aHViLmNvbS9scG0tcnMvbHBtLXJzIgoKW3dvcmtzcGFjZS5kZXBlbmRlbmNpZXNdCmxpYmMgPSAiMC4yIgpscG0tY29yZSA9IHsgcGF0aCA9ICJjcmF0ZXMvbHBtLWNvcmUiLCB2ZXJzaW9uID0gIjAuMS4wIiB9CgpbcHJvZmlsZS5yZWxlYXNlXQpvcHQtbGV2ZWwgPSAieiIKbHRvID0gdHJ1ZQpjb2RlZ2VuLXVuaXRzID0gMQpwYW5pYyA9ICJhYm9ydCIKc3RyaXAgPSB0cnVlCg==
+[workspace]
+resolver = "2"
+members = [
+    "crates/lpm-core",
+    "crates/lpm",
+    "crates/lpm-modules",
+    "crates/lpm-tools",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "GPL-3.0-only"
+authors = ["lpm-rs contributors"]
+repository = "https://github.com/lpm-rs/lpm-rs"
+
+[workspace.dependencies]
+libc = "0.2"
+lpm-core = { path = "crates/lpm-core", version = "0.1.0" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

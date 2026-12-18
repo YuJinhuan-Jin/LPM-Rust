@@ -1,1 +1,262 @@
-Ly8hIMKnNiDpgIDlh7rnoIHop4TojIPvvJrnu5/kuIDor63kuYnnoIEg4oaSIGxwbSDlr7nlpJbpgIDlh7rnoIEg4oaSIFJ1c3Qg6ZSZ6K+v56CBCi8vIQovLyEgwqc2LjIg5q+P5ZCO56uv5YaF572uIHJjIOKGkiDor63kuYnmmKDlsITvvIzkuLvnqIvluo/lj6rorqTnu5/kuIDor63kuYnvvJoKLy8hIGBPSyAvIE5PVF9GT1VORCAvIEVSUk9SIC8gSU5URVJSVVBURUQgLyBQQVJUSUFMIC8gVVNBR0VgCi8vIQovLyEgwqc2LjMgUnVzdCDniYjooaXlhYXplJnor6/noIHvvIhgLS1oZWxwLWNvZGVzYCDlv4Xpobvlhpnlh7rvvInvvJoKLy8hIGBFX1JPT1RfUkVRVUlSRUQgLyBFX01PRFVMRV9NSVNTSU5HIC8gRV9OT1RfSU1QTEVNRU5URUQgLyBFX1VOU1VQUE9SVEVEX1NZU1RFTWAKLy8hCi8vISDpgIDlh7rnoIHliIbphY3nuqblrprvvJoKLy8hIC0gYDAuLj00YCDkuI4gYDEzMGAg5Lil5qC85Y2g55SoIMKnNi4yIOWvueWklumAgOWHuueggeihqO+8mwovLyEgLSDCpzYuMyDnmoQgbHBtIOS4k+WxnumUmeivr+eggeS9v+eUqCBgMTAuLj0xM2Ag54us56uL5Yy65q6177yM6YG/5YWN5LiOIMKnNi4yIOaSnuWPt+OAggoKdXNlIHN0ZDo6Zm10OwoKLy8vIMKnNi4yIOWvueWklumAgOWHuueggeihqApwdWIgbW9kIGV4aXQgewogICAgLy8vIOaIkOWKnwogICAgcHViIGNvbnN0IEVYX09LOiBpMzIgPSAwOwogICAgLy8vIOS4gOiIrOmUmeivrwogICAgcHViIGNvbnN0IEVYX0VSUk9SOiBpMzIgPSAxOwogICAgLy8vIOeUqOazlemUmeivryAvIOS6kuaWpeaXl+aghyAvIOacquefpeWRveS7pAogICAgcHViIGNvbnN0IEVYX1VTQUdFOiBpMzIgPSAyOwogICAgLy8vIOWMheS4jeWtmOWcqAogICAgcHViIGNvbnN0IEVYX05PVF9GT1VORDogaTMyID0gMzsKICAgIC8vLyDpg6jliIblrozmiJDvvIjku5PlupPot7Pov4fnrYnvvIkKICAgIHB1YiBjb25zdCBFWF9QQVJUSUFMOiBpMzIgPSA0OwogICAgLy8vIOeUqOaIt+S4reaWrQogICAgcHViIGNvbnN0IEVYX0lOVEVSUlVQVEVEOiBpMzIgPSAxMzA7Cn0KCi8vLyDCpzYuMyBSdXN0IOeJiCBscG0g5LiT5bGe6ZSZ6K+v56CB77yI54us56uL5Yy65q61IDEwLi49MTPvvIkKcHViIG1vZCBjb2RlIHsKICAgIC8vLyDpnIDopoEgcm9vdCDkvYblvZPliY3pnZ4gcm9vdAogICAgcHViIGNvbnN0IEVfUk9PVF9SRVFVSVJFRDogaTMyID0gMTA7CiAgICAvLy8g5qC45b+D5qih5Z2XIEVMRiDnvLrlpLEKICAgIHB1YiBjb25zdCBFX01PRFVMRV9NSVNTSU5HOiBpMzIgPSAxMTsKICAgIC8vLyDljaDkvY3mqKHlnZcgLyDlip/og73mnKrlrp7njrAKICAgIHB1YiBjb25zdCBFX05PVF9JTVBMRU1FTlRFRDogaTMyID0gMTI7CiAgICAvLy8g5b2T5YmN5Y+R6KGM54mI5LiN5Zyo55m95ZCN5Y2VCiAgICBwdWIgY29uc3QgRV9VTlNVUFBPUlRFRF9TWVNURU06IGkzMiA9IDEzOwp9CgovLy8gwqc2LjIg57uf5LiA6K+t5LmJ56CBCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSldCnB1YiBlbnVtIFNlbWFudGljIHsKICAgIE9rLAogICAgTm90Rm91bmQsCiAgICBFcnJvciwKICAgIEludGVycnVwdGVkLAogICAgUGFydGlhbCwKICAgIFVzYWdlLAp9CgppbXBsIFNlbWFudGljIHsKICAgIC8vLyDor63kuYnnoIEg4oaSIMKnNi4yIOWvueWklumAgOWHuueggQogICAgcHViIGZuIGV4aXRfY29kZShzZWxmKSAtPiBpMzIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBTZW1hbnRpYzo6T2sgPT4gZXhpdDo6RVhfT0ssCiAgICAgICAgICAgIFNlbWFudGljOjpOb3RGb3VuZCA9PiBleGl0OjpFWF9OT1RfRk9VTkQsCiAgICAgICAgICAgIFNlbWFudGljOjpFcnJvciA9PiBleGl0OjpFWF9FUlJPUiwKICAgICAgICAgICAgU2VtYW50aWM6OkludGVycnVwdGVkID0+IGV4aXQ6OkVYX0lOVEVSUlVQVEVELAogICAgICAgICAgICBTZW1hbnRpYzo6UGFydGlhbCA9PiBleGl0OjpFWF9QQVJUSUFMLAogICAgICAgICAgICBTZW1hbnRpYzo6VXNhZ2UgPT4gZXhpdDo6RVhfVVNBR0UsCiAgICAgICAgfQogICAgfQoKICAgIHB1YiBmbiBuYW1lKHNlbGYpIC0+ICYnc3RhdGljIHN0ciB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIFNlbWFudGljOjpPayA9PiAiT0siLAogICAgICAgICAgICBTZW1hbnRpYzo6Tm90Rm91bmQgPT4gIk5PVF9GT1VORCIsCiAgICAgICAgICAgIFNlbWFudGljOjpFcnJvciA9PiAiRVJST1IiLAogICAgICAgICAgICBTZW1hbnRpYzo6SW50ZXJydXB0ZWQgPT4gIklOVEVSUlVQVEVEIiwKICAgICAgICAgICAgU2VtYW50aWM6OlBhcnRpYWwgPT4gIlBBUlRJQUwiLAogICAgICAgICAgICBTZW1hbnRpYzo6VXNhZ2UgPT4gIlVTQUdFIiwKICAgICAgICB9CiAgICB9Cn0KCi8vLyBscG0g57uf5LiA6ZSZ6K+v57G75Z6L44CCCi8vLwovLy8g5a6q5rOV5LqM77yI5a6B5Y+v5ouS57ud77yM5LiN5Y+v6Z2Z6buY6ZmN57qn77yJ77ya5q+P5Liq6ZSZ6K+v6YO95b+F6aG75pC65bimKirlj6/miafooYznmoTmjIfot6/kv6Hmga8qKgovLy8g77yI562J5Lu35Y6f55Sf5ZG95Luk5oiW5pu/5Luj5Yqo6K+N77yJ77yM6ICM5LiN5piv5Y+q6K+05LiA5Y+l4oCc5aSx6LSl5LqG4oCd44CCCiNbZGVyaXZlKERlYnVnLCBDbG9uZSldCnB1YiBlbnVtIExwbUVycm9yIHsKICAgIC8vLyDCpzIuNSDpnIDopoEgcm9vdCDkvYblvZPliY3pnZ4gcm9vdAogICAgUm9vdFJlcXVpcmVkIHsgY29tbWFuZDogU3RyaW5nIH0sCiAgICAvLy8gwqc3LjIg5qC45b+D5qih5Z2XIEVMRiDnvLrlpLEKICAgIE1vZHVsZU1pc3NpbmcgeyBtb2R1bGU6IFN0cmluZywgcGF0aDogU3RyaW5nIH0sCiAgICAvLy8gwqc2LjMg5Y2g5L2N5qih5Z2XIC8g5Yqf6IO95pyq5a6e546wCiAgICBOb3RJbXBsZW1lbnRlZCB7IHdoYXQ6IFN0cmluZywgbm90ZTogU3RyaW5nIH0sCiAgICAvLy8gwqczLjUgLyDCpzYuMyDlvZPliY3lj5HooYzniYjkuI3lnKjnmb3lkI3ljZUKICAgIFVuc3VwcG9ydGVkU3lzdGVtIHsgZGV0YWlsOiBTdHJpbmcgfSwKICAgIC8vLyDnlKjms5XplJnor6/vvIjCpzYuMiBFWF9VU0FHRe+8iQogICAgVXNhZ2UgeyBtc2c6IFN0cmluZywgaGludDogU3RyaW5nIH0sCiAgICAvLy8g5YyF5LiN5a2Y5Zyo77yIwqc2LjIgRVhfTk9UX0ZPVU5E77yJCiAgICBOb3RGb3VuZCB7IG1zZzogU3RyaW5nLCBoaW50OiBTdHJpbmcgfSwKICAgIC8vLyDlkI7nq6/miafooYzlpLHotKXvvIjCpzYuMiBFWF9FUlJPUu+8iQogICAgQmFja2VuZCB7IG1zZzogU3RyaW5nLCBoaW50OiBTdHJpbmcgfSwKICAgIC8vLyDpg6jliIblrozmiJDvvIjCpzYuMiBFWF9QQVJUSUFM77yJCiAgICBQYXJ0aWFsIHsgbXNnOiBTdHJpbmcsIGhpbnQ6IFN0cmluZyB9LAogICAgLy8vIOeUqOaIt+S4reaWre+8iMKnNi4yIEVYX0lOVEVSUlVQVEVE77yJCiAgICBJbnRlcnJ1cHRlZCwKICAgIC8vLyDCpzIuNCDpgI/kvKDmp73vvJrljp/moLfovazlj5HlkI7nq6/pgIDlh7rnoIEKICAgIE5hdGl2ZUV4aXQgeyByYzogaTMyIH0sCiAgICAvLy8g5pys5ZywIElPIOWksei0pQogICAgSW8geyBtc2c6IFN0cmluZyB9LAp9CgppbXBsIExwbUVycm9yIHsKICAgIC8vLyDplJnor6/noIEg4oaSIOmAgOWHuueggQogICAgcHViIGZuIGV4aXRfY29kZSgmc2VsZikgLT4gaTMyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgTHBtRXJyb3I6OlJvb3RSZXF1aXJlZCB7IC4uIH0gPT4gY29kZTo6RV9ST09UX1JFUVVJUkVELAogICAgICAgICAgICBMcG1FcnJvcjo6TW9kdWxlTWlzc2luZyB7IC4uIH0gPT4gY29kZTo6RV9NT0RVTEVfTUlTU0lORywKICAgICAgICAgICAgTHBtRXJyb3I6Ok5vdEltcGxlbWVudGVkIHsgLi4gfSA9PiBjb2RlOjpFX05PVF9JTVBMRU1FTlRFRCwKICAgICAgICAgICAgTHBtRXJyb3I6OlVuc3VwcG9ydGVkU3lzdGVtIHsgLi4gfSA9PiBjb2RlOjpFX1VOU1VQUE9SVEVEX1NZU1RFTSwKICAgICAgICAgICAgTHBtRXJyb3I6OlVzYWdlIHsgLi4gfSA9PiBleGl0OjpFWF9VU0FHRSwKICAgICAgICAgICAgTHBtRXJyb3I6Ok5vdEZvdW5kIHsgLi4gfSA9PiBleGl0OjpFWF9OT1RfRk9VTkQsCiAgICAgICAgICAgIExwbUVycm9yOjpCYWNrZW5kIHsgLi4gfSA9PiBleGl0OjpFWF9FUlJPUiwKICAgICAgICAgICAgTHBtRXJyb3I6OlBhcnRpYWwgeyAuLiB9ID0+IGV4aXQ6OkVYX1BBUlRJQUwsCiAgICAgICAgICAgIExwbUVycm9yOjpJbnRlcnJ1cHRlZCA9PiBleGl0OjpFWF9JTlRFUlJVUFRFRCwKICAgICAgICAgICAgTHBtRXJyb3I6Ok5hdGl2ZUV4aXQgeyByYyB9ID0+ICpyYywKICAgICAgICAgICAgTHBtRXJyb3I6OklvIHsgLi4gfSA9PiBleGl0OjpFWF9FUlJPUiwKICAgICAgICB9CiAgICB9CgogICAgLy8vIMKnNi4zIOmUmeivr+eggeespuWPt+WQje+8iGAtLWhlbHAtY29kZXNgIOi+k+WHuueUqO+8iQogICAgcHViIGZuIGNvZGVfbmFtZSgmc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgTHBtRXJyb3I6OlJvb3RSZXF1aXJlZCB7IC4uIH0gPT4gIkVfUk9PVF9SRVFVSVJFRCIsCiAgICAgICAgICAgIExwbUVycm9yOjpNb2R1bGVNaXNzaW5nIHsgLi4gfSA9PiAiRV9NT0RVTEVfTUlTU0lORyIsCiAgICAgICAgICAgIExwbUVycm9yOjpOb3RJbXBsZW1lbnRlZCB7IC4uIH0gPT4gIkVfTk9UX0lNUExFTUVOVEVEIiwKICAgICAgICAgICAgTHBtRXJyb3I6OlVuc3VwcG9ydGVkU3lzdGVtIHsgLi4gfSA9PiAiRV9VTlNVUFBPUlRFRF9TWVNURU0iLAogICAgICAgICAgICBMcG1FcnJvcjo6VXNhZ2UgeyAuLiB9ID0+ICJFWF9VU0FHRSIsCiAgICAgICAgICAgIExwbUVycm9yOjpOb3RGb3VuZCB7IC4uIH0gPT4gIkVYX05PVF9GT1VORCIsCiAgICAgICAgICAgIExwbUVycm9yOjpCYWNrZW5kIHsgLi4gfSA9PiAiRVhfRVJST1IiLAogICAgICAgICAgICBMcG1FcnJvcjo6UGFydGlhbCB7IC4uIH0gPT4gIkVYX1BBUlRJQUwiLAogICAgICAgICAgICBMcG1FcnJvcjo6SW50ZXJydXB0ZWQgPT4gIkVYX0lOVEVSUlVQVEVEIiwKICAgICAgICAgICAgTHBtRXJyb3I6Ok5hdGl2ZUV4aXQgeyAuLiB9ID0+ICJFWF9OQVRJVkUiLAogICAgICAgICAgICBMcG1FcnJvcjo6SW8geyAuLiB9ID0+ICJFWF9FUlJPUiIsCiAgICAgICAgfQogICAgfQoKICAgIC8vLyDkuLvplJnor6/mlofmoYjvvIhgW1hdIC4uLmAg6KGM77yJCiAgICBwdWIgZm4gbWVzc2FnZSgmc2VsZikgLT4gU3RyaW5nIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgTHBtRXJyb3I6OlJvb3RSZXF1aXJlZCB7IGNvbW1hbmQgfSA9PiBmb3JtYXQhKAogICAgICAgICAgICAgICAgIuivpeaTjeS9nOmcgOimgeeuoeeQhuWRmOadg+mZkO+8jOW9k+WJjeS4jeaYryByb29044CCXG4gICAg6K+35L2/55SoOiBzdWRvIGxwbSB7Y29tbWFuZH0iCiAgICAgICAgICAgICksCiAgICAgICAgICAgIExwbUVycm9yOjpNb2R1bGVNaXNzaW5nIHsgbW9kdWxlLCBwYXRoIH0gPT4gZm9ybWF0ISgKICAgICAgICAgICAgICAgICLmoLjlv4PmqKHlnZfnvLrlpLE6IHttb2R1bGV977yI5pyf5pyb5L2N572uIHtwYXRofe+8iVxuICAgIOivt+eUqOWMheeuoeeQhuWZqOmHjeijhSBscG0tcnMg5Lul6KGl6b2Q5qih5Z2X77yI6Ieq5Yqo5oGi5aSN5bel5YW3IDEueCDmj5DkvpvvvIkiCiAgICAgICAgICAgICksCiAgICAgICAgICAgIExwbUVycm9yOjpOb3RJbXBsZW1lbnRlZCB7IHdoYXQsIG5vdGUgfSA9PiBmb3JtYXQhKCJ7d2hhdH1cbiAgICB7bm90ZX0iKSwKICAgICAgICAgICAgTHBtRXJyb3I6OlVuc3VwcG9ydGVkU3lzdGVtIHsgZGV0YWlsIH0gPT4gZGV0YWlsLnRvX3N0cmluZygpLAogICAgICAgICAgICBMcG1FcnJvcjo6VXNhZ2UgeyBtc2csIC4uIH0gPT4gbXNnLmNsb25lKCksCiAgICAgICAgICAgIExwbUVycm9yOjpOb3RGb3VuZCB7IG1zZywgLi4gfSA9PiBtc2cuY2xvbmUoKSwKICAgICAgICAgICAgTHBtRXJyb3I6OkJhY2tlbmQgeyBtc2csIC4uIH0gPT4gbXNnLmNsb25lKCksCiAgICAgICAgICAgIExwbUVycm9yOjpQYXJ0aWFsIHsgbXNnLCAuLiB9ID0+IG1zZy5jbG9uZSgpLAogICAgICAgICAgICBMcG1FcnJvcjo6SW50ZXJydXB0ZWQgPT4gIuaTjeS9nOiiq+S4reaWre+8iFNJR0lOVC9TSUdURVJN77yJ44CCIi50b19zdHJpbmcoKSwKICAgICAgICAgICAgTHBtRXJyb3I6Ok5hdGl2ZUV4aXQgeyByYyB9ID0+IGZvcm1hdCEoIuWOn+eUn+WRveS7pOi/lOWbnumAgOWHuueggSB7cmN944CCIiksCiAgICAgICAgICAgIExwbUVycm9yOjpJbyB7IG1zZyB9ID0+IGZvcm1hdCEoIuacrOWcsCBJTyDlpLHotKU6IHttc2d9IiksCiAgICAgICAgfQogICAgfQoKICAgIC8vLyDmjIfot6/kv6Hmga/vvIhgWyFdIC4uLmAg6KGM77yJ44CC5a6q5rOV5LiA77ya566A5YyW5L2G5LiN6YGu6JS944CCCiAgICBwdWIgZm4gaGludCgmc2VsZikgLT4gT3B0aW9uPFN0cmluZz4gewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBMcG1FcnJvcjo6VXNhZ2UgeyBoaW50LCAuLiB9CiAgICAgICAgICAgIHwgTHBtRXJyb3I6Ok5vdEZvdW5kIHsgaGludCwgLi4gfQogICAgICAgICAgICB8IExwbUVycm9yOjpCYWNrZW5kIHsgaGludCwgLi4gfQogICAgICAgICAgICB8IExwbUVycm9yOjpQYXJ0aWFsIHsgaGludCwgLi4gfSA9PiB7CiAgICAgICAgICAgICAgICBpZiBoaW50LmlzX2VtcHR5KCkgewogICAgICAgICAgICAgICAgICAgIE5vbmUKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgU29tZShoaW50LmNsb25lKCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiBOb25lLAogICAgICAgIH0KICAgIH0KfQoKaW1wbCBmbXQ6OkRpc3BsYXkgZm9yIExwbUVycm9yIHsKICAgIGZuIGZtdCgmc2VsZiwgZjogJm11dCBmbXQ6OkZvcm1hdHRlcjwnXz4pIC0+IGZtdDo6UmVzdWx0IHsKICAgICAgICB3cml0ZSEoZiwgInt9Iiwgc2VsZi5tZXNzYWdlKCkpCiAgICB9Cn0KCmltcGwgc3RkOjplcnJvcjo6RXJyb3IgZm9yIExwbUVycm9yIHt9CgppbXBsIEZyb208c3RkOjppbzo6RXJyb3I+IGZvciBMcG1FcnJvciB7CiAgICBmbiBmcm9tKGU6IHN0ZDo6aW86OkVycm9yKSAtPiBTZWxmIHsKICAgICAgICBMcG1FcnJvcjo6SW8geyBtc2c6IGUudG9fc3RyaW5nKCkgfQogICAgfQp9CgpwdWIgdHlwZSBSZXN1bHQ8VD4gPSBzdGQ6OnJlc3VsdDo6UmVzdWx0PFQsIExwbUVycm9yPjsKCi8vLyDkvr/mjbfmnoTpgKAKcHViIGZuIHVzYWdlKG1zZzogaW1wbCBJbnRvPFN0cmluZz4sIGhpbnQ6IGltcGwgSW50bzxTdHJpbmc+KSAtPiBMcG1FcnJvciB7CiAgICBMcG1FcnJvcjo6VXNhZ2UgewogICAgICAgIG1zZzogbXNnLmludG8oKSwKICAgICAgICBoaW50OiBoaW50LmludG8oKSwKICAgIH0KfQoKcHViIGZuIG5vdF9mb3VuZChtc2c6IGltcGwgSW50bzxTdHJpbmc+LCBoaW50OiBpbXBsIEludG88U3RyaW5nPikgLT4gTHBtRXJyb3IgewogICAgTHBtRXJyb3I6Ok5vdEZvdW5kIHsKICAgICAgICBtc2c6IG1zZy5pbnRvKCksCiAgICAgICAgaGludDogaGludC5pbnRvKCksCiAgICB9Cn0KCnB1YiBmbiBiYWNrZW5kX2Vycihtc2c6IGltcGwgSW50bzxTdHJpbmc+LCBoaW50OiBpbXBsIEludG88U3RyaW5nPikgLT4gTHBtRXJyb3IgewogICAgTHBtRXJyb3I6OkJhY2tlbmQgewogICAgICAgIG1zZzogbXNnLmludG8oKSwKICAgICAgICBoaW50OiBoaW50LmludG8oKSwKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gc2VtYW50aWNfZXhpdF9jb2Rlc19tYXRjaF9zcGVjX3RhYmxlKCkgewogICAgICAgIC8vIMKnNi4yIOWvueWklumAgOWHuueggeihqAogICAgICAgIGFzc2VydF9lcSEoU2VtYW50aWM6Ok9rLmV4aXRfY29kZSgpLCAwKTsKICAgICAgICBhc3NlcnRfZXEhKFNlbWFudGljOjpFcnJvci5leGl0X2NvZGUoKSwgMSk7CiAgICAgICAgYXNzZXJ0X2VxIShTZW1hbnRpYzo6VXNhZ2UuZXhpdF9jb2RlKCksIDIpOwogICAgICAgIGFzc2VydF9lcSEoU2VtYW50aWM6Ok5vdEZvdW5kLmV4aXRfY29kZSgpLCAzKTsKICAgICAgICBhc3NlcnRfZXEhKFNlbWFudGljOjpQYXJ0aWFsLmV4aXRfY29kZSgpLCA0KTsKICAgICAgICBhc3NlcnRfZXEhKFNlbWFudGljOjpJbnRlcnJ1cHRlZC5leGl0X2NvZGUoKSwgMTMwKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBydXN0X2Vycm9yX2NvZGVzX2RvX25vdF9jb2xsaWRlX3dpdGhfZXhpdF90YWJsZSgpIHsKICAgICAgICBsZXQgY29kZXMgPSBbCiAgICAgICAgICAgIGNvZGU6OkVfUk9PVF9SRVFVSVJFRCwKICAgICAgICAgICAgY29kZTo6RV9NT0RVTEVfTUlTU0lORywKICAgICAgICAgICAgY29kZTo6RV9OT1RfSU1QTEVNRU5URUQsCiAgICAgICAgICAgIGNvZGU6OkVfVU5TVVBQT1JURURfU1lTVEVNLAogICAgICAgIF07CiAgICAgICAgZm9yIGMgaW4gY29kZXMgewogICAgICAgICAgICBhc3NlcnQhKAogICAgICAgICAgICAgICAgKDEwLi49MTMpLmNvbnRhaW5zKCZjKSwKICAgICAgICAgICAgICAgICLCpzYuMyDplJnor6/noIHlv4XpobvokL3lnKggMTAuLj0xM++8jOWunumZhSB7Y30iCiAgICAgICAgICAgICk7CiAgICAgICAgICAgIGFzc2VydCEoCiAgICAgICAgICAgICAgICAhbWF0Y2hlcyEoYywgMCB8IDEgfCAyIHwgMyB8IDQgfCAxMzApLAogICAgICAgICAgICAgICAgIsKnNi4zIOmUmeivr+eggeS4jiDCpzYuMiDpgIDlh7rnoIHmkp7lj7c6IHtjfSIKICAgICAgICAgICAgKTsKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZXJyb3JfY2Fycmllc19hY3Rpb25hYmxlX2hpbnQoKSB7CiAgICAgICAgbGV0IGUgPSBub3RfZm91bmQoIuWMheS4jeWtmOWcqCIsICLor7fnlKggbHBtIHNlIOaQnOe0oiIpOwogICAgICAgIGFzc2VydF9lcSEoZS5leGl0X2NvZGUoKSwgMyk7CiAgICAgICAgYXNzZXJ0X2VxIShlLmhpbnQoKS5hc19kZXJlZigpLCBTb21lKCLor7fnlKggbHBtIHNlIOaQnOe0oiIpKTsKICAgIH0KfQo=
+//! §6 退出码规范：统一语义码 → lpm 对外退出码 → Rust 错误码
+//!
+//! §6.2 每后端内置 rc → 语义映射，主程序只认统一语义：
+//! `OK / NOT_FOUND / ERROR / INTERRUPTED / PARTIAL / USAGE`
+//!
+//! §6.3 Rust 版补充错误码（`--help-codes` 必须写出）：
+//! `E_ROOT_REQUIRED / E_MODULE_MISSING / E_NOT_IMPLEMENTED / E_UNSUPPORTED_SYSTEM`
+//!
+//! 退出码分配约定：
+//! - `0..=4` 与 `130` 严格占用 §6.2 对外退出码表；
+//! - §6.3 的 lpm 专属错误码使用 `10..=13` 独立区段，避免与 §6.2 撞号。
+
+use std::fmt;
+
+/// §6.2 对外退出码表
+pub mod exit {
+    /// 成功
+    pub const EX_OK: i32 = 0;
+    /// 一般错误
+    pub const EX_ERROR: i32 = 1;
+    /// 用法错误 / 互斥旗标 / 未知命令
+    pub const EX_USAGE: i32 = 2;
+    /// 包不存在
+    pub const EX_NOT_FOUND: i32 = 3;
+    /// 部分完成（仓库跳过等）
+    pub const EX_PARTIAL: i32 = 4;
+    /// 用户中断
+    pub const EX_INTERRUPTED: i32 = 130;
+}
+
+/// §6.3 Rust 版 lpm 专属错误码（独立区段 10..=13）
+pub mod code {
+    /// 需要 root 但当前非 root
+    pub const E_ROOT_REQUIRED: i32 = 10;
+    /// 核心模块 ELF 缺失
+    pub const E_MODULE_MISSING: i32 = 11;
+    /// 占位模块 / 功能未实现
+    pub const E_NOT_IMPLEMENTED: i32 = 12;
+    /// 当前发行版不在白名单
+    pub const E_UNSUPPORTED_SYSTEM: i32 = 13;
+}
+
+/// §6.2 统一语义码
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Semantic {
+    Ok,
+    NotFound,
+    Error,
+    Interrupted,
+    Partial,
+    Usage,
+}
+
+impl Semantic {
+    /// 语义码 → §6.2 对外退出码
+    pub fn exit_code(self) -> i32 {
+        match self {
+            Semantic::Ok => exit::EX_OK,
+            Semantic::NotFound => exit::EX_NOT_FOUND,
+            Semantic::Error => exit::EX_ERROR,
+            Semantic::Interrupted => exit::EX_INTERRUPTED,
+            Semantic::Partial => exit::EX_PARTIAL,
+            Semantic::Usage => exit::EX_USAGE,
+        }
+    }
+
+    pub fn name(self) -> &'static str {
+        match self {
+            Semantic::Ok => "OK",
+            Semantic::NotFound => "NOT_FOUND",
+            Semantic::Error => "ERROR",
+            Semantic::Interrupted => "INTERRUPTED",
+            Semantic::Partial => "PARTIAL",
+            Semantic::Usage => "USAGE",
+        }
+    }
+}
+
+/// lpm 统一错误类型。
+///
+/// 宪法二（宁可拒绝，不可静默降级）：每个错误都必须携带**可执行的指路信息**
+/// （等价原生命令或替代动词），而不是只说一句“失败了”。
+#[derive(Debug, Clone)]
+pub enum LpmError {
+    /// §2.5 需要 root 但当前非 root
+    RootRequired { command: String },
+    /// §7.2 核心模块 ELF 缺失
+    ModuleMissing { module: String, path: String },
+    /// §6.3 占位模块 / 功能未实现
+    NotImplemented { what: String, note: String },
+    /// §3.5 / §6.3 当前发行版不在白名单
+    UnsupportedSystem { detail: String },
+    /// 用法错误（§6.2 EX_USAGE）
+    Usage { msg: String, hint: String },
+    /// 包不存在（§6.2 EX_NOT_FOUND）
+    NotFound { msg: String, hint: String },
+    /// 后端执行失败（§6.2 EX_ERROR）
+    Backend { msg: String, hint: String },
+    /// 部分完成（§6.2 EX_PARTIAL）
+    Partial { msg: String, hint: String },
+    /// 用户中断（§6.2 EX_INTERRUPTED）
+    Interrupted,
+    /// §2.4 透传槽：原样转发后端退出码
+    NativeExit { rc: i32 },
+    /// 本地 IO 失败
+    Io { msg: String },
+}
+
+impl LpmError {
+    /// 错误码 → 退出码
+    pub fn exit_code(&self) -> i32 {
+        match self {
+            LpmError::RootRequired { .. } => code::E_ROOT_REQUIRED,
+            LpmError::ModuleMissing { .. } => code::E_MODULE_MISSING,
+            LpmError::NotImplemented { .. } => code::E_NOT_IMPLEMENTED,
+            LpmError::UnsupportedSystem { .. } => code::E_UNSUPPORTED_SYSTEM,
+            LpmError::Usage { .. } => exit::EX_USAGE,
+            LpmError::NotFound { .. } => exit::EX_NOT_FOUND,
+            LpmError::Backend { .. } => exit::EX_ERROR,
+            LpmError::Partial { .. } => exit::EX_PARTIAL,
+            LpmError::Interrupted => exit::EX_INTERRUPTED,
+            LpmError::NativeExit { rc } => *rc,
+            LpmError::Io { .. } => exit::EX_ERROR,
+        }
+    }
+
+    /// §6.3 错误码符号名（`--help-codes` 输出用）
+    pub fn code_name(&self) -> &'static str {
+        match self {
+            LpmError::RootRequired { .. } => "E_ROOT_REQUIRED",
+            LpmError::ModuleMissing { .. } => "E_MODULE_MISSING",
+            LpmError::NotImplemented { .. } => "E_NOT_IMPLEMENTED",
+            LpmError::UnsupportedSystem { .. } => "E_UNSUPPORTED_SYSTEM",
+            LpmError::Usage { .. } => "EX_USAGE",
+            LpmError::NotFound { .. } => "EX_NOT_FOUND",
+            LpmError::Backend { .. } => "EX_ERROR",
+            LpmError::Partial { .. } => "EX_PARTIAL",
+            LpmError::Interrupted => "EX_INTERRUPTED",
+            LpmError::NativeExit { .. } => "EX_NATIVE",
+            LpmError::Io { .. } => "EX_ERROR",
+        }
+    }
+
+    /// 主错误文案（`[X] ...` 行）
+    pub fn message(&self) -> String {
+        match self {
+            LpmError::RootRequired { command } => format!(
+                "该操作需要管理员权限，当前不是 root。\n    请使用: sudo lpm {command}"
+            ),
+            LpmError::ModuleMissing { module, path } => format!(
+                "核心模块缺失: {module}（期望位置 {path}）\n    请用包管理器重装 lpm-rs 以补齐模块（自动恢复工具 1.x 提供）"
+            ),
+            LpmError::NotImplemented { what, note } => format!("{what}\n    {note}"),
+            LpmError::UnsupportedSystem { detail } => detail.to_string(),
+            LpmError::Usage { msg, .. } => msg.clone(),
+            LpmError::NotFound { msg, .. } => msg.clone(),
+            LpmError::Backend { msg, .. } => msg.clone(),
+            LpmError::Partial { msg, .. } => msg.clone(),
+            LpmError::Interrupted => "操作被中断（SIGINT/SIGTERM）。".to_string(),
+            LpmError::NativeExit { rc } => format!("原生命令返回退出码 {rc}。"),
+            LpmError::Io { msg } => format!("本地 IO 失败: {msg}"),
+        }
+    }
+
+    /// 指路信息（`[!] ...` 行）。宪法一：简化但不遮蔽。
+    pub fn hint(&self) -> Option<String> {
+        match self {
+            LpmError::Usage { hint, .. }
+            | LpmError::NotFound { hint, .. }
+            | LpmError::Backend { hint, .. }
+            | LpmError::Partial { hint, .. } => {
+                if hint.is_empty() {
+                    None
+                } else {
+                    Some(hint.clone())
+                }
+            }
+            _ => None,
+        }
+    }
+}
+
+impl fmt::Display for LpmError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{}", self.message())
+    }
+}
+
+impl std::error::Error for LpmError {}
+
+impl From<std::io::Error> for LpmError {
+    fn from(e: std::io::Error) -> Self {
+        LpmError::Io { msg: e.to_string() }
+    }
+}
+
+pub type Result<T> = std::result::Result<T, LpmError>;
+
+/// 便捷构造
+pub fn usage(msg: impl Into<String>, hint: impl Into<String>) -> LpmError {
+    LpmError::Usage {
+        msg: msg.into(),
+        hint: hint.into(),
+    }
+}
+
+pub fn not_found(msg: impl Into<String>, hint: impl Into<String>) -> LpmError {
+    LpmError::NotFound {
+        msg: msg.into(),
+        hint: hint.into(),
+    }
+}
+
+pub fn backend_err(msg: impl Into<String>, hint: impl Into<String>) -> LpmError {
+    LpmError::Backend {
+        msg: msg.into(),
+        hint: hint.into(),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn semantic_exit_codes_match_spec_table() {
+        // §6.2 对外退出码表
+        assert_eq!(Semantic::Ok.exit_code(), 0);
+        assert_eq!(Semantic::Error.exit_code(), 1);
+        assert_eq!(Semantic::Usage.exit_code(), 2);
+        assert_eq!(Semantic::NotFound.exit_code(), 3);
+        assert_eq!(Semantic::Partial.exit_code(), 4);
+        assert_eq!(Semantic::Interrupted.exit_code(), 130);
+    }
+
+    #[test]
+    fn rust_error_codes_do_not_collide_with_exit_table() {
+        let codes = [
+            code::E_ROOT_REQUIRED,
+            code::E_MODULE_MISSING,
+            code::E_NOT_IMPLEMENTED,
+            code::E_UNSUPPORTED_SYSTEM,
+        ];
+        for c in codes {
+            assert!(
+                (10..=13).contains(&c),
+                "§6.3 错误码必须落在 10..=13，实际 {c}"
+            );
+            assert!(
+                !matches!(c, 0 | 1 | 2 | 3 | 4 | 130),
+                "§6.3 错误码与 §6.2 退出码撞号: {c}"
+            );
+        }
+    }
+
+    #[test]
+    fn error_carries_actionable_hint() {
+        let e = not_found("包不存在", "请用 lpm se 搜索");
+        assert_eq!(e.exit_code(), 3);
+        assert_eq!(e.hint().as_deref(), Some("请用 lpm se 搜索"));
+    }
+}

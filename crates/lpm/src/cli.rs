@@ -1,1 +1,232 @@
-Ly8hIMKnMi4yIOWFqOWxgOWPguaVsOino+aekAovLyEKLy8hIGBgYHRleHQKLy8hIGxwbSBbLS1iYWNrZW5kIDxuYW1lPl0gWy0tY2hvb3NlfC1jXSBbLS1kcnktcnVuXSBbLS15ZXN8LXldIDxjb21tYW5kPiBbYXJncy4uLl0KLy8hIGBgYAovLyEKLy8hIOino+aekOinhOWIme+8mgovLyEgLSDlhajlsYDml5fmoIflj6rlh7rnjrDlnKgqKuWRveS7pOS5i+WJjSoq77yb5ZG95Luk5LmL5ZCO55qE5Y+C5pWw5Y6f5qC35Lqk57uZ5ZG95Luk5qih5Z2XCi8vISAgIO+8iMKnMi40IOmAj+S8oOanveWwpOWFtumHjeimge+8mmBscG0gbmF0aXZlIC1TeXVgIOW/hemhu+WOn+agt+i9rOWPke+8iQovLyEgLSBgLS1gIOS5i+WQjuS4gOW+i+inhuS4uuWRveS7pOWPguaVsAoKdXNlIGxwbV9jb3JlOjplcnJvcjo6e3VzYWdlLCBSZXN1bHR9Owp1c2UgbHBtX2NvcmU6Om91dDo6Q29sb3JNb2RlOwoKLy8vIOino+aekOe7k+aenAojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIERlZmF1bHQpXQpwdWIgc3RydWN0IENsaSB7CiAgICAvLy8gYC0tYmFja2VuZCA8bmFtZT5gCiAgICBwdWIgYmFja2VuZDogT3B0aW9uPFN0cmluZz4sCiAgICAvLy8gYC0tY2hvb3NlYCAvIGAtY2AKICAgIHB1YiBjaG9vc2U6IGJvb2wsCiAgICAvLy8gYC0tZHJ5LXJ1bmAKICAgIHB1YiBkcnlfcnVuOiBib29sLAogICAgLy8vIGAtLXllc2AgLyBgLXlg77yIwqczLjLvvJrnm7TmjqXmmKDlsITkuLrlkI7nq6/pnZ7kuqTkupLlj4LmlbDvvIkKICAgIHB1YiB5ZXM6IGJvb2wsCiAgICAvLy8gYC0tdmVyYm9zZWAKICAgIHB1YiB2ZXJib3NlOiBib29sLAogICAgLy8vIGAtLWNvbG9yYCAvIGAtLW5vLWNvbG9yYAogICAgcHViIGNvbG9yOiBPcHRpb248Q29sb3JNb2RlPiwKICAgIC8vLyBgLWhgIC8gYC0taGVscGAKICAgIHB1YiBoZWxwOiBib29sLAogICAgLy8vIGAtLWhlbHAtY29kZXNgCiAgICBwdWIgaGVscF9jb2RlczogYm9vbCwKICAgIC8vLyBgLXZgIC8gYC0tdmVyc2lvbmAKICAgIHB1YiB2ZXJzaW9uOiBib29sLAogICAgLy8vIGAtZnJgIC8gYC0tZmlsZS1yZWNvdmVyeWAKICAgIHB1YiBmaWxlX3JlY292ZXJ5OiBib29sLAogICAgLy8vIOWRveS7pOWQjQogICAgcHViIGNvbW1hbmQ6IE9wdGlvbjxTdHJpbmc+LAogICAgLy8vIOWRveS7pOWPguaVsO+8iOWOn+agt++8iQogICAgcHViIGFyZ3M6IFZlYzxTdHJpbmc+LAp9CgovLy8g6Kej5p6Q5ZG95Luk6KGMCnB1YiBmbiBwYXJzZShhcmd2OiAmW1N0cmluZ10pIC0+IFJlc3VsdDxDbGk+IHsKICAgIGxldCBtdXQgY2xpID0gQ2xpOjpkZWZhdWx0KCk7CiAgICBsZXQgbXV0IGkgPSAwdXNpemU7CiAgICBsZXQgbXV0IHJlc3RfbW9kZSA9IGZhbHNlOwoKICAgIHdoaWxlIGkgPCBhcmd2LmxlbigpIHsKICAgICAgICBsZXQgYSA9IGFyZ3ZbaV0uYXNfc3RyKCk7CgogICAgICAgIGlmIHJlc3RfbW9kZSB7CiAgICAgICAgICAgIC8vIGAtLWAg5LmL5ZCO77ya5ZG95Luk5ZCNICsg5Y+C5pWwCiAgICAgICAgICAgIGlmIGNsaS5jb21tYW5kLmlzX25vbmUoKSB7CiAgICAgICAgICAgICAgICBjbGkuY29tbWFuZCA9IFNvbWUoYS50b19zdHJpbmcoKSk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjbGkuYXJncy5wdXNoKGEudG9fc3RyaW5nKCkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQoKICAgICAgICBtYXRjaCBhIHsKICAgICAgICAgICAgIi0tIiA9PiB7CiAgICAgICAgICAgICAgICByZXN0X21vZGUgPSB0cnVlOwogICAgICAgICAgICAgICAgaSArPSAxOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgIi1oIiB8ICItLWhlbHAiID0+IHsKICAgICAgICAgICAgICAgIGNsaS5oZWxwID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgICItLWhlbHAtY29kZXMiID0+IHsKICAgICAgICAgICAgICAgIGNsaS5oZWxwX2NvZGVzID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgICItdiIgfCAiLS12ZXJzaW9uIiA9PiB7CiAgICAgICAgICAgICAgICBjbGkudmVyc2lvbiA9IHRydWU7CiAgICAgICAgICAgICAgICBpICs9IDE7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICAiLWMiIHwgIi0tY2hvb3NlIiA9PiB7CiAgICAgICAgICAgICAgICBjbGkuY2hvb3NlID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgICItLWRyeS1ydW4iID0+IHsKICAgICAgICAgICAgICAgIGNsaS5kcnlfcnVuID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgICIteSIgfCAiLS15ZXMiID0+IHsKICAgICAgICAgICAgICAgIC8vIMKnMy4y77yaLS15ZXMvLXkg55u05o6l5pig5bCE5Li65ZCO56uv6Z2e5Lqk5LqS5Y+C5pWwCiAgICAgICAgICAgICAgICBjbGkueWVzID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgICItLXZlcmJvc2UiID0+IHsKICAgICAgICAgICAgICAgIGNsaS52ZXJib3NlID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgICItLWNvbG9yIiA9PiB7CiAgICAgICAgICAgICAgICBjbGkuY29sb3IgPSBTb21lKENvbG9yTW9kZTo6QWx3YXlzKTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgICItLW5vLWNvbG9yIiA9PiB7CiAgICAgICAgICAgICAgICBjbGkuY29sb3IgPSBTb21lKENvbG9yTW9kZTo6TmV2ZXIpOwogICAgICAgICAgICAgICAgaSArPSAxOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgIi1mciIgfCAiLS1maWxlLXJlY292ZXJ5IiA9PiB7CiAgICAgICAgICAgICAgICBjbGkuZmlsZV9yZWNvdmVyeSA9IHRydWU7CiAgICAgICAgICAgICAgICBpICs9IDE7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICAiLS1iYWNrZW5kIiA9PiB7CiAgICAgICAgICAgICAgICBsZXQgdiA9IGFyZ3YuZ2V0KGkgKyAxKS5va19vcl9lbHNlKHx8IHsKICAgICAgICAgICAgICAgICAgICB1c2FnZSgKICAgICAgICAgICAgICAgICAgICAgICAgIi0tYmFja2VuZCDpnIDopoHkuIDkuKrlkI7nq6/lkI3jgIIiLAogICAgICAgICAgICAgICAgICAgICAgICAi55So5rOVOiBscG0gLS1iYWNrZW5kIDx6eXBwZXJ8cGFjbWFuPiA8Y29tbWFuZD4iLAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0pPzsKICAgICAgICAgICAgICAgIGNsaS5iYWNrZW5kID0gU29tZSh2LmNsb25lKCkpOwogICAgICAgICAgICAgICAgaSArPSAyOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyBpZiBhLnN0YXJ0c193aXRoKCItLWJhY2tlbmQ9IikgPT4gewogICAgICAgICAgICAgICAgY2xpLmJhY2tlbmQgPSBTb21lKGFbIi0tYmFja2VuZD0iLmxlbigpLi5dLnRvX3N0cmluZygpKTsKICAgICAgICAgICAgICAgIGkgKz0gMTsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIF8gaWYgYS5zdGFydHNfd2l0aCgnLScpICYmIGEubGVuKCkgPiAxICYmIGNsaS5jb21tYW5kLmlzX25vbmUoKSA9PiB7CiAgICAgICAgICAgICAgICByZXR1cm4gRXJyKHVzYWdlKAogICAgICAgICAgICAgICAgICAgIGZvcm1hdCEoIuacquefpeaXl+aghzoge2F9IiksCiAgICAgICAgICAgICAgICAgICAgIueUqCBscG0gLS1oZWxwIOafpeeci+WPr+eUqOaXl+agh+OAgiIsCiAgICAgICAgICAgICAgICApKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBfID0+IHsKICAgICAgICAgICAgICAgIC8vIOWRveS7pOWQjSAvIOWRveS7pOWPguaVsAogICAgICAgICAgICAgICAgaWYgY2xpLmNvbW1hbmQuaXNfbm9uZSgpIHsKICAgICAgICAgICAgICAgICAgICBjbGkuY29tbWFuZCA9IFNvbWUoYS50b19zdHJpbmcoKSk7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGNsaS5hcmdzLnB1c2goYS50b19zdHJpbmcoKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpICs9IDE7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvLyDCpzIuMiBgLS1jaG9vc2VgIOS4jiBgLS1iYWNrZW5kYCDkupLmlqXvvIzlkIznu5kg4oaSIOehrOmUmeivrwogICAgaWYgY2xpLmNob29zZSAmJiBjbGkuYmFja2VuZC5pc19zb21lKCkgewogICAgICAgIHJldHVybiBFcnIodXNhZ2UoCiAgICAgICAgICAgICItLWNob29zZSDkuI4gLS1iYWNrZW5kIOS6kuaWpe+8jOS4jeiDveWQjOaXtuS9v+eUqOOAgiIsCiAgICAgICAgICAgICLopoHkuYjlvLrliLbkuqTkupLpgInmi6nvvIzopoHkuYjmmL7lvI/mjIflrprlkI7nq6/jgIIiLAogICAgICAgICkpOwogICAgfQoKICAgIE9rKGNsaSkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgZm4gdihpdGVtczogJlsmc3RyXSkgLT4gVmVjPFN0cmluZz4gewogICAgICAgIGl0ZW1zLml0ZXIoKS5tYXAofHN8IHMudG9fc3RyaW5nKCkpLmNvbGxlY3QoKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHBhcnNlc19nbG9iYWxfZmxhZ3NfYmVmb3JlX2NvbW1hbmQoKSB7CiAgICAgICAgbGV0IGMgPSBwYXJzZSgmdigmWwogICAgICAgICAgICAiLS1iYWNrZW5kIiwKICAgICAgICAgICAgInBhY21hbiIsCiAgICAgICAgICAgICItLWRyeS1ydW4iLAogICAgICAgICAgICAiLS15ZXMiLAogICAgICAgICAgICAiaW5zdGFsbCIsCiAgICAgICAgICAgICJmb28iLAogICAgICAgIF0pKQogICAgICAgIC51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKGMuYmFja2VuZC5hc19kZXJlZigpLCBTb21lKCJwYWNtYW4iKSk7CiAgICAgICAgYXNzZXJ0IShjLmRyeV9ydW4pOwogICAgICAgIGFzc2VydCEoYy55ZXMpOwogICAgICAgIGFzc2VydF9lcSEoYy5jb21tYW5kLmFzX2RlcmVmKCksIFNvbWUoImluc3RhbGwiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShjLmFyZ3MsIHZlYyFbImZvbyIudG9fc3RyaW5nKCldKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBuYXRpdmVfcGFzc3Rocm91Z2hfa2VlcHNfaHlwaGVuX3ZhbHVlcygpIHsKICAgICAgICAvLyDCpzIuNO+8mm5hdGl2ZSDkuYvlkI7nmoTlj4LmlbDlv4Xpobvljp/moLfovazlj5HvvIzkuI3og73ooqvkuLvnqIvluo/lkIPmjokKICAgICAgICBsZXQgYyA9IHBhcnNlKCZ2KCZbIm5hdGl2ZSIsICItU3l1IiwgIi0tZGJhc2UiLCAiL3RtcC94Il0pKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKGMuY29tbWFuZC5hc19kZXJlZigpLCBTb21lKCJuYXRpdmUiKSk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgYy5hcmdzLAogICAgICAgICAgICB2ZWMhWwogICAgICAgICAgICAgICAgIi1TeXUiLnRvX3N0cmluZygpLAogICAgICAgICAgICAgICAgIi0tZGJhc2UiLnRvX3N0cmluZygpLAogICAgICAgICAgICAgICAgIi90bXAveCIudG9fc3RyaW5nKCkKICAgICAgICAgICAgXQogICAgICAgICk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY2hvb3NlX2FuZF9iYWNrZW5kX2FyZV9tdXR1YWxseV9leGNsdXNpdmUoKSB7CiAgICAgICAgbGV0IGUgPSBwYXJzZSgmdigmWyItLWNob29zZSIsICItLWJhY2tlbmQiLCAienlwcGVyIiwgImluZm8iLCAieCJdKSkudW53cmFwX2VycigpOwogICAgICAgIGFzc2VydF9lcSEoZS5leGl0X2NvZGUoKSwgbHBtX2NvcmU6OmVycm9yOjpleGl0OjpFWF9VU0FHRSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZG91YmxlX2Rhc2hfc3RvcHNfZmxhZ19wYXJzaW5nKCkgewogICAgICAgIGxldCBjID0gcGFyc2UoJnYoJlsiaW5mbyIsICItLSIsICItLXdlaXJkLXBrZyJdKSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShjLmNvbW1hbmQuYXNfZGVyZWYoKSwgU29tZSgiaW5mbyIpKTsKICAgICAgICBhc3NlcnRfZXEhKGMuYXJncywgdmVjIVsiLS13ZWlyZC1wa2ciLnRvX3N0cmluZygpXSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYmFja2VuZF9lcXVhbHNfZm9ybV9zdXBwb3J0ZWQoKSB7CiAgICAgICAgbGV0IGMgPSBwYXJzZSgmdigmWyItLWJhY2tlbmQ9cGFjbWFuIiwgImluZm8iLCAieCJdKSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShjLmJhY2tlbmQuYXNfZGVyZWYoKSwgU29tZSgicGFjbWFuIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGZpbGVfcmVjb3ZlcnlfZmxhZ19wYXJzZWQoKSB7CiAgICAgICAgbGV0IGMgPSBwYXJzZSgmdigmWyItZnIiXSkpLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEoYy5maWxlX3JlY292ZXJ5KTsKICAgIH0KfQo=
+//! §2.2 全局参数解析
+//!
+//! ```text
+//! lpm [--backend <name>] [--choose|-c] [--dry-run] [--yes|-y] <command> [args...]
+//! ```
+//!
+//! 解析规则：
+//! - 全局旗标只出现在**命令之前**；命令之后的参数原样交给命令模块
+//!   （§2.4 透传槽尤其重要：`lpm native -Syu` 必须原样转发）
+//! - `--` 之后一律视为命令参数
+
+use lpm_core::error::{usage, Result};
+use lpm_core::out::ColorMode;
+
+/// 解析结果
+#[derive(Debug, Clone, Default)]
+pub struct Cli {
+    /// `--backend <name>`
+    pub backend: Option<String>,
+    /// `--choose` / `-c`
+    pub choose: bool,
+    /// `--dry-run`
+    pub dry_run: bool,
+    /// `--yes` / `-y`（§3.2：直接映射为后端非交互参数）
+    pub yes: bool,
+    /// `--verbose`
+    pub verbose: bool,
+    /// `--color` / `--no-color`
+    pub color: Option<ColorMode>,
+    /// `-h` / `--help`
+    pub help: bool,
+    /// `--help-codes`
+    pub help_codes: bool,
+    /// `-v` / `--version`
+    pub version: bool,
+    /// `-fr` / `--file-recovery`
+    pub file_recovery: bool,
+    /// 命令名
+    pub command: Option<String>,
+    /// 命令参数（原样）
+    pub args: Vec<String>,
+}
+
+/// 解析命令行
+pub fn parse(argv: &[String]) -> Result<Cli> {
+    let mut cli = Cli::default();
+    let mut i = 0usize;
+    let mut rest_mode = false;
+
+    while i < argv.len() {
+        let a = argv[i].as_str();
+
+        if rest_mode {
+            // `--` 之后：命令名 + 参数
+            if cli.command.is_none() {
+                cli.command = Some(a.to_string());
+            } else {
+                cli.args.push(a.to_string());
+            }
+            i += 1;
+            continue;
+        }
+
+        match a {
+            "--" => {
+                rest_mode = true;
+                i += 1;
+                continue;
+            }
+            "-h" | "--help" => {
+                cli.help = true;
+                i += 1;
+                continue;
+            }
+            "--help-codes" => {
+                cli.help_codes = true;
+                i += 1;
+                continue;
+            }
+            "-v" | "--version" => {
+                cli.version = true;
+                i += 1;
+                continue;
+            }
+            "-c" | "--choose" => {
+                cli.choose = true;
+                i += 1;
+                continue;
+            }
+            "--dry-run" => {
+                cli.dry_run = true;
+                i += 1;
+                continue;
+            }
+            "-y" | "--yes" => {
+                // §3.2：--yes/-y 直接映射为后端非交互参数
+                cli.yes = true;
+                i += 1;
+                continue;
+            }
+            "--verbose" => {
+                cli.verbose = true;
+                i += 1;
+                continue;
+            }
+            "--color" => {
+                cli.color = Some(ColorMode::Always);
+                i += 1;
+                continue;
+            }
+            "--no-color" => {
+                cli.color = Some(ColorMode::Never);
+                i += 1;
+                continue;
+            }
+            "-fr" | "--file-recovery" => {
+                cli.file_recovery = true;
+                i += 1;
+                continue;
+            }
+            "--backend" => {
+                let v = argv.get(i + 1).ok_or_else(|| {
+                    usage(
+                        "--backend 需要一个后端名。",
+                        "用法: lpm --backend <zypper|pacman> <command>",
+                    )
+                })?;
+                cli.backend = Some(v.clone());
+                i += 2;
+                continue;
+            }
+            _ if a.starts_with("--backend=") => {
+                cli.backend = Some(a["--backend=".len()..].to_string());
+                i += 1;
+                continue;
+            }
+            _ if a.starts_with('-') && a.len() > 1 && cli.command.is_none() => {
+                return Err(usage(
+                    format!("未知旗标: {a}"),
+                    "用 lpm --help 查看可用旗标。",
+                ));
+            }
+            _ => {
+                // 命令名 / 命令参数
+                if cli.command.is_none() {
+                    cli.command = Some(a.to_string());
+                } else {
+                    cli.args.push(a.to_string());
+                }
+                i += 1;
+                continue;
+            }
+        }
+    }
+
+    // §2.2 `--choose` 与 `--backend` 互斥，同给 → 硬错误
+    if cli.choose && cli.backend.is_some() {
+        return Err(usage(
+            "--choose 与 --backend 互斥，不能同时使用。",
+            "要么强制交互选择，要么显式指定后端。",
+        ));
+    }
+
+    Ok(cli)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn v(items: &[&str]) -> Vec<String> {
+        items.iter().map(|s| s.to_string()).collect()
+    }
+
+    #[test]
+    fn parses_global_flags_before_command() {
+        let c = parse(&v(&[
+            "--backend",
+            "pacman",
+            "--dry-run",
+            "--yes",
+            "install",
+            "foo",
+        ]))
+        .unwrap();
+        assert_eq!(c.backend.as_deref(), Some("pacman"));
+        assert!(c.dry_run);
+        assert!(c.yes);
+        assert_eq!(c.command.as_deref(), Some("install"));
+        assert_eq!(c.args, vec!["foo".to_string()]);
+    }
+
+    #[test]
+    fn native_passthrough_keeps_hyphen_values() {
+        // §2.4：native 之后的参数必须原样转发，不能被主程序吃掉
+        let c = parse(&v(&["native", "-Syu", "--dbase", "/tmp/x"])).unwrap();
+        assert_eq!(c.command.as_deref(), Some("native"));
+        assert_eq!(
+            c.args,
+            vec![
+                "-Syu".to_string(),
+                "--dbase".to_string(),
+                "/tmp/x".to_string()
+            ]
+        );
+    }
+
+    #[test]
+    fn choose_and_backend_are_mutually_exclusive() {
+        let e = parse(&v(&["--choose", "--backend", "zypper", "info", "x"])).unwrap_err();
+        assert_eq!(e.exit_code(), lpm_core::error::exit::EX_USAGE);
+    }
+
+    #[test]
+    fn double_dash_stops_flag_parsing() {
+        let c = parse(&v(&["info", "--", "--weird-pkg"])).unwrap();
+        assert_eq!(c.command.as_deref(), Some("info"));
+        assert_eq!(c.args, vec!["--weird-pkg".to_string()]);
+    }
+
+    #[test]
+    fn backend_equals_form_supported() {
+        let c = parse(&v(&["--backend=pacman", "info", "x"])).unwrap();
+        assert_eq!(c.backend.as_deref(), Some("pacman"));
+    }
+
+    #[test]
+    fn file_recovery_flag_parsed() {
+        let c = parse(&v(&["-fr"])).unwrap();
+        assert!(c.file_recovery);
+    }
+}

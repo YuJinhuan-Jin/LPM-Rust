@@ -1,1 +1,157 @@
-Ly8hIOi+k+WHuuWxgu+8iOWvueW6lCBTaGVsbCDniYggYHNheSgpL3NheV9lcnIoKS9zYXlfd2FybigpL3NheV9pbmZvKCkvc2F5X2hpbnQoKS9zYXlfZGVidWcoKWDvvIkKLy8hCi8vISDnuqblrprvvJoKLy8hIC0gYFtYXWAg6ZSZ6K+v77yIc3RkZXJy77yJCi8vISAtIGBbIV1gIOaPkOekuiAvIOaMh+i3r++8iHN0ZGVycu+8jFNoZWxsIOeJiOmHjCBgWyFdYCDlkIzml7bnlKjkuo4gd2FybiDkuI4gaGludO+8iQovLyEgLSBgW2ldYCDkuIDoiKzkv6Hmga/vvIhzdGRvdXTvvIkKLy8hIC0gYFtkXWAg6LCD6K+V5L+h5oGv77yIc3Rkb3V077yM5LuFIGAtLXZlcmJvc2Vg77yJCi8vIQovLyEgwqcyLjIgYC0tY29sb3IvLS1uby1jb2xvcmDvvJphdXRv77yIVFRZIOaXtuS4iuiJsu+8iSAvIGFsd2F5cyAvIG5ldmVy44CCCgp1c2Ugc3RkOjppbzo6V3JpdGU7CnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0Jvb2wsIEF0b21pY1U4LCBPcmRlcmluZ307CgovLy8g6aKc6Imy5qih5byPCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSldCnB1YiBlbnVtIENvbG9yTW9kZSB7CiAgICAvLy8g5oyJIFRUWSDoh6rliqjliKTmlq0KICAgIEF1dG8sCiAgICAvLy8g5aeL57uI5LiK6ImyCiAgICBBbHdheXMsCiAgICAvLy8g5LuO5LiN5LiK6ImyCiAgICBOZXZlciwKfQoKaW1wbCBDb2xvck1vZGUgewogICAgcHViIGZuIHBhcnNlKHM6ICZzdHIpIC0+IE9wdGlvbjxDb2xvck1vZGU+IHsKICAgICAgICBtYXRjaCBzIHsKICAgICAgICAgICAgImF1dG8iID0+IFNvbWUoQ29sb3JNb2RlOjpBdXRvKSwKICAgICAgICAgICAgImFsd2F5cyIgfCAieWVzIiB8ICJvbiIgPT4gU29tZShDb2xvck1vZGU6OkFsd2F5cyksCiAgICAgICAgICAgICJuZXZlciIgfCAibm8iIHwgIm9mZiIgPT4gU29tZShDb2xvck1vZGU6Ok5ldmVyKSwKICAgICAgICAgICAgXyA9PiBOb25lLAogICAgICAgIH0KICAgIH0KICAgIHB1YiBmbiBuYW1lKHNlbGYpIC0+ICYnc3RhdGljIHN0ciB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIENvbG9yTW9kZTo6QXV0byA9PiAiYXV0byIsCiAgICAgICAgICAgIENvbG9yTW9kZTo6QWx3YXlzID0+ICJhbHdheXMiLAogICAgICAgICAgICBDb2xvck1vZGU6Ok5ldmVyID0+ICJuZXZlciIsCiAgICAgICAgfQogICAgfQp9CgpzdGF0aWMgQ09MT1JfTU9ERTogQXRvbWljVTggPSBBdG9taWNVODo6bmV3KDApOyAvLyAwPWF1dG8gMT1hbHdheXMgMj1uZXZlcgpzdGF0aWMgVkVSQk9TRTogQXRvbWljQm9vbCA9IEF0b21pY0Jvb2w6Om5ldyhmYWxzZSk7CgpwdWIgZm4gc2V0X2NvbG9yX21vZGUobW9kZTogQ29sb3JNb2RlKSB7CiAgICBDT0xPUl9NT0RFLnN0b3JlKAogICAgICAgIG1hdGNoIG1vZGUgewogICAgICAgICAgICBDb2xvck1vZGU6OkF1dG8gPT4gMCwKICAgICAgICAgICAgQ29sb3JNb2RlOjpBbHdheXMgPT4gMSwKICAgICAgICAgICAgQ29sb3JNb2RlOjpOZXZlciA9PiAyLAogICAgICAgIH0sCiAgICAgICAgT3JkZXJpbmc6OlJlbGF4ZWQsCiAgICApOwp9CgpwdWIgZm4gc2V0X3ZlcmJvc2Uob246IGJvb2wpIHsKICAgIFZFUkJPU0Uuc3RvcmUob24sIE9yZGVyaW5nOjpSZWxheGVkKTsKfQoKcHViIGZuIGlzX3ZlcmJvc2UoKSAtPiBib29sIHsKICAgIFZFUkJPU0UubG9hZChPcmRlcmluZzo6UmVsYXhlZCkKfQoKLy8vIOaYr+WQpui+k+WHuuminOiJsgpwdWIgZm4gY29sb3JfZW5hYmxlZCgpIC0+IGJvb2wgewogICAgbWF0Y2ggQ09MT1JfTU9ERS5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSB7CiAgICAgICAgMSA9PiB0cnVlLAogICAgICAgIDIgPT4gZmFsc2UsCiAgICAgICAgXyA9PiBjcmF0ZTo6dGVybTo6aXNfdHR5KGNyYXRlOjp0ZXJtOjpTVERPVVRfRklMRU5PKSwKICAgIH0KfQoKZm4gcGFpbnQoY29kZTogJnN0ciwgdGV4dDogJnN0cikgLT4gU3RyaW5nIHsKICAgIGlmIGNvbG9yX2VuYWJsZWQoKSB7CiAgICAgICAgZm9ybWF0ISgiXHgxYlt7Y29kZX1te3RleHR9XHgxYlswbSIpCiAgICB9IGVsc2UgewogICAgICAgIHRleHQudG9fc3RyaW5nKCkKICAgIH0KfQoKLy8vIOS4gOiIrOS/oeaBr++8iHN0ZG91dO+8iQpwdWIgZm4gaW5mbyhtc2c6IGltcGwgQXNSZWY8c3RyPikgewogICAgbGV0IG1zZyA9IG1zZy5hc19yZWYoKTsKICAgIGxldCBtdXQgb3V0ID0gc3RkOjppbzo6c3Rkb3V0KCkubG9jaygpOwogICAgbGV0IF8gPSB3cml0ZWxuIShvdXQsICJ7fSIsIHBhaW50KCIzNiIsICZmb3JtYXQhKCJbaV0ge21zZ30iKSkpOwp9CgovLy8g5o+Q56S6IC8g5oyH6Lev77yIc3RkZXJy77yJCi8vLwovLy8g5a6q5rOV5LiA77ya566A5YyW5L2G5LiN6YGu6JS9IOKAlOKAlCDmjIfot6/kv6Hmga/lv4XpobvlkYror4nnlKjmiLfkuIvkuIDmraXor6XmlbLku4DkuYjjgIIKcHViIGZuIGhpbnQobXNnOiBpbXBsIEFzUmVmPHN0cj4pIHsKICAgIGxldCBtc2cgPSBtc2cuYXNfcmVmKCk7CiAgICBsZXQgbXV0IGVyciA9IHN0ZDo6aW86OnN0ZGVycigpLmxvY2soKTsKICAgIGxldCBfID0gd3JpdGVsbiEoZXJyLCAie30iLCBwYWludCgiMzMiLCAmZm9ybWF0ISgiWyFdIHttc2d9IikpKTsKfQoKLy8vIOitpuWRiu+8iHN0ZGVycu+8iQpwdWIgZm4gd2Fybihtc2c6IGltcGwgQXNSZWY8c3RyPikgewogICAgbGV0IG1zZyA9IG1zZy5hc19yZWYoKTsKICAgIGxldCBtdXQgZXJyID0gc3RkOjppbzo6c3RkZXJyKCkubG9jaygpOwogICAgbGV0IF8gPSB3cml0ZWxuIShlcnIsICJ7fSIsIHBhaW50KCIzMyIsICZmb3JtYXQhKCJbIV0ge21zZ30iKSkpOwp9CgovLy8g6ZSZ6K+v77yIc3RkZXJy77yJCnB1YiBmbiBlcnJvcihtc2c6IGltcGwgQXNSZWY8c3RyPikgewogICAgbGV0IG1zZyA9IG1zZy5hc19yZWYoKTsKICAgIGxldCBtdXQgZXJyID0gc3RkOjppbzo6c3RkZXJyKCkubG9jaygpOwogICAgbGV0IF8gPSB3cml0ZWxuIShlcnIsICJ7fSIsIHBhaW50KCIzMSIsICZmb3JtYXQhKCJbWF0ge21zZ30iKSkpOwp9CgovLy8g6LCD6K+V5L+h5oGv77yIc3Rkb3V077yM5LuFIGAtLXZlcmJvc2Vg77yJCnB1YiBmbiBkZWJ1Zyhtc2c6IGltcGwgQXNSZWY8c3RyPikgewogICAgbGV0IG1zZyA9IG1zZy5hc19yZWYoKTsKICAgIGlmIGlzX3ZlcmJvc2UoKSB7CiAgICAgICAgbGV0IG11dCBvdXQgPSBzdGQ6OmlvOjpzdGRvdXQoKS5sb2NrKCk7CiAgICAgICAgbGV0IF8gPSB3cml0ZWxuIShvdXQsICJ7fSIsIHBhaW50KCI5MCIsICZmb3JtYXQhKCJbZF0ge21zZ30iKSkpOwogICAgfQp9CgovLy8g5Y6f5qC36L6T5Ye677yIc3Rkb3V077yJ77yM55So5LqO6YCP5Lyg5ZCO56uv6L6T5Ye6CnB1YiBmbiByYXcobGluZTogaW1wbCBBc1JlZjxzdHI+KSB7CiAgICBsZXQgbGluZSA9IGxpbmUuYXNfcmVmKCk7CiAgICBsZXQgbXV0IG91dCA9IHN0ZDo6aW86OnN0ZG91dCgpLmxvY2soKTsKICAgIGxldCBfID0gd3JpdGVsbiEob3V0LCAie2xpbmV9Iik7Cn0KCi8vLyDljp/moLfovpPlh7rliLAgc3RkZXJyCnB1YiBmbiByYXdfZXJyKGxpbmU6IGltcGwgQXNSZWY8c3RyPikgewogICAgbGV0IGxpbmUgPSBsaW5lLmFzX3JlZigpOwogICAgbGV0IG11dCBlcnIgPSBzdGQ6OmlvOjpzdGRlcnIoKS5sb2NrKCk7CiAgICBsZXQgXyA9IHdyaXRlbG4hKGVyciwgIntsaW5lfSIpOwp9CgovLy8g5omT5Y2w6ZSZ6K+vICsg5oyH6Lev77yITHBtRXJyb3Ig55qE57uf5LiA5ZGI546w77yJCnB1YiBmbiByZXBvcnRfZXJyb3IoZTogJmNyYXRlOjplcnJvcjo6THBtRXJyb3IpIHsKICAgIGVycm9yKGUubWVzc2FnZSgpKTsKICAgIGlmIGxldCBTb21lKGgpID0gZS5oaW50KCkgewogICAgICAgIGhpbnQoJmgpOwogICAgfQp9CgovLy8g5omT5Y2w5LiA5q615bimIGAgICAgfCBgIOWJjee8gOeahOS4iuS4i+aWh++8iMKnNS4xIOWxgjMg5LqL5ZCO6Kej5p6Q77yJCnB1YiBmbiBjb250ZXh0X2Jsb2NrKHRleHQ6ICZzdHIsIG1heF9saW5lczogdXNpemUpIHsKICAgIGxldCBtdXQgbiA9IDB1c2l6ZTsKICAgIGZvciBsaW5lIGluIHRleHQubGluZXMoKSB7CiAgICAgICAgaWYgbiA+PSBtYXhfbGluZXMgewogICAgICAgICAgICBicmVhazsKICAgICAgICB9CiAgICAgICAgbGV0IGxpbmUgPSBsaW5lLnRyaW1fZW5kKCk7CiAgICAgICAgaWYgbGluZS5pc19lbXB0eSgpIHsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIHJhd19lcnIoZm9ybWF0ISgiICAgIHwge2xpbmV9IikpOwogICAgICAgIG4gKz0gMTsKICAgIH0KfQo=
+//! 输出层（对应 Shell 版 `say()/say_err()/say_warn()/say_info()/say_hint()/say_debug()`）
+//!
+//! 约定：
+//! - `[X]` 错误（stderr）
+//! - `[!]` 提示 / 指路（stderr，Shell 版里 `[!]` 同时用于 warn 与 hint）
+//! - `[i]` 一般信息（stdout）
+//! - `[d]` 调试信息（stdout，仅 `--verbose`）
+//!
+//! §2.2 `--color/--no-color`：auto（TTY 时上色） / always / never。
+
+use std::io::Write;
+use std::sync::atomic::{AtomicBool, AtomicU8, Ordering};
+
+/// 颜色模式
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum ColorMode {
+    /// 按 TTY 自动判断
+    Auto,
+    /// 始终上色
+    Always,
+    /// 从不上色
+    Never,
+}
+
+impl ColorMode {
+    pub fn parse(s: &str) -> Option<ColorMode> {
+        match s {
+            "auto" => Some(ColorMode::Auto),
+            "always" | "yes" | "on" => Some(ColorMode::Always),
+            "never" | "no" | "off" => Some(ColorMode::Never),
+            _ => None,
+        }
+    }
+    pub fn name(self) -> &'static str {
+        match self {
+            ColorMode::Auto => "auto",
+            ColorMode::Always => "always",
+            ColorMode::Never => "never",
+        }
+    }
+}
+
+static COLOR_MODE: AtomicU8 = AtomicU8::new(0); // 0=auto 1=always 2=never
+static VERBOSE: AtomicBool = AtomicBool::new(false);
+
+pub fn set_color_mode(mode: ColorMode) {
+    COLOR_MODE.store(
+        match mode {
+            ColorMode::Auto => 0,
+            ColorMode::Always => 1,
+            ColorMode::Never => 2,
+        },
+        Ordering::Relaxed,
+    );
+}
+
+pub fn set_verbose(on: bool) {
+    VERBOSE.store(on, Ordering::Relaxed);
+}
+
+pub fn is_verbose() -> bool {
+    VERBOSE.load(Ordering::Relaxed)
+}
+
+/// 是否输出颜色
+pub fn color_enabled() -> bool {
+    match COLOR_MODE.load(Ordering::Relaxed) {
+        1 => true,
+        2 => false,
+        _ => crate::term::is_tty(crate::term::STDOUT_FILENO),
+    }
+}
+
+fn paint(code: &str, text: &str) -> String {
+    if color_enabled() {
+        format!("\x1b[{code}m{text}\x1b[0m")
+    } else {
+        text.to_string()
+    }
+}
+
+/// 一般信息（stdout）
+pub fn info(msg: impl AsRef<str>) {
+    let msg = msg.as_ref();
+    let mut out = std::io::stdout().lock();
+    let _ = writeln!(out, "{}", paint("36", &format!("[i] {msg}")));
+}
+
+/// 提示 / 指路（stderr）
+///
+/// 宪法一：简化但不遮蔽 —— 指路信息必须告诉用户下一步该敲什么。
+pub fn hint(msg: impl AsRef<str>) {
+    let msg = msg.as_ref();
+    let mut err = std::io::stderr().lock();
+    let _ = writeln!(err, "{}", paint("33", &format!("[!] {msg}")));
+}
+
+/// 警告（stderr）
+pub fn warn(msg: impl AsRef<str>) {
+    let msg = msg.as_ref();
+    let mut err = std::io::stderr().lock();
+    let _ = writeln!(err, "{}", paint("33", &format!("[!] {msg}")));
+}
+
+/// 错误（stderr）
+pub fn error(msg: impl AsRef<str>) {
+    let msg = msg.as_ref();
+    let mut err = std::io::stderr().lock();
+    let _ = writeln!(err, "{}", paint("31", &format!("[X] {msg}")));
+}
+
+/// 调试信息（stdout，仅 `--verbose`）
+pub fn debug(msg: impl AsRef<str>) {
+    let msg = msg.as_ref();
+    if is_verbose() {
+        let mut out = std::io::stdout().lock();
+        let _ = writeln!(out, "{}", paint("90", &format!("[d] {msg}")));
+    }
+}
+
+/// 原样输出（stdout），用于透传后端输出
+pub fn raw(line: impl AsRef<str>) {
+    let line = line.as_ref();
+    let mut out = std::io::stdout().lock();
+    let _ = writeln!(out, "{line}");
+}
+
+/// 原样输出到 stderr
+pub fn raw_err(line: impl AsRef<str>) {
+    let line = line.as_ref();
+    let mut err = std::io::stderr().lock();
+    let _ = writeln!(err, "{line}");
+}
+
+/// 打印错误 + 指路（LpmError 的统一呈现）
+pub fn report_error(e: &crate::error::LpmError) {
+    error(e.message());
+    if let Some(h) = e.hint() {
+        hint(&h);
+    }
+}
+
+/// 打印一段带 `    | ` 前缀的上下文（§5.1 层3 事后解析）
+pub fn context_block(text: &str, max_lines: usize) {
+    let mut n = 0usize;
+    for line in text.lines() {
+        if n >= max_lines {
+            break;
+        }
+        let line = line.trim_end();
+        if line.is_empty() {
+            continue;
+        }
+        raw_err(format!("    | {line}"));
+        n += 1;
+    }
+}

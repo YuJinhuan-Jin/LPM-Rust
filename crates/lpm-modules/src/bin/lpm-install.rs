@@ -1,1 +1,20 @@
-Ly8hIGBscG0taW5zdGFsbGAg5qih5Z2X77yawqcyLjEgaW5zdGFsbCAvIGluCgp1c2UgbHBtX2NvcmU6Om9wczsKdXNlIGxwbV9tb2R1bGVzOjp7YXBwbHlfZmxhZ3MsIHBhcnNlX2FyZ3MsIHJ1bl9tb2R1bGV9OwoKZm4gbWFpbigpIHsKICAgIHJ1bl9tb2R1bGUofGN0eHwgewogICAgICAgIGxldCBhcmd2OiBWZWM8U3RyaW5nPiA9IHN0ZDo6ZW52OjphcmdzKCkuc2tpcCgxKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IGFyZ3MgPSBwYXJzZV9hcmdzKCZhcmd2KT87CiAgICAgICAgaWYgYXJncy5mbGFncy5oZWxwIHsKICAgICAgICAgICAgbHBtX2NvcmU6Om91dDo6cmF3KCLnlKjms5U6IGxwbSBpbnN0YWxsIDzljIXlkI0uLi4+Iik7CiAgICAgICAgICAgIGxwbV9jb3JlOjpvdXQ6OnJhdygiICAgIOWuieijhei9r+S7tuWMhe+8iOepuuagvOWIhumalOWkmuWMhe+8ieOAguetieS7t+WOn+eUn+WRveS7pDoiKTsKICAgICAgICAgICAgbHBtX2NvcmU6Om91dDo6cmF3KCIgICAgICB6eXBwZXIgaW4gPOWMheWQjS4uLj4gICAvICAgcGFjbWFuIC1TIDzljIXlkI0uLi4+Iik7CiAgICAgICAgICAgIHJldHVybiBPaygoKSk7CiAgICAgICAgfQogICAgICAgIGxldCBtdXQgY3R4ID0gY3R4LmNsb25lKCk7CiAgICAgICAgYXBwbHlfZmxhZ3MoJm11dCBjdHgsICZhcmdzLmZsYWdzKTsKICAgICAgICBvcHM6Omluc3RhbGwoJmN0eCwgYXJncy5wb3NpdGlvbmFsKQogICAgfSk7Cn0K
+//! `lpm-install` 模块：§2.1 install / in
+
+use lpm_core::ops;
+use lpm_modules::{apply_flags, parse_args, run_module};
+
+fn main() {
+    run_module(|ctx| {
+        let argv: Vec<String> = std::env::args().skip(1).collect();
+        let args = parse_args(&argv)?;
+        if args.flags.help {
+            lpm_core::out::raw("用法: lpm install <包名...>");
+            lpm_core::out::raw("    安装软件包（空格分隔多包）。等价原生命令:");
+            lpm_core::out::raw("      zypper in <包名...>   /   pacman -S <包名...>");
+            return Ok(());
+        }
+        let mut ctx = ctx.clone();
+        apply_flags(&mut ctx, &args.flags);
+        ops::install(&ctx, args.positional)
+    });
+}

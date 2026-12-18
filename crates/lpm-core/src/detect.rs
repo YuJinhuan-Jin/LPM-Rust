@@ -1,1 +1,494 @@
-Ly8hIMKnMy4xIOWQjuerr+aOoua1iyDkuI4gwqczLjIg57O757uf55S75YOPCi8vIQovLyEg5Y6f5YiZ77yIwqczLjHvvInvvJoqKuS6jOi/m+WItuWtmOWcqCDiiaAg5ZCO56uv5Y+v55SoKirvvIzmr4/kuKrlgJnpgInlv4XpobvpqoznirbmgIHnm67lvZXmiJbovbvph4/lkb3ku6TjgIIKLy8hIOemgeatoiBgbHMgL3Vzci9iaW4gfCBncmVwYO+8iG5peCDlnKggYC9uaXgvdmFyL25peC9wcm9maWxlcy8qL2JpbmAg562J6Z2e5qCH5YeG6Lev5b6E77yJ44CCCgp1c2UgY3JhdGU6Om9zaW5mbzo6T3NSZWxlYXNlOwp1c2Ugc3RkOjpwYXRoOjpQYXRoOwoKLy8vIMKnMy4xIC8gwqc0IOaUr+aMgeeahOWQjuerr+OAggovLy8KLy8vIOacrOeJiOacrO+8iDI2LjHvvInlj6rlrp7njrAgenlwcGVyIOS4jiBwYWNtYW7vvJthcHQgLyBkbmYgLyBuaXggLyBhcGsg5bGe5LqOCi8vLyDlkI7nu63niYjmnKzojIPlm7TvvIzlh7rnjrDml7bkuIDlvovmjInigJzlt7Lnn6XmnKrlrp7njrDigJ3lpITnkIbvvIjCpzEwLjIgIzfvvInvvIwKLy8vIOe7neS4jeW9k+S9nOW3suaUr+aMgeiHquWKqOmAieS4reOAggojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEsIEhhc2gpXQpwdWIgZW51bSBCYWNrZW5kS2luZCB7CiAgICAvLy8gb3BlblNVU0Ug57O777yITGVhcCAvIFR1bWJsZXdlZWQgLyBTTEVT77yJCiAgICBaeXBwZXIsCiAgICAvLy8gQXJjaCDns7vvvIhBcmNoIC8gQ2FjaHlPUyAvIEVuZGVhdm91ck9TIC8gTWFuamFyb++8iQogICAgUGFjbWFuLAp9CgppbXBsIEJhY2tlbmRLaW5kIHsKICAgIC8vLyDmnKzniYjmnKzlrp7njrDnmoTlkI7nq6/nmb3lkI3ljZUKICAgIHB1YiBjb25zdCBBTEw6IFtCYWNrZW5kS2luZDsgMl0gPSBbQmFja2VuZEtpbmQ6Olp5cHBlciwgQmFja2VuZEtpbmQ6OlBhY21hbl07CgogICAgcHViIGZuIG5hbWUoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgQmFja2VuZEtpbmQ6Olp5cHBlciA9PiAienlwcGVyIiwKICAgICAgICAgICAgQmFja2VuZEtpbmQ6OlBhY21hbiA9PiAicGFjbWFuIiwKICAgICAgICB9CiAgICB9CgogICAgLy8vIOS7juWQjeWtl+ino+aekO+8iOWPquaOpeWPl+eZveWQjeWNle+8iQogICAgcHViIGZuIGZyb21fbmFtZShzOiAmc3RyKSAtPiBPcHRpb248QmFja2VuZEtpbmQ+IHsKICAgICAgICBtYXRjaCBzLnRyaW0oKSB7CiAgICAgICAgICAgICJ6eXBwZXIiID0+IFNvbWUoQmFja2VuZEtpbmQ6Olp5cHBlciksCiAgICAgICAgICAgICJwYWNtYW4iID0+IFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbiksCiAgICAgICAgICAgIF8gPT4gTm9uZSwKICAgICAgICB9CiAgICB9CgogICAgLy8vIOWQjuerr+eKtuaAgeebruW9le+8iMKnMy4xIOaOoua1i+S+neaNru+8iQogICAgcHViIGZuIHN0YXRlX2RpcihzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBCYWNrZW5kS2luZDo6WnlwcGVyID0+ICIvdmFyL2xpYi96eXBwIiwKICAgICAgICAgICAgQmFja2VuZEtpbmQ6OlBhY21hbiA9PiAiL3Zhci9saWIvcGFjbWFuIiwKICAgICAgICB9CiAgICB9CgogICAgLy8vIOWPr+aJp+ihjOaWh+S7tuWQjQogICAgcHViIGZuIGJpbmFyeShzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIHNlbGYubmFtZSgpCiAgICB9CgogICAgLy8vIMKnNCDor63kuYnnn6npmLXph4znmoTnrYnku7fljp/nlJ/lkb3ku6TvvIjnlKjkuo7luK7liqnmlofmoYjkuI7mjIfot6/vvIkKICAgIHB1YiBmbiBuYXRpdmVfaW5zdGFsbChzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBCYWNrZW5kS2luZDo6WnlwcGVyID0+ICJ6eXBwZXIgaW4gPOWMheWQjS4uLj4iLAogICAgICAgICAgICBCYWNrZW5kS2luZDo6UGFjbWFuID0+ICJwYWNtYW4gLVMgPOWMheWQjS4uLj4iLAogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gbmF0aXZlX3JlbW92ZShzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBCYWNrZW5kS2luZDo6WnlwcGVyID0+ICJ6eXBwZXIgcm0gLVIgPOWMheWQjS4uLj4iLAogICAgICAgICAgICBCYWNrZW5kS2luZDo6UGFjbWFuID0+ICJwYWNtYW4gLVIgPOWMheWQjS4uLj4iLAogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gbmF0aXZlX3VwZGF0ZShzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBCYWNrZW5kS2luZDo6WnlwcGVyID0+ICJ6eXBwZXIgdXAiLAogICAgICAgICAgICBCYWNrZW5kS2luZDo6UGFjbWFuID0+ICJwYWNtYW4gLVN5dSIsCiAgICAgICAgfQogICAgfQoKICAgIHB1YiBmbiBuYXRpdmVfcm9sbGluZyhzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBCYWNrZW5kS2luZDo6WnlwcGVyID0+ICJ6eXBwZXIgZHVwIiwKICAgICAgICAgICAgQmFja2VuZEtpbmQ6OlBhY21hbiA9PiAicGFjbWFuIC1TeXUiLAogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gbmF0aXZlX3JlZnJlc2goc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgQmFja2VuZEtpbmQ6Olp5cHBlciA9PiAienlwcGVyIHJlZiIsCiAgICAgICAgICAgIEJhY2tlbmRLaW5kOjpQYWNtYW4gPT4gInBhY21hbiAtU3kiLAogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gbmF0aXZlX3NlYXJjaChzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBCYWNrZW5kS2luZDo6WnlwcGVyID0+ICJ6eXBwZXIgc2UgPOWFs+mUruWtlz4iLAogICAgICAgICAgICBCYWNrZW5kS2luZDo6UGFjbWFuID0+ICJwYWNtYW4gLVNzIDzlhbPplK7lrZc+IiwKICAgICAgICB9CiAgICB9CgogICAgcHViIGZuIG5hdGl2ZV9pbmZvKHNlbGYpIC0+ICYnc3RhdGljIHN0ciB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIEJhY2tlbmRLaW5kOjpaeXBwZXIgPT4gInp5cHBlciBpbmZvIDzljIXlkI0+IiwKICAgICAgICAgICAgQmFja2VuZEtpbmQ6OlBhY21hbiA9PiAicGFjbWFuIC1TaSA85YyF5ZCNPiIsCiAgICAgICAgfQogICAgfQp9CgppbXBsIHN0ZDo6Zm10OjpEaXNwbGF5IGZvciBCYWNrZW5kS2luZCB7CiAgICBmbiBmbXQoJnNlbGYsIGY6ICZtdXQgc3RkOjpmbXQ6OkZvcm1hdHRlcjwnXz4pIC0+IHN0ZDo6Zm10OjpSZXN1bHQgewogICAgICAgIGYud3JpdGVfc3RyKHNlbGYubmFtZSgpKQogICAgfQp9CgovLy8gwqczLjIgTU9ERUzvvJrov5nlj7DmnLrlmajlvZPliY3nmoTmm7TmlrDnrZbnlaXvvIhmaXhlZCAvIHJvbGxpbmcgLyBkeW5hbWlj77yJCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVmYXVsdCldCnB1YiBlbnVtIE1vZGVsIHsKICAgIC8vLyDlm7rlrprniYjmnKzlj5HooYzniYgKICAgICNbZGVmYXVsdF0KICAgIEZpeGVkLAogICAgLy8vIOa7muWKqOWPkeihjOeJiAogICAgUm9sbGluZywKICAgIC8vLyDliqjmgIHvvIhuaXjvvIkKICAgIER5bmFtaWMsCn0KCmltcGwgTW9kZWwgewogICAgLy8vIOmFjee9rumHjOeahCBgbW9kZWxgIOWtl+aute+8iGZpeGVkIC8gcm9sbGluZyAvIGR5bmFtaWPvvIkKICAgIHB1YiBmbiBmcm9tX25hbWUoczogJnN0cikgLT4gT3B0aW9uPE1vZGVsPiB7CiAgICAgICAgbWF0Y2ggcy50cmltKCkgewogICAgICAgICAgICAiZml4ZWQiID0+IFNvbWUoTW9kZWw6OkZpeGVkKSwKICAgICAgICAgICAgInJvbGxpbmciID0+IFNvbWUoTW9kZWw6OlJvbGxpbmcpLAogICAgICAgICAgICAiZHluYW1pYyIgPT4gU29tZShNb2RlbDo6RHluYW1pYyksCiAgICAgICAgICAgIF8gPT4gTm9uZSwKICAgICAgICB9CiAgICB9CgogICAgcHViIGZuIG5hbWUoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgTW9kZWw6OkZpeGVkID0+ICJmaXhlZCIsCiAgICAgICAgICAgIE1vZGVsOjpSb2xsaW5nID0+ICJyb2xsaW5nIiwKICAgICAgICAgICAgTW9kZWw6OkR5bmFtaWMgPT4gImR5bmFtaWMiLAogICAgICAgIH0KICAgIH0KfQoKLy8vIMKnMy4yIFNZU1RFTV9WQVJJQU5UCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVmYXVsdCldCnB1YiBlbnVtIFN5c3RlbVZhcmlhbnQgewogICAgI1tkZWZhdWx0XQogICAgU3RhbmRhcmQsCiAgICBUcmFuc2FjdGlvbmFsLAp9CgppbXBsIFN5c3RlbVZhcmlhbnQgewogICAgcHViIGZuIG5hbWUoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgU3lzdGVtVmFyaWFudDo6U3RhbmRhcmQgPT4gInN0YW5kYXJkIiwKICAgICAgICAgICAgU3lzdGVtVmFyaWFudDo6VHJhbnNhY3Rpb25hbCA9PiAidHJhbnNhY3Rpb25hbCIsCiAgICAgICAgfQogICAgfQp9CgovLy8gwqczLjIg57O757uf55S75YOPCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgRGVmYXVsdCldCnB1YiBzdHJ1Y3QgU3lzdGVtUHJvZmlsZSB7CiAgICAvLy8gRElTVFJPX0lE77yaYCRJRGAg5Y6f5YC8CiAgICBwdWIgZGlzdHJvX2lkOiBTdHJpbmcsCiAgICAvLy8gT1NfUFJFVFRZX05BTUUKICAgIHB1YiBwcmV0dHlfbmFtZTogU3RyaW5nLAogICAgLy8vIE5BVElWRV9CQUNLRU5E77ya55Sf5pWI55qE5Y6f55Sf5ZCO56uv77yI6YWN572u5Y+v6KaG55uWIG9zLXJlbGVhc2Ug55qE5pig5bCE77yJCiAgICBwdWIgbmF0aXZlX2JhY2tlbmQ6IE9wdGlvbjxCYWNrZW5kS2luZD4sCiAgICAvLy8gwqc3LjHvvJrnuq/nsrnnlLEgYC9ldGMvb3MtcmVsZWFzZWAg5pig5bCE5Ye655qE5ZCO56uv77yIKirphY3nva7kuI3og73opobnm5YqKu+8iQogICAgLy8vCiAgICAvLy8gwqc3LjEg5piO56Gu44CM5Zyo5ZCM5pe25a6J6KOF5aSa5Liq5YyF566h55CG5Zmo55qE5rWL6K+V5py65LiK77yM5b+F6aG75LyY5YWIIGAvZXRjL29zLXJlbGVhc2Vg77yMCiAgICAvLy8g5LiN6IO96KKrIGBjb21tYW5kIC12YCDor6/lr7zlkJHlhbbku5blkI7nq6/jgI3jgILopoHmu6HotrPov5nmnaHvvIxvcy1yZWxlYXNlIOeahOaYoOWwhOe7k+aenAogICAgLy8vIOW/hemhu+eLrOeri+S/neWtmCDigJTigJQg5ZCm5YiZ6YWN572u5paH5Lu26YeM55qEIGBwYWNfbWFuYCDkvJrmiorlroPpobbmjonjgIIKICAgIHB1YiBvc19yZWxlYXNlX2JhY2tlbmQ6IE9wdGlvbjxCYWNrZW5kS2luZD4sCiAgICAvLy8gTU9ERUwKICAgIHB1YiBtb2RlbDogTW9kZWwsCiAgICAvLy8gU1lTVEVNX1ZBUklBTlQKICAgIHB1YiBzeXN0ZW1fdmFyaWFudDogU3lzdGVtVmFyaWFudCwKICAgIC8vLyDniYjmnKzlj7fvvIhvcGVuU1VTRSBMZWFwIOWIpOWumuWPmOS9k+eUqO+8iQogICAgcHViIHZlcnNpb25faWQ6IFN0cmluZywKfQoKaW1wbCBTeXN0ZW1Qcm9maWxlIHsKICAgIC8vLyDkurrnsbvlj6/or7vnmoTns7vnu5/lkI3vvIjmi5Lnu53mlofmoYjnlKjvvIkKICAgIHB1YiBmbiBkaXNwbGF5X25hbWUoJnNlbGYpIC0+IFN0cmluZyB7CiAgICAgICAgaWYgc2VsZi5wcmV0dHlfbmFtZS5pc19lbXB0eSgpIHsKICAgICAgICAgICAgaWYgc2VsZi5kaXN0cm9faWQuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgICAgICAi5pyq55+l57O757ufIi50b19zdHJpbmcoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgc2VsZi5kaXN0cm9faWQuY2xvbmUoKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc2VsZi5wcmV0dHlfbmFtZS5jbG9uZSgpCiAgICAgICAgfQogICAgfQoKICAgIC8vLyDCpzMuNSDmlK/mjIHnmb3lkI3ljZXvvJrlvZPliY3niYjmnKzlj6rorqQgenlwcGVyIOS4jiBwYWNtYW4g57O7CiAgICBwdWIgZm4gc3VwcG9ydGVkX2JhY2tlbmQoJnNlbGYpIC0+IE9wdGlvbjxCYWNrZW5kS2luZD4gewogICAgICAgIHNlbGYubmF0aXZlX2JhY2tlbmQKICAgIH0KfQoKLy8vIMKnNy4x77ya5Y+R6KGM54mIIElEIOKGkiDljp/nlJ/lkI7nq68KLy8vCi8vLyDkuI4gb3MtcmVsZWFzZSDmmKDlsITlhbHnlKjlkIzkuIDlvKDooajvvJvphY3nva7ph4zlj6rorrDkuoblj5HooYzniYjjgIHmsqHorrDlkI7nq6/ml7bkuZ/otbDov5nph4zjgIIKcHViIGZuIGJhY2tlbmRfZm9yX2Rpc3Ryb19pZChkaXN0cm9faWQ6ICZzdHIpIC0+IE9wdGlvbjxCYWNrZW5kS2luZD4gewogICAgbWF0Y2ggZGlzdHJvX2lkIHsKICAgICAgICAib3BlbnN1c2UtbGVhcCIgfCAib3BlbnN1c2UtdHVtYmxld2VlZCIgfCAic2xlcyIgPT4gU29tZShCYWNrZW5kS2luZDo6WnlwcGVyKSwKICAgICAgICAiYXJjaCIgfCAiY2FjaHlvcyIgfCAiZW5kZWF2b3Vyb3MiIHwgIm1hbmphcm8iID0+IFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbiksCiAgICAgICAgXyA9PiBOb25lLAogICAgfQp9CgovLy8gwqczLjUg5pSv5oyB55m95ZCN5Y2VCi8vLwovLy8g5pys54mI5pys77yIMjYuMe+8ieWPquWunueOsCB6eXBwZXIg5LiOIHBhY21hbiDkuKTkuKrlkI7nq6/vvIzlm6DmraTlj5fmlK/mjIHnmoTlj5HooYzniYgKLy8vIOWPquaciei/meS4pOS4quWutuaXj++8m+WFtuS9meWPkeihjOeJiOS4gOW+i+aMiSBgRV9VTlNVUFBPUlRFRF9TWVNURU1gIOaLkue7ne+8jAovLy8g6ICM5LiN5piv6Z2Z6buY6ZmN57qn77yI5a6q5rOV5LqM77yJ44CCCnB1YiBmbiBpc19zdXBwb3J0ZWRfZGlzdHJvKGRpc3Ryb19pZDogJnN0cikgLT4gYm9vbCB7CiAgICBtYXRjaGVzISgKICAgICAgICBkaXN0cm9faWQsCiAgICAgICAgIm9wZW5zdXNlLWxlYXAiCiAgICAgICAgICAgIHwgIm9wZW5zdXNlLXR1bWJsZXdlZWQiCiAgICAgICAgICAgIHwgInNsZXMiCiAgICAgICAgICAgIHwgImFyY2giCiAgICAgICAgICAgIHwgImNhY2h5b3MiCiAgICAgICAgICAgIHwgImVuZGVhdm91cm9zIgogICAgICAgICAgICB8ICJtYW5qYXJvIgogICAgKQp9CgovLy8gwqc3LjHvvJpgL2V0Yy9vcy1yZWxlYXNlYCDihpIgKOWOn+eUn+WQjuerrywg57O757uf5qih5Z6LKQovLy8KLy8vIOi/meWxguaYoOWwhCoq54us56uL5LqO6YWN572uKirvvJpgcmVzb2x2ZV9iYWNrZW5kYCDnmoTkvJjlhYjnuqfpk77mmK8KLy8vIGAtLWJhY2tlbmRgID4gYC0tY2hvb3NlYCA+IOeOr+Wig+WPmOmHjy/phY3nva7orrDlv4YgPiAqKm9zLXJlbGVhc2Ug5pig5bCEKiogPiDljZUv5aSa5ZCO56uv5o6i5rWL44CCCi8vLwovLy8gbml4IOWQjuerr++8iOS7peWPiiBOaXhPUyDov5nlj7DmnLrlmajvvInlsZ7kuo4gMS54IOiMg+WbtO+8mui/memHjOWPquagh+WHuiBgbW9kZWwgPSBkeW5hbWljYO+8jAovLy8g5ZCO56uv55WZ56m6IOKGkiDotbAgYEVfVU5TVVBQT1JURURfU1lTVEVNYO+8iOWuquazleS6jO+8muWugeWPr+aLkue7ne+8jOS4jeWPr+mdmem7mOmZjee6p++8ieOAggpwdWIgZm4gbWFwX29zX3JlbGVhc2Uob3M6ICZPc1JlbGVhc2UpIC0+IChPcHRpb248QmFja2VuZEtpbmQ+LCBNb2RlbCkgewogICAgbWF0Y2ggb3MuaWQuYXNfc3RyKCkgewogICAgICAgICJvcGVuc3VzZS1sZWFwIiB8ICJzbGVzIiA9PiAoU29tZShCYWNrZW5kS2luZDo6WnlwcGVyKSwgTW9kZWw6OkZpeGVkKSwKICAgICAgICAib3BlbnN1c2UtdHVtYmxld2VlZCIgPT4gKFNvbWUoQmFja2VuZEtpbmQ6Olp5cHBlciksIE1vZGVsOjpSb2xsaW5nKSwKICAgICAgICAiYXJjaCIgfCAiY2FjaHlvcyIgfCAiZW5kZWF2b3Vyb3MiIHwgIm1hbmphcm8iID0+IHsKICAgICAgICAgICAgKFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbiksIE1vZGVsOjpSb2xsaW5nKQogICAgICAgIH0KICAgICAgICAvLyDCpzEyICM577yaTml4T1Mg6K+G5Yir5Li6IG1vZGVsID0gImR5bmFtaWMi77yIbml4IOWQjuerryAxLngg5omN5a6e546w77yJCiAgICAgICAgIm5peG9zIiA9PiAoTm9uZSwgTW9kZWw6OkR5bmFtaWMpLAogICAgICAgIF8gPT4gKE5vbmUsIE1vZGVsOjpGaXhlZCksCiAgICB9Cn0KCi8vLyDCpzcuMe+8mlNVU0Ug5a625peP5oyJ5Y+R6KGM54mIIElEIOWIpOWumuWbuuWumiAvIOa7muWKqAovLy8KLy8vIGBJRF9MSUtFPXN1c2VgIOeahOWPkeihjOeJiOS4jeWwke+8iExlYXAgLyBTTEVTIC8gU0xFIE1pY3JvIC8g5rua5Yqo54mI77yJ77yMCi8vLyDkuI3og73kuIDlvovlvZPmu5rliqgg4oCU4oCUIExlYXAg57O75piv5Zu65a6a54mI5pys44CCCmZuIHN1c2VfbW9kZWxfZm9yKGRpc3Ryb19pZDogJnN0cikgLT4gTW9kZWwgewogICAgaWYgZGlzdHJvX2lkLmNvbnRhaW5zKCJsZWFwIikKICAgICAgICB8fCBkaXN0cm9faWQuY29udGFpbnMoInNsZXMiKQogICAgICAgIHx8IGRpc3Ryb19pZC5jb250YWlucygic2xlZCIpCiAgICAgICAgfHwgZGlzdHJvX2lkLmNvbnRhaW5zKCJzbGUtbWljcm8iKQogICAgewogICAgICAgIE1vZGVsOjpGaXhlZAogICAgfSBlbHNlIHsKICAgICAgICBNb2RlbDo6Um9sbGluZwogICAgfQp9CgovLy8gwqczLjIg55SxIG9zLXJlbGVhc2Ug5o6o5a+857O757uf55S75YOPCnB1YiBmbiBwcm9maWxlX2Zyb21fb3NyZWxlYXNlKG9zOiAmT3NSZWxlYXNlKSAtPiBTeXN0ZW1Qcm9maWxlIHsKICAgIGxldCAobXV0IGJhY2tlbmQsIG11dCBtb2RlbCkgPSBtYXBfb3NfcmVsZWFzZShvcyk7CgogICAgLy8gSURfTElLRSDlhZzlupUg4oaSIOS7jeaLv+S4jeWIsOWwseS6pOe7mSBkZXRlY3RfYmFja2VuZHMg55qE57uT5p6cCiAgICAvLwogICAgLy8g5L6L77yaQ2FjaHlPUyDmmK8gYElEPWNhY2h5b3Ng77yI5pys6KGo5bey5pS25b2V77yJ77yM6ICM5ZCE57G7IEFyY2gg6KGN55Sf54mI5bi46KeBCiAgICAvLyBgSURfTElLRT1hcmNoYO+8m1NVU0Ug57O76KGN55Sf54mI5bi46KeBIGBJRF9MSUtFPXN1c2Vg44CCCiAgICBpZiBiYWNrZW5kLmlzX25vbmUoKSAmJiBtb2RlbCAhPSBNb2RlbDo6RHluYW1pYyB7CiAgICAgICAgZm9yIGxpa2UgaW4gJm9zLmlkX2xpa2UgewogICAgICAgICAgICBtYXRjaCBsaWtlLmFzX3N0cigpIHsKICAgICAgICAgICAgICAgICJhcmNoIiA9PiB7CiAgICAgICAgICAgICAgICAgICAgYmFja2VuZCA9IFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbik7CiAgICAgICAgICAgICAgICAgICAgbW9kZWwgPSBNb2RlbDo6Um9sbGluZzsKICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICJvcGVuc3VzZSIgfCAic3VzZSIgPT4gewogICAgICAgICAgICAgICAgICAgIGJhY2tlbmQgPSBTb21lKEJhY2tlbmRLaW5kOjpaeXBwZXIpOwogICAgICAgICAgICAgICAgICAgIG1vZGVsID0gc3VzZV9tb2RlbF9mb3Iob3MuaWQuYXNfc3RyKCkpOwogICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgXyA9PiB7fQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIFN5c3RlbVByb2ZpbGUgewogICAgICAgIGRpc3Ryb19pZDogb3MuaWQuY2xvbmUoKSwKICAgICAgICBwcmV0dHlfbmFtZTogb3MucHJldHR5X25hbWUuY2xvbmUoKSwKICAgICAgICB2ZXJzaW9uX2lkOiBvcy52ZXJzaW9uX2lkLmNsb25lKCksCiAgICAgICAgbW9kZWwsCiAgICAgICAgc3lzdGVtX3ZhcmlhbnQ6IGRldGVjdF9zeXN0ZW1fdmFyaWFudCgpLAogICAgICAgIG5hdGl2ZV9iYWNrZW5kOiBiYWNrZW5kLAogICAgICAgIG9zX3JlbGVhc2VfYmFja2VuZDogYmFja2VuZCwKICAgIH0KfQoKLy8vIHRyYW5zYWN0aW9uYWwg5Yik5a6a77yIwqcxMC4yICM577yJCi8vLwovLy8g5LiN6IO955SoIGAvdXNyL2xpYi9zeXNpbWFnZWAg5Y2V54us5Yik5a6a77ya5pmu6YCaIG9wZW5TVVNFIFR1bWJsZXdlZWQg5LiK6K+l55uu5b2VCi8vLyDlkIzmoLflrZjlnKjvvIzlv4XpobvpnaDkuovliqHmm7TmlrDlmaggLyDkuovliqHlsZ7mgKfjgIIKZm4gZGV0ZWN0X3N5c3RlbV92YXJpYW50KCkgLT4gU3lzdGVtVmFyaWFudCB7CiAgICBpZiBQYXRoOjpuZXcoIi9ldGMvdHJhbnNhY3Rpb25hbC11cGRhdGUiKS5leGlzdHMoKQogICAgICAgIHx8IFBhdGg6Om5ldygiL2V0Yy90cmFuc2FjdGlvbmFsLXVwZGF0ZS5kIikuZXhpc3RzKCkKICAgICAgICB8fCB3aGljaCgidHJhbnNhY3Rpb25hbC11cGRhdGUiKS5pc19zb21lKCkKICAgIHsKICAgICAgICByZXR1cm4gU3lzdGVtVmFyaWFudDo6VHJhbnNhY3Rpb25hbDsKICAgIH0KICAgIGlmIGxldCBTb21lKG91dCkgPSBydW5fY2FwdHVyZV9zdGRvdXQoInN5c3RlbWN0bCIsICZbInNob3ciLCAiLXAiLCAiVHJhbnNhY3Rpb25hbCIsICItLXZhbHVlIl0pCiAgICB7CiAgICAgICAgaWYgb3V0LnRyaW0oKSA9PSAieWVzIiB7CiAgICAgICAgICAgIHJldHVybiBTeXN0ZW1WYXJpYW50OjpUcmFuc2FjdGlvbmFsOwogICAgICAgIH0KICAgIH0KICAgIFN5c3RlbVZhcmlhbnQ6OlN0YW5kYXJkCn0KCi8vLyDmjqLmtYvmnKzmnLrlj6/nlKjnmoTlkI7nq6/vvIjkuozov5vliLblrZjlnKggKirkuJQqKiDnirbmgIHnm67lvZXlrZjlnKjvvIkKcHViIGZuIGRldGVjdF9iYWNrZW5kcygpIC0+IFZlYzxCYWNrZW5kS2luZD4gewogICAgQmFja2VuZEtpbmQ6OkFMTAogICAgICAgIC5pdGVyKCkKICAgICAgICAuY29waWVkKCkKICAgICAgICAuZmlsdGVyKHxifCBiYWNrZW5kX2F2YWlsYWJsZSgqYikpCiAgICAgICAgLmNvbGxlY3QoKQp9CgovLy8g5Y2V5Liq5ZCO56uv5piv5ZCm55yf55qE5Y+v55SoCnB1YiBmbiBiYWNrZW5kX2F2YWlsYWJsZShraW5kOiBCYWNrZW5kS2luZCkgLT4gYm9vbCB7CiAgICB3aGljaChraW5kLmJpbmFyeSgpKS5pc19zb21lKCkgJiYgUGF0aDo6bmV3KGtpbmQuc3RhdGVfZGlyKCkpLmlzX2RpcigpCn0KCi8vLyDlnKggUEFUSCDkuK3mn6Xmib7lj6/miafooYzmlofku7bvvIjnpoHmraIgYGxzIC91c3IvYmluIHwgZ3JlcGDvvIkKcHViIGZuIHdoaWNoKHByb2dyYW06ICZzdHIpIC0+IE9wdGlvbjxzdGQ6OnBhdGg6OlBhdGhCdWY+IHsKICAgIGlmIHByb2dyYW0uY29udGFpbnMoJy8nKSB7CiAgICAgICAgbGV0IHAgPSBQYXRoOjpuZXcocHJvZ3JhbSk7CiAgICAgICAgcmV0dXJuIGlmIHAuaXNfZmlsZSgpIHsKICAgICAgICAgICAgU29tZShwLnRvX3BhdGhfYnVmKCkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgTm9uZQogICAgICAgIH07CiAgICB9CiAgICBsZXQgcGF0aCA9IHN0ZDo6ZW52Ojp2YXJfb3MoIlBBVEgiKT87CiAgICBmb3IgZGlyIGluIHN0ZDo6ZW52OjpzcGxpdF9wYXRocygmcGF0aCkgewogICAgICAgIGlmIGRpci5hc19vc19zdHIoKS5pc19lbXB0eSgpIHsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIGxldCBjYW5kID0gZGlyLmpvaW4ocHJvZ3JhbSk7CiAgICAgICAgaWYgY2FuZC5pc19maWxlKCkgJiYgaXNfZXhlY3V0YWJsZSgmY2FuZCkgewogICAgICAgICAgICByZXR1cm4gU29tZShjYW5kKTsKICAgICAgICB9CiAgICB9CiAgICBOb25lCn0KCmZuIGlzX2V4ZWN1dGFibGUocGF0aDogJlBhdGgpIC0+IGJvb2wgewogICAgdXNlIHN0ZDo6b3M6OnVuaXg6OmZzOjpQZXJtaXNzaW9uc0V4dDsKICAgIG1hdGNoIHN0ZDo6ZnM6Om1ldGFkYXRhKHBhdGgpIHsKICAgICAgICBPayhtKSA9PiBtLmlzX2ZpbGUoKSAmJiBtLnBlcm1pc3Npb25zKCkubW9kZSgpICYgMG8xMTEgIT0gMCwKICAgICAgICBFcnIoXykgPT4gZmFsc2UsCiAgICB9Cn0KCmZuIHJ1bl9jYXB0dXJlX3N0ZG91dChwcm9ncmFtOiAmc3RyLCBhcmdzOiAmWyZzdHJdKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgb3V0ID0gc3RkOjpwcm9jZXNzOjpDb21tYW5kOjpuZXcocHJvZ3JhbSkKICAgICAgICAuYXJncyhhcmdzKQogICAgICAgIC5vdXRwdXQoKQogICAgICAgIC5vaygpPzsKICAgIGlmICFvdXQuc3RhdHVzLnN1Y2Nlc3MoKSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBTb21lKFN0cmluZzo6ZnJvbV91dGY4X2xvc3N5KCZvdXQuc3Rkb3V0KS50b19zdHJpbmcoKSkKfQoKLy8vIMKnMy4yIOezu+e7n+eUu+WDj++8iOivu+acrOacuiBvcy1yZWxlYXNl77yJCnB1YiBmbiBkZXRlY3RfcHJvZmlsZSgpIC0+IFN5c3RlbVByb2ZpbGUgewogICAgcHJvZmlsZV9mcm9tX29zcmVsZWFzZSgmY3JhdGU6Om9zaW5mbzo6bG9hZCgpKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSBjcmF0ZTo6b3NpbmZvOjpwYXJzZV9vc19yZWxlYXNlOwoKICAgICNbdGVzdF0KICAgIGZuIHR1bWJsZXdlZWRfaXNfcm9sbGluZ196eXBwZXIoKSB7CiAgICAgICAgbGV0IG9zID0gcGFyc2Vfb3NfcmVsZWFzZSgiSUQ9b3BlbnN1c2UtdHVtYmxld2VlZFxuUFJFVFRZX05BTUU9b3BlblNVU0UgVHVtYmxld2VlZFxuIik7CiAgICAgICAgbGV0IHAgPSBwcm9maWxlX2Zyb21fb3NyZWxlYXNlKCZvcyk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm5hdGl2ZV9iYWNrZW5kLCBTb21lKEJhY2tlbmRLaW5kOjpaeXBwZXIpKTsKICAgICAgICBhc3NlcnRfZXEhKHAubW9kZWwsIE1vZGVsOjpSb2xsaW5nKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBsZWFwX2lzX2ZpeGVkX3p5cHBlcigpIHsKICAgICAgICBsZXQgb3MgPSBwYXJzZV9vc19yZWxlYXNlKCJJRD1vcGVuc3VzZS1sZWFwXG5QUkVUVFlfTkFNRT1vcGVuU1VTRSBMZWFwIDE1LjZcbiIpOwogICAgICAgIGxldCBwID0gcHJvZmlsZV9mcm9tX29zcmVsZWFzZSgmb3MpOwogICAgICAgIGFzc2VydF9lcSEocC5uYXRpdmVfYmFja2VuZCwgU29tZShCYWNrZW5kS2luZDo6WnlwcGVyKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm1vZGVsLCBNb2RlbDo6Rml4ZWQpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFyY2hfZmFtaWx5X2lzX3JvbGxpbmdfcGFjbWFuKCkgewogICAgICAgIGZvciBpZCBpbiBbImFyY2giLCAiY2FjaHlvcyIsICJlbmRlYXZvdXJvcyIsICJtYW5qYXJvIl0gewogICAgICAgICAgICBsZXQgb3MgPSBwYXJzZV9vc19yZWxlYXNlKCZmb3JtYXQhKCJJRD17aWR9XG4iKSk7CiAgICAgICAgICAgIGxldCBwID0gcHJvZmlsZV9mcm9tX29zcmVsZWFzZSgmb3MpOwogICAgICAgICAgICBhc3NlcnRfZXEhKHAubmF0aXZlX2JhY2tlbmQsIFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbiksICJ7aWR9Iik7CiAgICAgICAgICAgIGFzc2VydF9lcSEocC5tb2RlbCwgTW9kZWw6OlJvbGxpbmcsICJ7aWR9Iik7CiAgICAgICAgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHVua25vd25fZGlzdHJvX2hhc19ub19uYXRpdmVfYmFja2VuZCgpIHsKICAgICAgICBsZXQgb3MgPSBwYXJzZV9vc19yZWxlYXNlKCJJRD1wbGFuOVxuIik7CiAgICAgICAgbGV0IHAgPSBwcm9maWxlX2Zyb21fb3NyZWxlYXNlKCZvcyk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm5hdGl2ZV9iYWNrZW5kLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvc19yZWxlYXNlX2JhY2tlbmRfaXNfa2VwdF9hbG9uZ3NpZGVfZWZmZWN0aXZlX2JhY2tlbmQoKSB7CiAgICAgICAgLy8gwqc3LjHvvJpvcy1yZWxlYXNlIOeahOaYoOWwhOe7k+aenOW/hemhu+eLrOeri+S/neWtmO+8jOS4jeiDveiiq+mFjee9rumhtuaOiQogICAgICAgIGxldCBvcyA9IHBhcnNlX29zX3JlbGVhc2UoIklEPW9wZW5zdXNlLXR1bWJsZXdlZWRcbiIpOwogICAgICAgIGxldCBwID0gcHJvZmlsZV9mcm9tX29zcmVsZWFzZSgmb3MpOwogICAgICAgIGFzc2VydF9lcSEocC5vc19yZWxlYXNlX2JhY2tlbmQsIFNvbWUoQmFja2VuZEtpbmQ6Olp5cHBlcikpOwogICAgICAgIGFzc2VydF9lcSEocC5uYXRpdmVfYmFja2VuZCwgU29tZShCYWNrZW5kS2luZDo6WnlwcGVyKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY2FjaHlvc193aXRoX2lkX2xpa2VfYXJjaF9pc19wYWNtYW5fcm9sbGluZygpIHsKICAgICAgICAvLyDCpzEyICM577yaQ2FjaHlPU++8iElEX0xJS0U9YXJjaO+8ieivhuWIq+S4uiBwYWNtYW4gLyByb2xsaW5nCiAgICAgICAgbGV0IG9zID0gcGFyc2Vfb3NfcmVsZWFzZSgiSUQ9Y2FjaHlvc1xuSURfTElLRT1hcmNoXG5QUkVUVFlfTkFNRT1cIkNhY2h5T1NcIlxuIik7CiAgICAgICAgbGV0IHAgPSBwcm9maWxlX2Zyb21fb3NyZWxlYXNlKCZvcyk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm9zX3JlbGVhc2VfYmFja2VuZCwgU29tZShCYWNrZW5kS2luZDo6UGFjbWFuKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm1vZGVsLCBNb2RlbDo6Um9sbGluZyk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gaWRfbGlrZV9hcmNoX2Rlcml2YXRpdmVfaXNfcGFjbWFuKCkgewogICAgICAgIC8vIOWPque7mSBJRF9MSUtFPWFyY2gg55qE6KGN55Sf54mI5Lmf6KaB6JC95YiwIHBhY21hbgogICAgICAgIGxldCBvcyA9IHBhcnNlX29zX3JlbGVhc2UoIklEPXNvbWVhcmNoXG5JRF9MSUtFPWFyY2hcbiIpOwogICAgICAgIGxldCBwID0gcHJvZmlsZV9mcm9tX29zcmVsZWFzZSgmb3MpOwogICAgICAgIGFzc2VydF9lcSEocC5vc19yZWxlYXNlX2JhY2tlbmQsIFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbikpOwogICAgICAgIGFzc2VydF9lcSEocC5tb2RlbCwgTW9kZWw6OlJvbGxpbmcpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGlkX2xpa2Vfc3VzZV9sZWFwX2ZhbWlseV9pc19maXhlZCgpIHsKICAgICAgICAvLyBJRF9MSUtFPXN1c2Ug5LiN6IO95LiA5b6L5b2T5rua5Yqo77yaTGVhcCDns7vmmK/lm7rlrprniYjmnKwKICAgICAgICBsZXQgb3MgPSBwYXJzZV9vc19yZWxlYXNlKCJJRD1zbGUtbWljcm9cbklEX0xJS0U9c3VzZVxuIik7CiAgICAgICAgbGV0IHAgPSBwcm9maWxlX2Zyb21fb3NyZWxlYXNlKCZvcyk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm9zX3JlbGVhc2VfYmFja2VuZCwgU29tZShCYWNrZW5kS2luZDo6WnlwcGVyKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm1vZGVsLCBNb2RlbDo6Rml4ZWQpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG5peG9zX2lzX2R5bmFtaWNfbW9kZWxfd2l0aG91dF9iYWNrZW5kKCkgewogICAgICAgIC8vIMKnMTIgIznvvJpOaXhPUyDihpIgbW9kZWwgPSBkeW5hbWlj77ybbml4IOWQjuerryAxLngg5omN5a6e546w77yM6L+Z6YeM5LiN57uZ5ZCO56uvCiAgICAgICAgbGV0IG9zID0gcGFyc2Vfb3NfcmVsZWFzZSgiSUQ9bml4b3NcblBSRVRUWV9OQU1FPVwiTml4T1NcIlxuIik7CiAgICAgICAgbGV0IHAgPSBwcm9maWxlX2Zyb21fb3NyZWxlYXNlKCZvcyk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm1vZGVsLCBNb2RlbDo6RHluYW1pYyk7CiAgICAgICAgYXNzZXJ0X2VxIShwLm9zX3JlbGVhc2VfYmFja2VuZCwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZGlzdHJvX2lkX21hcHNfdG9fYmFja2VuZCgpIHsKICAgICAgICBhc3NlcnRfZXEhKAogICAgICAgICAgICBiYWNrZW5kX2Zvcl9kaXN0cm9faWQoIm9wZW5zdXNlLWxlYXAiKSwKICAgICAgICAgICAgU29tZShCYWNrZW5kS2luZDo6WnlwcGVyKQogICAgICAgICk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgYmFja2VuZF9mb3JfZGlzdHJvX2lkKCJvcGVuc3VzZS10dW1ibGV3ZWVkIiksCiAgICAgICAgICAgIFNvbWUoQmFja2VuZEtpbmQ6Olp5cHBlcikKICAgICAgICApOwogICAgICAgIGFzc2VydF9lcSEoYmFja2VuZF9mb3JfZGlzdHJvX2lkKCJhcmNoIiksIFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbikpOwogICAgICAgIGFzc2VydF9lcSEoYmFja2VuZF9mb3JfZGlzdHJvX2lkKCJjYWNoeW9zIiksIFNvbWUoQmFja2VuZEtpbmQ6OlBhY21hbikpOwogICAgICAgIGFzc2VydF9lcSEoYmFja2VuZF9mb3JfZGlzdHJvX2lkKCJmZWRvcmEiKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShiYWNrZW5kX2Zvcl9kaXN0cm9faWQoIm5peG9zIiksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGJhY2tlbmRfd2hpdGVsaXN0X2lzX3N0cmljdCgpIHsKICAgICAgICBhc3NlcnRfZXEhKEJhY2tlbmRLaW5kOjpmcm9tX25hbWUoInp5cHBlciIpLCBTb21lKEJhY2tlbmRLaW5kOjpaeXBwZXIpKTsKICAgICAgICBhc3NlcnRfZXEhKEJhY2tlbmRLaW5kOjpmcm9tX25hbWUoInBhY21hbiIpLCBTb21lKEJhY2tlbmRLaW5kOjpQYWNtYW4pKTsKICAgICAgICBhc3NlcnRfZXEhKEJhY2tlbmRLaW5kOjpmcm9tX25hbWUoImFwdCIpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKEJhY2tlbmRLaW5kOjpmcm9tX25hbWUoImRuZiIpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKEJhY2tlbmRLaW5kOjpmcm9tX25hbWUoIm5peCIpLCBOb25lKTsKICAgIH0KfQo=
+//! §3.1 后端探测 与 §3.2 系统画像
+//!
+//! 原则（§3.1）：**二进制存在 ≠ 后端可用**，每个候选必须验状态目录或轻量命令。
+//! 禁止 `ls /usr/bin | grep`（nix 在 `/nix/var/nix/profiles/*/bin` 等非标准路径）。
+
+use crate::osinfo::OsRelease;
+use std::path::Path;
+
+/// §3.1 / §4 支持的后端。
+///
+/// 本版本（26.1）只实现 zypper 与 pacman；apt / dnf / nix / apk 属于
+/// 后续版本范围，出现时一律按“已知未实现”处理（§10.2 #7），
+/// 绝不当作已支持自动选中。
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub enum BackendKind {
+    /// openSUSE 系（Leap / Tumbleweed / SLES）
+    Zypper,
+    /// Arch 系（Arch / CachyOS / EndeavourOS / Manjaro）
+    Pacman,
+}
+
+impl BackendKind {
+    /// 本版本实现的后端白名单
+    pub const ALL: [BackendKind; 2] = [BackendKind::Zypper, BackendKind::Pacman];
+
+    pub fn name(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper",
+            BackendKind::Pacman => "pacman",
+        }
+    }
+
+    /// 从名字解析（只接受白名单）
+    pub fn from_name(s: &str) -> Option<BackendKind> {
+        match s.trim() {
+            "zypper" => Some(BackendKind::Zypper),
+            "pacman" => Some(BackendKind::Pacman),
+            _ => None,
+        }
+    }
+
+    /// 后端状态目录（§3.1 探测依据）
+    pub fn state_dir(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "/var/lib/zypp",
+            BackendKind::Pacman => "/var/lib/pacman",
+        }
+    }
+
+    /// 可执行文件名
+    pub fn binary(self) -> &'static str {
+        self.name()
+    }
+
+    /// §4 语义矩阵里的等价原生命令（用于帮助文案与指路）
+    pub fn native_install(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper in <包名...>",
+            BackendKind::Pacman => "pacman -S <包名...>",
+        }
+    }
+
+    pub fn native_remove(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper rm -R <包名...>",
+            BackendKind::Pacman => "pacman -R <包名...>",
+        }
+    }
+
+    pub fn native_update(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper up",
+            BackendKind::Pacman => "pacman -Syu",
+        }
+    }
+
+    pub fn native_rolling(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper dup",
+            BackendKind::Pacman => "pacman -Syu",
+        }
+    }
+
+    pub fn native_refresh(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper ref",
+            BackendKind::Pacman => "pacman -Sy",
+        }
+    }
+
+    pub fn native_search(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper se <关键字>",
+            BackendKind::Pacman => "pacman -Ss <关键字>",
+        }
+    }
+
+    pub fn native_info(self) -> &'static str {
+        match self {
+            BackendKind::Zypper => "zypper info <包名>",
+            BackendKind::Pacman => "pacman -Si <包名>",
+        }
+    }
+}
+
+impl std::fmt::Display for BackendKind {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str(self.name())
+    }
+}
+
+/// §3.2 MODEL：这台机器当前的更新策略（fixed / rolling / dynamic）
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
+pub enum Model {
+    /// 固定版本发行版
+    #[default]
+    Fixed,
+    /// 滚动发行版
+    Rolling,
+    /// 动态（nix）
+    Dynamic,
+}
+
+impl Model {
+    /// 配置里的 `model` 字段（fixed / rolling / dynamic）
+    pub fn from_name(s: &str) -> Option<Model> {
+        match s.trim() {
+            "fixed" => Some(Model::Fixed),
+            "rolling" => Some(Model::Rolling),
+            "dynamic" => Some(Model::Dynamic),
+            _ => None,
+        }
+    }
+
+    pub fn name(self) -> &'static str {
+        match self {
+            Model::Fixed => "fixed",
+            Model::Rolling => "rolling",
+            Model::Dynamic => "dynamic",
+        }
+    }
+}
+
+/// §3.2 SYSTEM_VARIANT
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
+pub enum SystemVariant {
+    #[default]
+    Standard,
+    Transactional,
+}
+
+impl SystemVariant {
+    pub fn name(self) -> &'static str {
+        match self {
+            SystemVariant::Standard => "standard",
+            SystemVariant::Transactional => "transactional",
+        }
+    }
+}
+
+/// §3.2 系统画像
+#[derive(Debug, Clone, Default)]
+pub struct SystemProfile {
+    /// DISTRO_ID：`$ID` 原值
+    pub distro_id: String,
+    /// OS_PRETTY_NAME
+    pub pretty_name: String,
+    /// NATIVE_BACKEND：生效的原生后端（配置可覆盖 os-release 的映射）
+    pub native_backend: Option<BackendKind>,
+    /// §7.1：纯粹由 `/etc/os-release` 映射出的后端（**配置不能覆盖**）
+    ///
+    /// §7.1 明确「在同时安装多个包管理器的测试机上，必须优先 `/etc/os-release`，
+    /// 不能被 `command -v` 误导向其他后端」。要满足这条，os-release 的映射结果
+    /// 必须独立保存 —— 否则配置文件里的 `pac_man` 会把它顶掉。
+    pub os_release_backend: Option<BackendKind>,
+    /// MODEL
+    pub model: Model,
+    /// SYSTEM_VARIANT
+    pub system_variant: SystemVariant,
+    /// 版本号（openSUSE Leap 判定变体用）
+    pub version_id: String,
+}
+
+impl SystemProfile {
+    /// 人类可读的系统名（拒绝文案用）
+    pub fn display_name(&self) -> String {
+        if self.pretty_name.is_empty() {
+            if self.distro_id.is_empty() {
+                "未知系统".to_string()
+            } else {
+                self.distro_id.clone()
+            }
+        } else {
+            self.pretty_name.clone()
+        }
+    }
+
+    /// §3.5 支持白名单：当前版本只认 zypper 与 pacman 系
+    pub fn supported_backend(&self) -> Option<BackendKind> {
+        self.native_backend
+    }
+}
+
+/// §7.1：发行版 ID → 原生后端
+///
+/// 与 os-release 映射共用同一张表；配置里只记了发行版、没记后端时也走这里。
+pub fn backend_for_distro_id(distro_id: &str) -> Option<BackendKind> {
+    match distro_id {
+        "opensuse-leap" | "opensuse-tumbleweed" | "sles" => Some(BackendKind::Zypper),
+        "arch" | "cachyos" | "endeavouros" | "manjaro" => Some(BackendKind::Pacman),
+        _ => None,
+    }
+}
+
+/// §3.5 支持白名单
+///
+/// 本版本（26.1）只实现 zypper 与 pacman 两个后端，因此受支持的发行版
+/// 只有这两个家族；其余发行版一律按 `E_UNSUPPORTED_SYSTEM` 拒绝，
+/// 而不是静默降级（宪法二）。
+pub fn is_supported_distro(distro_id: &str) -> bool {
+    matches!(
+        distro_id,
+        "opensuse-leap"
+            | "opensuse-tumbleweed"
+            | "sles"
+            | "arch"
+            | "cachyos"
+            | "endeavouros"
+            | "manjaro"
+    )
+}
+
+/// §7.1：`/etc/os-release` → (原生后端, 系统模型)
+///
+/// 这层映射**独立于配置**：`resolve_backend` 的优先级链是
+/// `--backend` > `--choose` > 环境变量/配置记忆 > **os-release 映射** > 单/多后端探测。
+///
+/// nix 后端（以及 NixOS 这台机器）属于 1.x 范围：这里只标出 `model = dynamic`，
+/// 后端留空 → 走 `E_UNSUPPORTED_SYSTEM`（宪法二：宁可拒绝，不可静默降级）。
+pub fn map_os_release(os: &OsRelease) -> (Option<BackendKind>, Model) {
+    match os.id.as_str() {
+        "opensuse-leap" | "sles" => (Some(BackendKind::Zypper), Model::Fixed),
+        "opensuse-tumbleweed" => (Some(BackendKind::Zypper), Model::Rolling),
+        "arch" | "cachyos" | "endeavouros" | "manjaro" => {
+            (Some(BackendKind::Pacman), Model::Rolling)
+        }
+        // §12 #9：NixOS 识别为 model = "dynamic"（nix 后端 1.x 才实现）
+        "nixos" => (None, Model::Dynamic),
+        _ => (None, Model::Fixed),
+    }
+}
+
+/// §7.1：SUSE 家族按发行版 ID 判定固定 / 滚动
+///
+/// `ID_LIKE=suse` 的发行版不少（Leap / SLES / SLE Micro / 滚动版），
+/// 不能一律当滚动 —— Leap 系是固定版本。
+fn suse_model_for(distro_id: &str) -> Model {
+    if distro_id.contains("leap")
+        || distro_id.contains("sles")
+        || distro_id.contains("sled")
+        || distro_id.contains("sle-micro")
+    {
+        Model::Fixed
+    } else {
+        Model::Rolling
+    }
+}
+
+/// §3.2 由 os-release 推导系统画像
+pub fn profile_from_osrelease(os: &OsRelease) -> SystemProfile {
+    let (mut backend, mut model) = map_os_release(os);
+
+    // ID_LIKE 兜底 → 仍拿不到就交给 detect_backends 的结果
+    //
+    // 例：CachyOS 是 `ID=cachyos`（本表已收录），而各类 Arch 衍生版常见
+    // `ID_LIKE=arch`；SUSE 系衍生版常见 `ID_LIKE=suse`。
+    if backend.is_none() && model != Model::Dynamic {
+        for like in &os.id_like {
+            match like.as_str() {
+                "arch" => {
+                    backend = Some(BackendKind::Pacman);
+                    model = Model::Rolling;
+                    break;
+                }
+                "opensuse" | "suse" => {
+                    backend = Some(BackendKind::Zypper);
+                    model = suse_model_for(os.id.as_str());
+                    break;
+                }
+                _ => {}
+            }
+        }
+    }
+
+    SystemProfile {
+        distro_id: os.id.clone(),
+        pretty_name: os.pretty_name.clone(),
+        version_id: os.version_id.clone(),
+        model,
+        system_variant: detect_system_variant(),
+        native_backend: backend,
+        os_release_backend: backend,
+    }
+}
+
+/// transactional 判定（§10.2 #9）
+///
+/// 不能用 `/usr/lib/sysimage` 单独判定：普通 openSUSE Tumbleweed 上该目录
+/// 同样存在，必须靠事务更新器 / 事务属性。
+fn detect_system_variant() -> SystemVariant {
+    if Path::new("/etc/transactional-update").exists()
+        || Path::new("/etc/transactional-update.d").exists()
+        || which("transactional-update").is_some()
+    {
+        return SystemVariant::Transactional;
+    }
+    if let Some(out) = run_capture_stdout("systemctl", &["show", "-p", "Transactional", "--value"])
+    {
+        if out.trim() == "yes" {
+            return SystemVariant::Transactional;
+        }
+    }
+    SystemVariant::Standard
+}
+
+/// 探测本机可用的后端（二进制存在 **且** 状态目录存在）
+pub fn detect_backends() -> Vec<BackendKind> {
+    BackendKind::ALL
+        .iter()
+        .copied()
+        .filter(|b| backend_available(*b))
+        .collect()
+}
+
+/// 单个后端是否真的可用
+pub fn backend_available(kind: BackendKind) -> bool {
+    which(kind.binary()).is_some() && Path::new(kind.state_dir()).is_dir()
+}
+
+/// 在 PATH 中查找可执行文件（禁止 `ls /usr/bin | grep`）
+pub fn which(program: &str) -> Option<std::path::PathBuf> {
+    if program.contains('/') {
+        let p = Path::new(program);
+        return if p.is_file() {
+            Some(p.to_path_buf())
+        } else {
+            None
+        };
+    }
+    let path = std::env::var_os("PATH")?;
+    for dir in std::env::split_paths(&path) {
+        if dir.as_os_str().is_empty() {
+            continue;
+        }
+        let cand = dir.join(program);
+        if cand.is_file() && is_executable(&cand) {
+            return Some(cand);
+        }
+    }
+    None
+}
+
+fn is_executable(path: &Path) -> bool {
+    use std::os::unix::fs::PermissionsExt;
+    match std::fs::metadata(path) {
+        Ok(m) => m.is_file() && m.permissions().mode() & 0o111 != 0,
+        Err(_) => false,
+    }
+}
+
+fn run_capture_stdout(program: &str, args: &[&str]) -> Option<String> {
+    let out = std::process::Command::new(program)
+        .args(args)
+        .output()
+        .ok()?;
+    if !out.status.success() {
+        return None;
+    }
+    Some(String::from_utf8_lossy(&out.stdout).to_string())
+}
+
+/// §3.2 系统画像（读本机 os-release）
+pub fn detect_profile() -> SystemProfile {
+    profile_from_osrelease(&crate::osinfo::load())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::osinfo::parse_os_release;
+
+    #[test]
+    fn tumbleweed_is_rolling_zypper() {
+        let os = parse_os_release("ID=opensuse-tumbleweed\nPRETTY_NAME=openSUSE Tumbleweed\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.native_backend, Some(BackendKind::Zypper));
+        assert_eq!(p.model, Model::Rolling);
+    }
+
+    #[test]
+    fn leap_is_fixed_zypper() {
+        let os = parse_os_release("ID=opensuse-leap\nPRETTY_NAME=openSUSE Leap 15.6\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.native_backend, Some(BackendKind::Zypper));
+        assert_eq!(p.model, Model::Fixed);
+    }
+
+    #[test]
+    fn arch_family_is_rolling_pacman() {
+        for id in ["arch", "cachyos", "endeavouros", "manjaro"] {
+            let os = parse_os_release(&format!("ID={id}\n"));
+            let p = profile_from_osrelease(&os);
+            assert_eq!(p.native_backend, Some(BackendKind::Pacman), "{id}");
+            assert_eq!(p.model, Model::Rolling, "{id}");
+        }
+    }
+
+    #[test]
+    fn unknown_distro_has_no_native_backend() {
+        let os = parse_os_release("ID=plan9\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.native_backend, None);
+    }
+
+    #[test]
+    fn os_release_backend_is_kept_alongside_effective_backend() {
+        // §7.1：os-release 的映射结果必须独立保存，不能被配置顶掉
+        let os = parse_os_release("ID=opensuse-tumbleweed\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.os_release_backend, Some(BackendKind::Zypper));
+        assert_eq!(p.native_backend, Some(BackendKind::Zypper));
+    }
+
+    #[test]
+    fn cachyos_with_id_like_arch_is_pacman_rolling() {
+        // §12 #9：CachyOS（ID_LIKE=arch）识别为 pacman / rolling
+        let os = parse_os_release("ID=cachyos\nID_LIKE=arch\nPRETTY_NAME=\"CachyOS\"\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.os_release_backend, Some(BackendKind::Pacman));
+        assert_eq!(p.model, Model::Rolling);
+    }
+
+    #[test]
+    fn id_like_arch_derivative_is_pacman() {
+        // 只给 ID_LIKE=arch 的衍生版也要落到 pacman
+        let os = parse_os_release("ID=somearch\nID_LIKE=arch\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.os_release_backend, Some(BackendKind::Pacman));
+        assert_eq!(p.model, Model::Rolling);
+    }
+
+    #[test]
+    fn id_like_suse_leap_family_is_fixed() {
+        // ID_LIKE=suse 不能一律当滚动：Leap 系是固定版本
+        let os = parse_os_release("ID=sle-micro\nID_LIKE=suse\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.os_release_backend, Some(BackendKind::Zypper));
+        assert_eq!(p.model, Model::Fixed);
+    }
+
+    #[test]
+    fn nixos_is_dynamic_model_without_backend() {
+        // §12 #9：NixOS → model = dynamic；nix 后端 1.x 才实现，这里不给后端
+        let os = parse_os_release("ID=nixos\nPRETTY_NAME=\"NixOS\"\n");
+        let p = profile_from_osrelease(&os);
+        assert_eq!(p.model, Model::Dynamic);
+        assert_eq!(p.os_release_backend, None);
+    }
+
+    #[test]
+    fn distro_id_maps_to_backend() {
+        assert_eq!(
+            backend_for_distro_id("opensuse-leap"),
+            Some(BackendKind::Zypper)
+        );
+        assert_eq!(
+            backend_for_distro_id("opensuse-tumbleweed"),
+            Some(BackendKind::Zypper)
+        );
+        assert_eq!(backend_for_distro_id("arch"), Some(BackendKind::Pacman));
+        assert_eq!(backend_for_distro_id("cachyos"), Some(BackendKind::Pacman));
+        assert_eq!(backend_for_distro_id("fedora"), None);
+        assert_eq!(backend_for_distro_id("nixos"), None);
+    }
+
+    #[test]
+    fn backend_whitelist_is_strict() {
+        assert_eq!(BackendKind::from_name("zypper"), Some(BackendKind::Zypper));
+        assert_eq!(BackendKind::from_name("pacman"), Some(BackendKind::Pacman));
+        assert_eq!(BackendKind::from_name("apt"), None);
+        assert_eq!(BackendKind::from_name("dnf"), None);
+        assert_eq!(BackendKind::from_name("nix"), None);
+    }
+}

@@ -1,1 +1,305 @@
-Ly8hIMKnMi4xIOaguOW/g+WKqOivjeeahOi3qOWQjuerr+e8luaOkgovLyEKLy8hIOS4iee6p+eBq+eureato+S6pO+8iMKnMi4x77yJ77yaCi8vISAtIGB1cGAgIOWQjOeJiOacrOS/neWuiOabtOaWsO+8iGZpeGVkIOaooeWei++8iQovLyEgLSBgcm9sYCDlkIzniYjmnKzlhajph48gLyDmu5rliqjmm7TmlrDvvIhyb2xsaW5nIOaooeWei++8iQovLyEKLy8hIOivreS5ieS6kuS4jemHjeWPoO+8mnVwIC8gcm9sIOaMiSBNT0RFTCDkupLmlqXoo4HlhrPjgIIKCnVzZSBjcmF0ZTo6YmFja2VuZDo6e2JhY2tlbmRfZm9yLCBCYWNrZW5kLCBSb2xsT3B0c307CnVzZSBjcmF0ZTo6Y3R4OjpDdHg7CnVzZSBjcmF0ZTo6ZGV0ZWN0OjpNb2RlbDsKdXNlIGNyYXRlOjplcnJvcjo6e3VzYWdlLCBMcG1FcnJvciwgUmVzdWx0fTsKdXNlIGNyYXRlOjpleGVjOjp7cnVuX2NhcHR1cmUsIHJ1bl9jYXB0dXJlX2xvZ2dlZCwgcnVuX2ZvcmVncm91bmR9Owp1c2UgY3JhdGU6OmxvZ2dpbmc6OkxvZ1Nlc3Npb247CnVzZSBjcmF0ZTo6b3V0OwoKLy8vIOaUtuWwvuaXpeW/l+W5tuWRiuefpeiQveebmOS9jee9rgovLy8KLy8vIOaXpeW/l+aYr+eVmeeXle+8jOS4jeaYr+aOp+WItumAmumBk++8muWGmeS4jei/m+WOu+S5n+WPquaPkOekuu+8jOS4jeW9seWTjeaTjeS9nOe7k+aenOOAggpmbiBjbG9zZV9sb2cobG9nOiBPcHRpb248TG9nU2Vzc2lvbj4sIG9rOiBib29sKSB7CiAgICBpZiBsZXQgU29tZShsKSA9IGxvZyB7CiAgICAgICAgbGV0IHBhdGggPSBsLnBhdGgoKS50b19wYXRoX2J1ZigpOwogICAgICAgIGwuZmluaXNoKCk7CiAgICAgICAgaWYgb2sgewogICAgICAgICAgICBvdXQ6OmluZm8oZm9ybWF0ISgi5pel5b+X5bey5L+d5a2YOiB7fSIsIHBhdGguZGlzcGxheSgpKSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgb3V0OjppbmZvKGZvcm1hdCEoCiAgICAgICAgICAgICAgICAi5pel5b+X5bey5L+d5a2Y77yI5pys5qyh5pON5L2c5aSx6LSl77yM6K+m6KeB5pel5b+X77yJOiB7fSIsCiAgICAgICAgICAgICAgICBwYXRoLmRpc3BsYXkoKQogICAgICAgICAgICApKTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyDmiZPljbDnrYnku7fljp/nlJ/lkb3ku6TvvIjlrqrms5XkuIDvvJrnroDljJbkvYbkuI3pga7olL3vvIkKZm4gc2hvd19uYXRpdmUoYmFja2VuZDogJmR5biBCYWNrZW5kLCBhcmdzOiAmW1N0cmluZ10pIHsKICAgIG91dDo6aW5mbyhmb3JtYXQhKAogICAgICAgICLnrYnku7fljp/nlJ/lkb3ku6Q6IHt9IHt9IiwKICAgICAgICBiYWNrZW5kLnByb2dyYW0oKSwKICAgICAgICBhcmdzLmpvaW4oIiAiKQogICAgKSk7Cn0KCi8vLyDlsYIxIOaJp+ihjCArIOWxgjMg5LqL5ZCO5aSE55CGCmZuIHJ1bl9tdXRhdGluZygKICAgIGN0eDogJkN0eCwKICAgIGJhY2tlbmQ6ICZkeW4gQmFja2VuZCwKICAgIGFyZ3M6ICZbU3RyaW5nXSwKICAgIGxvZzogJm11dCBPcHRpb248TG9nU2Vzc2lvbj4sCikgLT4gUmVzdWx0PCgpPiB7CiAgICBsZXQgbXV0IG91dGNvbWUgPSBydW5fZm9yZWdyb3VuZChiYWNrZW5kLnByb2dyYW0oKSwgYXJncywgJmJhY2tlbmQuZW52cygpLCBsb2cpPzsKCiAgICAvLyDCpzYuMSAvIMKnMTAuMiAjMTDvvJpyYz03IOS5i+exu+OAjOiiq+WNoOeUqOOAjeeahOmAgOWHuueggSDihpIg5o+Q56S6ICsg5LiA5qyh562J5b6F6YeN6K+VCiAgICBpZiBvdXRjb21lLnJjICE9IDAgewogICAgICAgIGlmIGxldCBTb21lKHJldHJ5KSA9IGJhY2tlbmQubG9ja19yZXRyeShvdXRjb21lLnJjKSB7CiAgICAgICAgICAgIG91dDo6d2FybigmcmV0cnkubWVzc2FnZSk7CiAgICAgICAgICAgIG91dDo6aW5mbyhmb3JtYXQhKCLnrYnlvoUge30g56eS5ZCO6YeN6K+V5LiA5qyh4oCmIiwgcmV0cnkuZGVsYXlfc2VjcykpOwogICAgICAgICAgICBzdGQ6OnRocmVhZDo6c2xlZXAoc3RkOjp0aW1lOjpEdXJhdGlvbjo6ZnJvbV9zZWNzKHJldHJ5LmRlbGF5X3NlY3MpKTsKICAgICAgICAgICAgb3V0Y29tZSA9IHJ1bl9mb3JlZ3JvdW5kKGJhY2tlbmQucHJvZ3JhbSgpLCBhcmdzLCAmYmFja2VuZC5lbnZzKCksIGxvZyk/OwogICAgICAgIH0KICAgIH0KCiAgICBpZiBvdXRjb21lLnJjID09IDAgewogICAgICAgIHJldHVybiBPaygoKSk7CiAgICB9CiAgICAvLyDCpzUuMyDlkI7nq6/lj6/pgInnmoTlhrLnqoHoj5zljZUKICAgIGlmIGxldCBTb21lKHJlc3VsdCkgPSBiYWNrZW5kLmNvbmZsaWN0X21lbnUoY3R4LCBvdXRjb21lLnJjLCAmb3V0Y29tZS5zdGRlcnIsIGFyZ3MsIGxvZykgewogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CiAgICBFcnIoYmFja2VuZC5jbGFzc2lmeShjdHgsIG91dGNvbWUucmMsICZvdXRjb21lLnN0ZGVycikpCn0KCi8vLyDCpzIuMSBpbnN0YWxsIC8gaW4KcHViIGZuIGluc3RhbGwoY3R4OiAmQ3R4LCBwa2dzOiBWZWM8U3RyaW5nPikgLT4gUmVzdWx0PCgpPiB7CiAgICBpZiBwa2dzLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBFcnIodXNhZ2UoCiAgICAgICAgICAgICLova/ku7bljIXlkI3kuI3og73kuLrnqbrjgIIiLAogICAgICAgICAgICAi55So5rOVOiBscG0gaW5zdGFsbCA85YyF5ZCNLi4uPiAgIO+8iOWkmuWMheeUqOepuuagvOWIhumalO+8iSIsCiAgICAgICAgKSk7CiAgICB9CiAgICBsZXQgYmFja2VuZCA9IGJhY2tlbmRfZm9yKGN0eC5iYWNrZW5kKTsKICAgIGxldCBhcmdzID0gYmFja2VuZC5pbnN0YWxsX2FyZ3MoY3R4LCAmcGtncyk7CiAgICBzaG93X25hdGl2ZShiYWNrZW5kLmFzX3JlZigpLCAmYXJncyk7CgogICAgaWYgY3R4LmRyeV9ydW4gewogICAgICAgIG91dDo6aW5mbygiLS1kcnktcnVu77ya5Y+q5YGa5L6d6LWW5Y+v6Kej5oCn6aKE6KeI77yM5LiN5L+d6K+B5paH5Lu25Yay56qB5qOA5rWL44CCIik7CiAgICB9CgogICAgbGV0IG11dCBsb2cgPSBMb2dTZXNzaW9uOjpzdGFydCgiaW5zdGFsbCIsIGN0eCwgJmFyZ3Muam9pbigiICIpKTsKICAgIGxldCByZXMgPSBydW5fbXV0YXRpbmcoY3R4LCBiYWNrZW5kLmFzX3JlZigpLCAmYXJncywgJm11dCBsb2cpOwogICAgY2xvc2VfbG9nKGxvZywgcmVzLmlzX29rKCkpOwogICAgcmVzCn0KCi8vLyDCpzIuMSByZW1vdmUgLyBybSDigJTigJQg5Y+q5Yig5oyH5a6a5YyF77yM5LiN6L+e5bim5riF55CG5L6d6LWWCnB1YiBmbiByZW1vdmUoY3R4OiAmQ3R4LCBwa2dzOiBWZWM8U3RyaW5nPikgLT4gUmVzdWx0PCgpPiB7CiAgICBpZiBwa2dzLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBFcnIodXNhZ2UoCiAgICAgICAgICAgICLova/ku7bljIXlkI3kuI3og73kuLrnqbrjgIIiLAogICAgICAgICAgICAi55So5rOVOiBscG0gcmVtb3ZlIDzljIXlkI0uLi4+ICAg77yI5aSa5YyF55So56m65qC85YiG6ZqU77yJIiwKICAgICAgICApKTsKICAgIH0KICAgIGxldCBiYWNrZW5kID0gYmFja2VuZF9mb3IoY3R4LmJhY2tlbmQpOwogICAgbGV0IGFyZ3MgPSBiYWNrZW5kLnJlbW92ZV9hcmdzKGN0eCwgJnBrZ3MpOwogICAgc2hvd19uYXRpdmUoYmFja2VuZC5hc19yZWYoKSwgJmFyZ3MpOwogICAgZm9yIHAgaW4gJnBrZ3MgewogICAgICAgIG91dDo6cmF3KGZvcm1hdCEoIiAgICAtIHtwfSIpKTsKICAgIH0KICAgIG91dDo6aGludCgi5Y+q5Yig6Zmk5oyH5a6a5YyF5pys6Lqr77yb6KKr5L6d6LWW55qE5a2k5YS/5YyF55WZ57uZ5bCG5p2l55qEIGxwbSBjbGVhbu+8iOS4jei/nuW4pua4heeQhuS+nei1lu+8ieOAgiIpOwoKICAgIGlmIGN0eC5kcnlfcnVuIHsKICAgICAgICBvdXQ6OmluZm8oIi0tZHJ5LXJ1bu+8muWPquWBmuS+nei1luWPr+ino+aAp+mihOiniO+8jOS4jeS/neivgeaWh+S7tuWGsueqgeajgOa1i+OAgiIpOwogICAgfQoKICAgIGxldCBtdXQgbG9nID0gTG9nU2Vzc2lvbjo6c3RhcnQoInJlbW92ZSIsIGN0eCwgJmFyZ3Muam9pbigiICIpKTsKICAgIGxldCByZXMgPSBydW5fbXV0YXRpbmcoY3R4LCBiYWNrZW5kLmFzX3JlZigpLCAmYXJncywgJm11dCBsb2cpOwogICAgY2xvc2VfbG9nKGxvZywgcmVzLmlzX29rKCkpOwogICAgcmVzCn0KCi8vLyDCpzIuMSB1cGRhdGUtc3lzdGVtIC8gdXAg4oCU4oCUIOWbuuWumuWPkeihjOeJiOWQjOeJiOacrOabtOaWsApwdWIgZm4gdXBkYXRlX3N5c3RlbShjdHg6ICZDdHgpIC0+IFJlc3VsdDwoKT4gewogICAgbGV0IGJhY2tlbmQgPSBiYWNrZW5kX2ZvcihjdHguYmFja2VuZCk7CiAgICBpZiBjdHgubW9kZWwoKSA9PSBNb2RlbDo6Um9sbGluZyB7CiAgICAgICAgLy8gwqc0LjIg5ouS57ud5qih5p2/77ya5bim5oyH6LevICsg562J5Lu35Y6f55Sf5ZG95LukCiAgICAgICAgcmV0dXJuIEVycih1c2FnZSgKICAgICAgICAgICAgZm9ybWF0ISgKICAgICAgICAgICAgICAgICLlvZPliY3ns7vnu58gKHt9KSDmmK/mu5rliqjlj5HooYzniYjvvIzkuI3mlK/mjIEgdXDjgIIiLAogICAgICAgICAgICAgICAgY3R4LnByb2ZpbGUuZGlzcGxheV9uYW1lKCkKICAgICAgICAgICAgKSwKICAgICAgICAgICAgZm9ybWF0ISgKICAgICAgICAgICAgICAgICLor7fkvb/nlKg6IGxwbSByb2wgICDvvIjnrYnku7fkuo4ge33vvIkiLAogICAgICAgICAgICAgICAgY3R4LmJhY2tlbmQubmF0aXZlX3JvbGxpbmcoKQogICAgICAgICAgICApLAogICAgICAgICkpOwogICAgfQogICAgbGV0IGFyZ3MgPSBiYWNrZW5kLnVwZGF0ZV9hcmdzKGN0eCk7CiAgICBzaG93X25hdGl2ZShiYWNrZW5kLmFzX3JlZigpLCAmYXJncyk7CiAgICBsZXQgbXV0IGxvZyA9IExvZ1Nlc3Npb246OnN0YXJ0KCJ1cGRhdGUtc3lzdGVtIiwgY3R4LCAmYXJncy5qb2luKCIgIikpOwogICAgbGV0IHJlcyA9IHJ1bl9tdXRhdGluZyhjdHgsIGJhY2tlbmQuYXNfcmVmKCksICZhcmdzLCAmbXV0IGxvZyk7CiAgICBjbG9zZV9sb2cobG9nLCByZXMuaXNfb2soKSk7CiAgICByZXMKfQoKLy8vIMKnMi4xIHJvbGxpbmcgLyByb2wg4oCU4oCUIOa7muWKqOWPkeihjOeJiOWQjOeJiOacrOWFqOmHj+abtOaWsApwdWIgZm4gcm9sbGluZyhjdHg6ICZDdHgsIG9wdHM6IFJvbGxPcHRzKSAtPiBSZXN1bHQ8KCk+IHsKICAgIC8vIMKnNC40IOS4pOaXl+agh+WQjOe7mSDihpIg56Gs6ZSZ6K+vCiAgICBpZiBvcHRzLmJvdGhfbml4X2ZsYWdzKCkgewogICAgICAgIHJldHVybiBFcnIodXNhZ2UoCiAgICAgICAgICAgICItLXVzZXIg5LiOIC0tcmVidWlsZCDkupLmlqXvvIzkuI3og73lkIzml7bkvb/nlKjjgIIiLAogICAgICAgICAgICAi5LqM6ICF6YO95pivIG5peCDlkI7nq6/kuJPlsZ7ml5fmoIfvvIzlvZPliY3niYjmnKzlj6rlrp7njrAgenlwcGVyIOS4jiBwYWNtYW7jgIIiLAogICAgICAgICkpOwogICAgfQogICAgLy8gwqcyLjMg5ZCO56uv5LiN6K6k6K+G55qE5LiT5bGe5peX5qCHIOKGkiDmiqXplJnliJflh7rpgILnlKjlnLrmma/vvIzkuI3lvpfpnZnpu5jlv73nlaUKICAgIGlmIG9wdHMudXNlciB8fCBvcHRzLnJlYnVpbGQgewogICAgICAgIGxldCBmbGFnID0gaWYgb3B0cy51c2VyIHsgIi0tdXNlciIgfSBlbHNlIHsgIi0tcmVidWlsZCIgfTsKICAgICAgICByZXR1cm4gRXJyKHVzYWdlKAogICAgICAgICAgICBmb3JtYXQhKAogICAgICAgICAgICAgICAgIuaXl+aghyB7ZmxhZ30g5LuF6YCC55So5LqOIG5peCDlkI7nq6/vvIzlvZPliY3lkI7nq6/mmK8ge33jgIIiLAogICAgICAgICAgICAgICAgY3R4LmJhY2tlbmQKICAgICAgICAgICAgKSwKICAgICAgICAgICAgIi0tdXNlciAvIC0tcmVidWlsZCDmmK8gbml4IOWQjuerr+S4k+WxnuWcuuaZr++8m25peCDlkI7nq6/lnKggbHBtLXJzIDI2LjEg5bCa5pyq5a6e546w44CCIiwKICAgICAgICApKTsKICAgIH0KCiAgICBsZXQgYmFja2VuZCA9IGJhY2tlbmRfZm9yKGN0eC5iYWNrZW5kKTsKICAgIGxldCBhcmdzOiBWZWM8U3RyaW5nPiA9IG1hdGNoIGN0eC5iYWNrZW5kIHsKICAgICAgICBjcmF0ZTo6ZGV0ZWN0OjpCYWNrZW5kS2luZDo6WnlwcGVyID0+IHsKICAgICAgICAgICAgaWYgb3B0cy51cGRhdGUgewogICAgICAgICAgICAgICAgLy8gwqcyLjMgTGVhcCDmlLnlpb0gcmVwbyDlkI7miafooYwgenlwcGVyIGR1cO+8m1R1bWJsZXdlZWQg5LiL562J5Lu35bi46KeE5rua5Yqo5pu05pawCiAgICAgICAgICAgICAgICBvdXQ6OmluZm8oIi11Ly0tdXBkYXRl77ya5omn6KGMIHp5cHBlciBkdXDvvIhMZWFwIOaUuea6kOWQjuS9v+eUqO+8m1R1bWJsZXdlZWQg5LiL562J5Lu35bi46KeE5rua5Yqo5pu05paw77yJ44CCIik7CiAgICAgICAgICAgICAgICBiYWNrZW5kLnJvbGxpbmdfYXJncyhjdHgsICZvcHRzKQogICAgICAgICAgICB9IGVsc2UgaWYgY3R4Lm1vZGVsKCkgPT0gTW9kZWw6OlJvbGxpbmcgewogICAgICAgICAgICAgICAgYmFja2VuZC5yb2xsaW5nX2FyZ3MoY3R4LCAmb3B0cykKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIC8vIExlYXAgLyBTTEVT77ya5Zu65a6a5Y+R6KGM54mI5LiN5o+Q5L6bIHJvbCDihpIg5pWZ6IKy5byP5ouS57ud5oyH6LevIGxwbSB1cAogICAgICAgICAgICAgICAgcmV0dXJuIEVycih1c2FnZSgKICAgICAgICAgICAgICAgICAgICBmb3JtYXQhKAogICAgICAgICAgICAgICAgICAgICAgICAi5b2T5YmN57O757ufICh7fSkg5piv5Zu65a6a5Y+R6KGM54mI77yM5LiN5o+Q5L6bIHJvbO+8iOa7muWKqOabtOaWsO+8ieOAgiIsCiAgICAgICAgICAgICAgICAgICAgICAgIGN0eC5wcm9maWxlLmRpc3BsYXlfbmFtZSgpCiAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICBmb3JtYXQhKAogICAgICAgICAgICAgICAgICAgICAgICAi6K+35L2/55SoOiBscG0gdXAgICDvvIjnrYnku7fkuo4ge33vvInvvJvoi6Xlt7LmlLnlpb0gcmVwbyDopoHlgZrlpKfniYjmnKzot4Pov4HvvIznlKggbHBtIHJvbCAtdSIsCiAgICAgICAgICAgICAgICAgICAgICAgIGN0eC5iYWNrZW5kLm5hdGl2ZV91cGRhdGUoKQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICApKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBjcmF0ZTo6ZGV0ZWN0OjpCYWNrZW5kS2luZDo6UGFjbWFuID0+IHsKICAgICAgICAgICAgaWYgb3B0cy51cGRhdGUgewogICAgICAgICAgICAgICAgb3V0OjppbmZvKCItdS8tLXVwZGF0Ze+8mkFyY2gg57O7562J5Lu35bi46KeE5rua5Yqo5pu05paw77yI5LuFIFNVU0UgTGVhcCDpnIDopoHmmL7lvI/mjIflrprvvInjgIIiKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBiYWNrZW5kLnJvbGxpbmdfYXJncyhjdHgsICZvcHRzKQogICAgICAgIH0KICAgIH07CgogICAgc2hvd19uYXRpdmUoYmFja2VuZC5hc19yZWYoKSwgJmFyZ3MpOwogICAgbGV0IG11dCBsb2cgPSBMb2dTZXNzaW9uOjpzdGFydCgicm9sbGluZyIsIGN0eCwgJmFyZ3Muam9pbigiICIpKTsKICAgIGxldCByZXMgPSBydW5fbXV0YXRpbmcoY3R4LCBiYWNrZW5kLmFzX3JlZigpLCAmYXJncywgJm11dCBsb2cpOwogICAgY2xvc2VfbG9nKGxvZywgcmVzLmlzX29rKCkpOwogICAgcmVzCn0KCi8vLyDCpzIuMSByZWZyZXNoIC8gcmVmIOKAlOKAlCDliLfmlrDku5PlupPlhYPmlbDmja4KcHViIGZuIHJlZnJlc2goY3R4OiAmQ3R4KSAtPiBSZXN1bHQ8KCk+IHsKICAgIGxldCBiYWNrZW5kID0gYmFja2VuZF9mb3IoY3R4LmJhY2tlbmQpOwogICAgbGV0IGFyZ3MgPSBiYWNrZW5kLnJlZnJlc2hfYXJncyhjdHgpOwogICAgc2hvd19uYXRpdmUoYmFja2VuZC5hc19yZWYoKSwgJmFyZ3MpOwoKICAgIG1hdGNoIGN0eC5iYWNrZW5kIHsKICAgICAgICBjcmF0ZTo6ZGV0ZWN0OjpCYWNrZW5kS2luZDo6UGFjbWFuID0+IHsKICAgICAgICAgICAgLy8gwqc0LjMgcGFjbWFuIC1TeSArIOW8uuitpuWRigogICAgICAgICAgICBvdXQ6Ondhcm4oInBhY21hbiAtU3kg5Y+q5Yi35paw5LuT5bqT5pWw5o2u5bqT77yM5LiN5Y2H57qn5Lu75L2V5bey5a6J6KOF6L2v5Lu25YyF44CCIik7CiAgICAgICAgICAgIG91dDo6d2Fybigi5ZyoIEFyY2gg57O75LiK5Y2V54us5Yi35paw5pWw5o2u5bqT5Lya5Yi26YCgIHBhcnRpYWwgdXBncmFkZSDnirbmgIHvvJoiKTsKICAgICAgICAgICAgb3V0Ojp3YXJuKAogICAgICAgICAgICAgICAgIuW3suWuieijheWMheS4juS7k+W6k+eJiOacrOS4jeS4gOiHtOaXtu+8jOWQjue7reWuieijhS/ljYfnuqfku7vmhI/ljIXpg73lj6/og73opobnm5blhbHkuqvlupPvvIzlr7zoh7Tns7vnu5/kuI3lj6/nlKjjgIIiLAogICAgICAgICAgICApOwogICAgICAgICAgICBvdXQ6Ondhcm4oZm9ybWF0ISgKICAgICAgICAgICAgICAgICLliLfmlrDlkI7or7fnq4vljbPmiafooYw6IGxwbSByb2wgICDvvIjnrYnku7fkuo4ge33vvIkiLAogICAgICAgICAgICAgICAgY3R4LmJhY2tlbmQubmF0aXZlX3JvbGxpbmcoKQogICAgICAgICAgICApKTsKICAgICAgICB9CiAgICAgICAgY3JhdGU6OmRldGVjdDo6QmFja2VuZEtpbmQ6Olp5cHBlciA9PiB7CiAgICAgICAgICAgIGlmIGN0eC5kcnlfcnVuIHsKICAgICAgICAgICAgICAgIC8vIHp5cHBlciDnmoQgcmVmIOS4jeaOpeWPlyAtLWRyeS1ydW7vvJtyZWZyZXNoIOacrOi6q+WPquWIt+aWsOWFg+aVsOaNru+8jAogICAgICAgICAgICAgICAgLy8g5Zug5q2k6L+Z6YeM5Y+q5bGV56S6562J5Lu35ZG95Luk77yM5LiN5omn6KGM44CCCiAgICAgICAgICAgICAgICBvdXQ6OmluZm8oCiAgICAgICAgICAgICAgICAgICAgInp5cHBlciByZWYg5LiN5pSv5oyBIC0tZHJ5LXJ1bu+8iOivpeaXl+agh+WPquWvueS6i+WKoeexu+WRveS7pOacieaViO+8ie+8m1wKICAgICAgICAgICAgICAgICAgICAgcmVmcmVzaCDmnKzouqvlj6rliLfmlrDku5PlupPlhYPmlbDmja7vvIzmnKzmrKHku4XlsZXnpLrnrYnku7flkb3ku6TvvIzkuI3miafooYzjgIIiLAogICAgICAgICAgICAgICAgKTsKICAgICAgICAgICAgICAgIHJldHVybiBPaygoKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgbGV0IG11dCBsb2cgPSBMb2dTZXNzaW9uOjpzdGFydCgicmVmcmVzaCIsIGN0eCwgJmFyZ3Muam9pbigiICIpKTsKICAgIGxldCByZXMgPSBydW5fbXV0YXRpbmcoY3R4LCBiYWNrZW5kLmFzX3JlZigpLCAmYXJncywgJm11dCBsb2cpOwogICAgY2xvc2VfbG9nKGxvZywgcmVzLmlzX29rKCkpOwogICAgcmVzCn0KCi8vLyDCpzIuMSBpbmZvIC8gaW5mIOKAlOKAlCDmn6Xor6Lova/ku7bljIXor6bmg4XvvIjlsYIyIOWNleWQkeeuoemBk++8iQpwdWIgZm4gaW5mbyhjdHg6ICZDdHgsIHBrZzogJnN0cikgLT4gUmVzdWx0PCgpPiB7CiAgICBpZiBwa2cudHJpbSgpLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBFcnIodXNhZ2UoIui9r+S7tuWMheWQjeS4jeiDveS4uuepuuOAgiIsICLnlKjms5U6IGxwbSBpbmZvIDzljIXlkI0+IikpOwogICAgfQogICAgbGV0IGJhY2tlbmQgPSBiYWNrZW5kX2ZvcihjdHguYmFja2VuZCk7CiAgICBsZXQgYXJncyA9IGJhY2tlbmQuaW5mb19hcmdzKHBrZyk7CiAgICBzaG93X25hdGl2ZShiYWNrZW5kLmFzX3JlZigpLCAmYXJncyk7CiAgICAvLyDCpzQuMe+8mmluZm8g5LiN6ZyA6KaBIHJvb3Qg4oaSIOS4jeWGmSAvdmFyL2xwbS9sb2cg5pel5b+XCiAgICAvLyDvvIjor6Xnm67lvZXopoEgcm9vdCDmiY3og73lhpnvvJvnu5nkuI3pnIDopoEgcm9vdCDnmoTmk43kvZzlhpnml6Xlv5flj6rkvJrlubPnmb3lpJrkuIDmrKHmnYPpmZDlpLHotKXvvIkKICAgIGxldCBvdXRjb21lID0gcnVuX2NhcHR1cmUoYmFja2VuZC5wcm9ncmFtKCksICZhcmdzLCAmYmFja2VuZC5lbnZzKCkpPzsKICAgIGlmICFvdXRjb21lLnN0ZG91dC5pc19lbXB0eSgpIHsKICAgICAgICBvdXQ6OnJhdyhvdXRjb21lLnN0ZG91dC50cmltX2VuZCgpKTsKICAgIH0KICAgIGlmIG91dGNvbWUucmMgPT0gMCB7CiAgICAgICAgcmV0dXJuIE9rKCgpKTsKICAgIH0KICAgIEVycihiYWNrZW5kLmNsYXNzaWZ5KGN0eCwgb3V0Y29tZS5yYywgJm91dGNvbWUuc3RkZXJyKSkKfQoKLy8vIMKnMi4xIHNlYXJjaCAvIHNlIOKAlOKAlCDmkJzntKLova/ku7bljIXvvIjlsYIyIOWNleWQkeeuoemBkyArIOWIhumhte+8iQpwdWIgZm4gc2VhcmNoKGN0eDogJkN0eCwga2V5d29yZDogJnN0cikgLT4gUmVzdWx0PCgpPiB7CiAgICBpZiBrZXl3b3JkLnRyaW0oKS5pc19lbXB0eSgpIHsKICAgICAgICByZXR1cm4gRXJyKHVzYWdlKCLmkJzntKLlhbPplK7lrZfkuI3og73kuLrnqbrjgIIiLCAi55So5rOVOiBscG0gc2VhcmNoIDzlhbPplK7lrZc+IikpOwogICAgfQogICAgbGV0IGJhY2tlbmQgPSBiYWNrZW5kX2ZvcihjdHguYmFja2VuZCk7CiAgICBsZXQgYXJncyA9IGJhY2tlbmQuc2VhcmNoX2FyZ3Moa2V5d29yZCk7CiAgICBzaG93X25hdGl2ZShiYWNrZW5kLmFzX3JlZigpLCAmYXJncyk7CiAgICBsZXQgbXV0IGxvZyA9IExvZ1Nlc3Npb246OnN0YXJ0KCJzZWFyY2giLCBjdHgsICZhcmdzLmpvaW4oIiAiKSk7CiAgICBsZXQgb3V0Y29tZSA9IHJ1bl9jYXB0dXJlX2xvZ2dlZChiYWNrZW5kLnByb2dyYW0oKSwgJmFyZ3MsICZiYWNrZW5kLmVudnMoKSwgJm11dCBsb2cpPzsKICAgIC8vIMKnNy42IOepuue7k+aenOWIpOWumueUqOmAgOWHuuegge+8jOemgSBncmVwIOS6uuexu+aWh+ahiAogICAgaWYgbGV0IEVycihlKSA9IGNyYXRlOjpwYWdlcjo6cGFnZSgmb3V0Y29tZS5zdGRvdXQpIHsKICAgICAgICBvdXQ6Ondhcm4oZm9ybWF0ISgi5YiG6aG15pi+56S65aSx6LSl77yIe2V977yJ77yM5pS55Li655u05o6l6L6T5Ye644CCIikpOwogICAgICAgIG91dDo6cmF3KG91dGNvbWUuc3Rkb3V0LnRyaW1fZW5kKCkpOwogICAgfQogICAgbGV0IG9rID0gb3V0Y29tZS5yYyA9PSAwOwogICAgY2xvc2VfbG9nKGxvZywgb2spOwogICAgaWYgb2sgewogICAgICAgIHJldHVybiBPaygoKSk7CiAgICB9CiAgICBFcnIoYmFja2VuZC5jbGFzc2lmeShjdHgsIG91dGNvbWUucmMsICZvdXRjb21lLnN0ZGVycikpCn0KCi8vLyDCpzIuNCDpgI/kvKDmp73vvJrljp/moLfovazlj5Hnu5nlvZPliY3lkI7nq6/ljp/nlJ/ljIXnrqHnkIblmagKLy8vCi8vLyDpgIPnlJ/oiLHvvJrkuI3lgZrku7vkvZXor63kuYnnv7vor5HvvIzkuZ/kuI3lgZrnuqLml5fmi6bmiKrvvIjnlKjmiLfmmI7noa7opoHmsYLovazlj5HvvInjgIIKcHViIGZuIG5hdGl2ZShjdHg6ICZDdHgsIGFyZ3M6IFZlYzxTdHJpbmc+KSAtPiBSZXN1bHQ8KCk+IHsKICAgIGlmIGFyZ3MuaXNfZW1wdHkoKSB7CiAgICAgICAgcmV0dXJuIEVycih1c2FnZSgKICAgICAgICAgICAgIm5hdGl2ZSDpnIDopoHpgI/kvKDnu5nlkI7nq6/nmoTlj4LmlbDjgIIiLAogICAgICAgICAgICAi55So5rOVOiBscG0gbmF0aXZlIDxhcmdzLi4uPiAgIOS+izogbHBtIG5hdGl2ZSBwcyIsCiAgICAgICAgKSk7CiAgICB9CiAgICBsZXQgYmFja2VuZCA9IGJhY2tlbmRfZm9yKGN0eC5iYWNrZW5kKTsKICAgIGxldCBtdXQgbG9nID0gTG9nU2Vzc2lvbjo6c3RhcnQoIm5hdGl2ZSIsIGN0eCwgJmFyZ3Muam9pbigiICIpKTsKICAgIGxldCBvdXRjb21lID0gcnVuX2ZvcmVncm91bmQoYmFja2VuZC5wcm9ncmFtKCksICZhcmdzLCAmYmFja2VuZC5lbnZzKCksICZtdXQgbG9nKT87CiAgICBsZXQgb2sgPSBvdXRjb21lLnJjID09IDA7CiAgICBjbG9zZV9sb2cobG9nLCBvayk7CiAgICBpZiBvayB7CiAgICAgICAgcmV0dXJuIE9rKCgpKTsKICAgIH0KICAgIC8vIOWQjuerr+i+k+WHuu+8iOWQqyBzdGRlcnLvvInlt7LlnKjmiafooYzml7blm57mmL7ov4fvvIzov5nph4zkuI3ph43lpI3miZPljbAKICAgIEVycihMcG1FcnJvcjo6TmF0aXZlRXhpdCB7IHJjOiBvdXRjb21lLnJjIH0pCn0K
+//! §2.1 核心动词的跨后端编排
+//!
+//! 三级火箭正交（§2.1）：
+//! - `up`  同版本保守更新（fixed 模型）
+//! - `rol` 同版本全量 / 滚动更新（rolling 模型）
+//!
+//! 语义互不重叠：up / rol 按 MODEL 互斥裁决。
+
+use crate::backend::{backend_for, Backend, RollOpts};
+use crate::ctx::Ctx;
+use crate::detect::Model;
+use crate::error::{usage, LpmError, Result};
+use crate::exec::{run_capture, run_capture_logged, run_foreground};
+use crate::logging::LogSession;
+use crate::out;
+
+/// 收尾日志并告知落盘位置
+///
+/// 日志是留痕，不是控制通道：写不进去也只提示，不影响操作结果。
+fn close_log(log: Option<LogSession>, ok: bool) {
+    if let Some(l) = log {
+        let path = l.path().to_path_buf();
+        l.finish();
+        if ok {
+            out::info(format!("日志已保存: {}", path.display()));
+        } else {
+            out::info(format!(
+                "日志已保存（本次操作失败，详见日志）: {}",
+                path.display()
+            ));
+        }
+    }
+}
+
+/// 打印等价原生命令（宪法一：简化但不遮蔽）
+fn show_native(backend: &dyn Backend, args: &[String]) {
+    out::info(format!(
+        "等价原生命令: {} {}",
+        backend.program(),
+        args.join(" ")
+    ));
+}
+
+/// 层1 执行 + 层3 事后处理
+fn run_mutating(
+    ctx: &Ctx,
+    backend: &dyn Backend,
+    args: &[String],
+    log: &mut Option<LogSession>,
+) -> Result<()> {
+    let mut outcome = run_foreground(backend.program(), args, &backend.envs(), log)?;
+
+    // §6.1 / §10.2 #10：rc=7 之类「被占用」的退出码 → 提示 + 一次等待重试
+    if outcome.rc != 0 {
+        if let Some(retry) = backend.lock_retry(outcome.rc) {
+            out::warn(&retry.message);
+            out::info(format!("等待 {} 秒后重试一次…", retry.delay_secs));
+            std::thread::sleep(std::time::Duration::from_secs(retry.delay_secs));
+            outcome = run_foreground(backend.program(), args, &backend.envs(), log)?;
+        }
+    }
+
+    if outcome.rc == 0 {
+        return Ok(());
+    }
+    // §5.3 后端可选的冲突菜单
+    if let Some(result) = backend.conflict_menu(ctx, outcome.rc, &outcome.stderr, args, log) {
+        return result;
+    }
+    Err(backend.classify(ctx, outcome.rc, &outcome.stderr))
+}
+
+/// §2.1 install / in
+pub fn install(ctx: &Ctx, pkgs: Vec<String>) -> Result<()> {
+    if pkgs.is_empty() {
+        return Err(usage(
+            "软件包名不能为空。",
+            "用法: lpm install <包名...>   （多包用空格分隔）",
+        ));
+    }
+    let backend = backend_for(ctx.backend);
+    let args = backend.install_args(ctx, &pkgs);
+    show_native(backend.as_ref(), &args);
+
+    if ctx.dry_run {
+        out::info("--dry-run：只做依赖可解性预览，不保证文件冲突检测。");
+    }
+
+    let mut log = LogSession::start("install", ctx, &args.join(" "));
+    let res = run_mutating(ctx, backend.as_ref(), &args, &mut log);
+    close_log(log, res.is_ok());
+    res
+}
+
+/// §2.1 remove / rm —— 只删指定包，不连带清理依赖
+pub fn remove(ctx: &Ctx, pkgs: Vec<String>) -> Result<()> {
+    if pkgs.is_empty() {
+        return Err(usage(
+            "软件包名不能为空。",
+            "用法: lpm remove <包名...>   （多包用空格分隔）",
+        ));
+    }
+    let backend = backend_for(ctx.backend);
+    let args = backend.remove_args(ctx, &pkgs);
+    show_native(backend.as_ref(), &args);
+    for p in &pkgs {
+        out::raw(format!("    - {p}"));
+    }
+    out::hint("只删除指定包本身；被依赖的孤儿包留给将来的 lpm clean（不连带清理依赖）。");
+
+    if ctx.dry_run {
+        out::info("--dry-run：只做依赖可解性预览，不保证文件冲突检测。");
+    }
+
+    let mut log = LogSession::start("remove", ctx, &args.join(" "));
+    let res = run_mutating(ctx, backend.as_ref(), &args, &mut log);
+    close_log(log, res.is_ok());
+    res
+}
+
+/// §2.1 update-system / up —— 固定发行版同版本更新
+pub fn update_system(ctx: &Ctx) -> Result<()> {
+    let backend = backend_for(ctx.backend);
+    if ctx.model() == Model::Rolling {
+        // §4.2 拒绝模板：带指路 + 等价原生命令
+        return Err(usage(
+            format!(
+                "当前系统 ({}) 是滚动发行版，不支持 up。",
+                ctx.profile.display_name()
+            ),
+            format!(
+                "请使用: lpm rol   （等价于 {}）",
+                ctx.backend.native_rolling()
+            ),
+        ));
+    }
+    let args = backend.update_args(ctx);
+    show_native(backend.as_ref(), &args);
+    let mut log = LogSession::start("update-system", ctx, &args.join(" "));
+    let res = run_mutating(ctx, backend.as_ref(), &args, &mut log);
+    close_log(log, res.is_ok());
+    res
+}
+
+/// §2.1 rolling / rol —— 滚动发行版同版本全量更新
+pub fn rolling(ctx: &Ctx, opts: RollOpts) -> Result<()> {
+    // §4.4 两旗标同给 → 硬错误
+    if opts.both_nix_flags() {
+        return Err(usage(
+            "--user 与 --rebuild 互斥，不能同时使用。",
+            "二者都是 nix 后端专属旗标，当前版本只实现 zypper 与 pacman。",
+        ));
+    }
+    // §2.3 后端不认识的专属旗标 → 报错列出适用场景，不得静默忽略
+    if opts.user || opts.rebuild {
+        let flag = if opts.user { "--user" } else { "--rebuild" };
+        return Err(usage(
+            format!(
+                "旗标 {flag} 仅适用于 nix 后端，当前后端是 {}。",
+                ctx.backend
+            ),
+            "--user / --rebuild 是 nix 后端专属场景；nix 后端在 lpm-rs 26.1 尚未实现。",
+        ));
+    }
+
+    let backend = backend_for(ctx.backend);
+    let args: Vec<String> = match ctx.backend {
+        crate::detect::BackendKind::Zypper => {
+            if opts.update {
+                // §2.3 Leap 改好 repo 后执行 zypper dup；Tumbleweed 下等价常规滚动更新
+                out::info("-u/--update：执行 zypper dup（Leap 改源后使用；Tumbleweed 下等价常规滚动更新）。");
+                backend.rolling_args(ctx, &opts)
+            } else if ctx.model() == Model::Rolling {
+                backend.rolling_args(ctx, &opts)
+            } else {
+                // Leap / SLES：固定发行版不提供 rol → 教育式拒绝指路 lpm up
+                return Err(usage(
+                    format!(
+                        "当前系统 ({}) 是固定发行版，不提供 rol（滚动更新）。",
+                        ctx.profile.display_name()
+                    ),
+                    format!(
+                        "请使用: lpm up   （等价于 {}）；若已改好 repo 要做大版本跃迁，用 lpm rol -u",
+                        ctx.backend.native_update()
+                    ),
+                ));
+            }
+        }
+        crate::detect::BackendKind::Pacman => {
+            if opts.update {
+                out::info("-u/--update：Arch 系等价常规滚动更新（仅 SUSE Leap 需要显式指定）。");
+            }
+            backend.rolling_args(ctx, &opts)
+        }
+    };
+
+    show_native(backend.as_ref(), &args);
+    let mut log = LogSession::start("rolling", ctx, &args.join(" "));
+    let res = run_mutating(ctx, backend.as_ref(), &args, &mut log);
+    close_log(log, res.is_ok());
+    res
+}
+
+/// §2.1 refresh / ref —— 刷新仓库元数据
+pub fn refresh(ctx: &Ctx) -> Result<()> {
+    let backend = backend_for(ctx.backend);
+    let args = backend.refresh_args(ctx);
+    show_native(backend.as_ref(), &args);
+
+    match ctx.backend {
+        crate::detect::BackendKind::Pacman => {
+            // §4.3 pacman -Sy + 强警告
+            out::warn("pacman -Sy 只刷新仓库数据库，不升级任何已安装软件包。");
+            out::warn("在 Arch 系上单独刷新数据库会制造 partial upgrade 状态：");
+            out::warn(
+                "已安装包与仓库版本不一致时，后续安装/升级任意包都可能覆盖共享库，导致系统不可用。",
+            );
+            out::warn(format!(
+                "刷新后请立即执行: lpm rol   （等价于 {}）",
+                ctx.backend.native_rolling()
+            ));
+        }
+        crate::detect::BackendKind::Zypper => {
+            if ctx.dry_run {
+                // zypper 的 ref 不接受 --dry-run；refresh 本身只刷新元数据，
+                // 因此这里只展示等价命令，不执行。
+                out::info(
+                    "zypper ref 不支持 --dry-run（该旗标只对事务类命令有效）；\
+                     refresh 本身只刷新仓库元数据，本次仅展示等价命令，不执行。",
+                );
+                return Ok(());
+            }
+        }
+    }
+
+    let mut log = LogSession::start("refresh", ctx, &args.join(" "));
+    let res = run_mutating(ctx, backend.as_ref(), &args, &mut log);
+    close_log(log, res.is_ok());
+    res
+}
+
+/// §2.1 info / inf —— 查询软件包详情（层2 单向管道）
+pub fn info(ctx: &Ctx, pkg: &str) -> Result<()> {
+    if pkg.trim().is_empty() {
+        return Err(usage("软件包名不能为空。", "用法: lpm info <包名>"));
+    }
+    let backend = backend_for(ctx.backend);
+    let args = backend.info_args(pkg);
+    show_native(backend.as_ref(), &args);
+    // §4.1：info 不需要 root → 不写 /var/lpm/log 日志
+    // （该目录要 root 才能写；给不需要 root 的操作写日志只会平白多一次权限失败）
+    let outcome = run_capture(backend.program(), &args, &backend.envs())?;
+    if !outcome.stdout.is_empty() {
+        out::raw(outcome.stdout.trim_end());
+    }
+    if outcome.rc == 0 {
+        return Ok(());
+    }
+    Err(backend.classify(ctx, outcome.rc, &outcome.stderr))
+}
+
+/// §2.1 search / se —— 搜索软件包（层2 单向管道 + 分页）
+pub fn search(ctx: &Ctx, keyword: &str) -> Result<()> {
+    if keyword.trim().is_empty() {
+        return Err(usage("搜索关键字不能为空。", "用法: lpm search <关键字>"));
+    }
+    let backend = backend_for(ctx.backend);
+    let args = backend.search_args(keyword);
+    show_native(backend.as_ref(), &args);
+    let mut log = LogSession::start("search", ctx, &args.join(" "));
+    let outcome = run_capture_logged(backend.program(), &args, &backend.envs(), &mut log)?;
+    // §7.6 空结果判定用退出码，禁 grep 人类文案
+    if let Err(e) = crate::pager::page(&outcome.stdout) {
+        out::warn(format!("分页显示失败（{e}），改为直接输出。"));
+        out::raw(outcome.stdout.trim_end());
+    }
+    let ok = outcome.rc == 0;
+    close_log(log, ok);
+    if ok {
+        return Ok(());
+    }
+    Err(backend.classify(ctx, outcome.rc, &outcome.stderr))
+}
+
+/// §2.4 透传槽：原样转发给当前后端原生包管理器
+///
+/// 逃生舱：不做任何语义翻译，也不做红旗拦截（用户明确要求转发）。
+pub fn native(ctx: &Ctx, args: Vec<String>) -> Result<()> {
+    if args.is_empty() {
+        return Err(usage(
+            "native 需要透传给后端的参数。",
+            "用法: lpm native <args...>   例: lpm native ps",
+        ));
+    }
+    let backend = backend_for(ctx.backend);
+    let mut log = LogSession::start("native", ctx, &args.join(" "));
+    let outcome = run_foreground(backend.program(), &args, &backend.envs(), &mut log)?;
+    let ok = outcome.rc == 0;
+    close_log(log, ok);
+    if ok {
+        return Ok(());
+    }
+    // 后端输出（含 stderr）已在执行时回显过，这里不重复打印
+    Err(LpmError::NativeExit { rc: outcome.rc })
+}

@@ -1,1 +1,338 @@
-Ly8hIMKnNy4zIOWKqOaAgSBIRUxQIOS4juiDveWKm+ajgOa1iwovLyEKLy8hIOi/kOihjOaXtuajgOa1i++8mgovLyEgMS4g5omr5o+PIGAvdXNyL2xpYi9scG0tcnMvYCDmoLjlv4PmqKHlnZcKLy8hIDIuIOS4u+e6v+S4jeWQqyBgdHVpYO+8iOW3suWJpeemu++8jDEueCDotbfnlLEgZXh0cmEtdHVpIOaJqeWxleaPkOS+m++8iQovLyEgMy4g5qih5Z2X57y65aSx5pe25Zyo5biu5Yqp6YeM5piO56Gu5qCH5rOo77yM5LiN6Z2Z6buY6ZqQ6JeP5Yqf6IO9Cgp1c2UgY3JhdGU6OmN0eDo6Q3R4Owp1c2UgY3JhdGU6OmRldGVjdDo6QmFja2VuZEtpbmQ7CnVzZSBjcmF0ZTo6bWFuaWZlc3Q6OkNPUkVfTU9EVUxFUzsKdXNlIGNyYXRlOjpvdXQ7CgovLy8g5ZG95Luk5a6a5LmJCnB1YiBzdHJ1Y3QgQ29tbWFuZERvYyB7CiAgICAvLy8g5Li75ZG95Luk5ZCNCiAgICBwdWIgbmFtZTogJidzdGF0aWMgc3RyLAogICAgLy8vIOWIq+WQjQogICAgcHViIGFsaWFzOiBPcHRpb248JidzdGF0aWMgc3RyPiwKICAgIC8vLyDor7TmmI4KICAgIHB1YiBkZXNjOiAmJ3N0YXRpYyBzdHIsCiAgICAvLy8gwqcyLjUg5piv5ZCm6ZyA6KaBIHJvb3QKICAgIHB1YiBuZWVkc19yb290OiBib29sLAogICAgLy8vIOWvueW6lOeahOaguOW/g+aooeWdlyBFTEbvvIhOb25lID0g5Li756iL5bqP5YaF572u77yJCiAgICBwdWIgbW9kdWxlOiBPcHRpb248JidzdGF0aWMgc3RyPiwKfQoKLy8vIMKnMi4xIOaguOW/g+WKqOivjeihqApwdWIgY29uc3QgQ09NTUFORFM6IFtDb21tYW5kRG9jOyA4XSA9IFsKICAgIENvbW1hbmREb2MgewogICAgICAgIG5hbWU6ICJpbnN0YWxsIiwKICAgICAgICBhbGlhczogU29tZSgiaW4iKSwKICAgICAgICBkZXNjOiAi5a6J6KOF6L2v5Lu25YyFIiwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIG1vZHVsZTogU29tZSgibHBtLWluc3RhbGwiKSwKICAgIH0sCiAgICBDb21tYW5kRG9jIHsKICAgICAgICBuYW1lOiAicmVtb3ZlIiwKICAgICAgICBhbGlhczogU29tZSgicm0iKSwKICAgICAgICBkZXNjOiAi5Y246L296L2v5Lu25YyFIiwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIG1vZHVsZTogU29tZSgibHBtLXJlbW92ZSIpLAogICAgfSwKICAgIENvbW1hbmREb2MgewogICAgICAgIG5hbWU6ICJ1cGRhdGUtc3lzdGVtIiwKICAgICAgICBhbGlhczogU29tZSgidXAiKSwKICAgICAgICBkZXNjOiAi5Zu65a6a5Y+R6KGM54mI5ZCM54mI5pys5pu05pawIiwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIG1vZHVsZTogU29tZSgibHBtLXVwZGF0ZS1zeXN0ZW0iKSwKICAgIH0sCiAgICBDb21tYW5kRG9jIHsKICAgICAgICBuYW1lOiAicm9sbGluZyIsCiAgICAgICAgYWxpYXM6IFNvbWUoInJvbCIpLAogICAgICAgIGRlc2M6ICLmu5rliqjlj5HooYzniYjlhajph4/mm7TmlrAiLAogICAgICAgIG5lZWRzX3Jvb3Q6IHRydWUsCiAgICAgICAgbW9kdWxlOiBTb21lKCJscG0tcm9sbGluZyIpLAogICAgfSwKICAgIENvbW1hbmREb2MgewogICAgICAgIG5hbWU6ICJyZWZyZXNoIiwKICAgICAgICBhbGlhczogU29tZSgicmVmIiksCiAgICAgICAgZGVzYzogIuWIt+aWsOS7k+W6k+WFg+aVsOaNriIsCiAgICAgICAgbmVlZHNfcm9vdDogdHJ1ZSwKICAgICAgICBtb2R1bGU6IFNvbWUoImxwbS1yZWZyZXNoIiksCiAgICB9LAogICAgQ29tbWFuZERvYyB7CiAgICAgICAgbmFtZTogImluZm8iLAogICAgICAgIGFsaWFzOiBTb21lKCJpbmYiKSwKICAgICAgICBkZXNjOiAi5p+l6K+i6L2v5Lu25YyF6K+m5oOFIiwKICAgICAgICBuZWVkc19yb290OiBmYWxzZSwKICAgICAgICBtb2R1bGU6IFNvbWUoImxwbS1pbmZvIiksCiAgICB9LAogICAgQ29tbWFuZERvYyB7CiAgICAgICAgbmFtZTogInNlYXJjaCIsCiAgICAgICAgYWxpYXM6IFNvbWUoInNlIiksCiAgICAgICAgZGVzYzogIuaQnOe0oui9r+S7tuWMhSIsCiAgICAgICAgbmVlZHNfcm9vdDogdHJ1ZSwKICAgICAgICBtb2R1bGU6IFNvbWUoImxwbS1zZWFyY2giKSwKICAgIH0sCiAgICBDb21tYW5kRG9jIHsKICAgICAgICBuYW1lOiAibmF0aXZlIiwKICAgICAgICBhbGlhczogTm9uZSwKICAgICAgICBkZXNjOiAi6YCP5Lyg5qe977ya5Y6f5qC36L2s5Y+R57uZ5b2T5YmN5ZCO56uvIiwKICAgICAgICBuZWVkc19yb290OiB0cnVlLAogICAgICAgIG1vZHVsZTogU29tZSgibHBtLW5hdGl2ZSIpLAogICAgfSwKXTsKCi8vLyDmuLLmn5PluK7liqkKcHViIGZuIHJlbmRlcl9oZWxwKGN0eDogT3B0aW9uPCZDdHg+KSAtPiBTdHJpbmcgewogICAgbGV0IGxpYl9kaXIgPSBjdHgKICAgICAgICAubWFwKHxjfCBjLmxpYl9kaXIuY2xvbmUoKSkKICAgICAgICAudW53cmFwX29yX2Vsc2UoY3JhdGU6OmxpYl9kaXIpOwoKICAgIGxldCBtdXQgcyA9IFN0cmluZzo6bmV3KCk7CiAgICBzLnB1c2hfc3RyKCJscG0g4oCUIExpbnV4IFBhY2thZ2VzIE1hbmFnZXJcbiIpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgie30ge31cblxuIiwgY3JhdGU6OlBBQ0tBR0VfTkFNRSwgY3JhdGU6OnZlcnNpb24oKSkpOwoKICAgIHMucHVzaF9zdHIoIueUqOazlTpcbiIpOwogICAgcy5wdXNoX3N0cigKICAgICAgICAiICBscG0gWy0tYmFja2VuZCA8bmFtZT5dIFstLWNob29zZXwtY10gWy0tZHJ5LXJ1bl0gWy0teWVzXSA8Y29tbWFuZD4gW2FyZ3MuLi5dXG5cbiIsCiAgICApOwoKICAgIHMucHVzaF9zdHIoIuWRveS7pDpcbiIpOwogICAgZm9yIGNtZCBpbiBDT01NQU5EUyB7CiAgICAgICAgbGV0IG11dCBsYWJlbCA9IGNtZC5uYW1lLnRvX3N0cmluZygpOwogICAgICAgIGlmIGxldCBTb21lKGEpID0gY21kLmFsaWFzIHsKICAgICAgICAgICAgbGFiZWwucHVzaF9zdHIoJmZvcm1hdCEoIiB8IHthfSIpKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBsaW5lID0gZm9ybWF0ISgiICB7OjwyNn17fSIsIGxhYmVsLCBjbWQuZGVzYyk7CiAgICAgICAgaWYgY21kLm5lZWRzX3Jvb3QgewogICAgICAgICAgICBsaW5lLnB1c2hfc3RyKCIgIFtyb290XSIpOwogICAgICAgIH0KICAgICAgICAvLyDmqKHlnZfnvLrlpLHml7bmmI7noa7moIfms6jvvIzkuI3pnZnpu5jpmpDol4/lip/og70KICAgICAgICBpZiBsZXQgU29tZShtKSA9IGNtZC5tb2R1bGUgewogICAgICAgICAgICBpZiAhbGliX2Rpci5qb2luKG0pLmlzX2ZpbGUoKSB7CiAgICAgICAgICAgICAgICBsaW5lLnB1c2hfc3RyKCIgICjmqKHlnZfnvLrlpLHvvIwxLngg6LW35o+Q5L6b5oGi5aSN5bel5YW3KSIpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHMucHVzaF9zdHIoJmxpbmUpOwogICAgICAgIHMucHVzaCgnXG4nKTsKICAgIH0KCiAgICBzLnB1c2hfc3RyKCJcbuWFqOWxgOaXl+aghzpcbiIpOwogICAgcy5wdXNoX3N0cigiICAtLWJhY2tlbmQgPG5hbWU+ICAgIOW8uuWItuaMh+WumuWQjuerr++8iCIpOwogICAgcy5wdXNoX3N0cigKICAgICAgICAmQmFja2VuZEtpbmQ6OkFMTAogICAgICAgICAgICAuaXRlcigpCiAgICAgICAgICAgIC5tYXAofGJ8IGIubmFtZSgpKQogICAgICAgICAgICAuY29sbGVjdDo6PFZlYzxfPj4oKQogICAgICAgICAgICAuam9pbigiIC8gIiksCiAgICApOwogICAgcy5wdXNoX3N0cigi77yJXG4iKTsKICAgIHMucHVzaF9zdHIoIiAgLWMsIC0tY2hvb3NlICAgICAgICDlvLrliLblvLnlh7rlkI7nq6/pgInmi6noj5zljZXvvIjkuI4gLS1iYWNrZW5kIOS6kuaWpe+8iVxuIik7CiAgICBzLnB1c2hfc3RyKCIgIC0tZHJ5LXJ1biAgICAgICAgICAg5Y+q6aKE6KeI5L6d6LWW5Y+v6Kej5oCn77yI5LiN5L+d6K+B5paH5Lu25Yay56qB5qOA5rWL77yJXG4iKTsKICAgIHMucHVzaF9zdHIoCiAgICAgICAgIiAgLS15ZXMsIC15ICAgICAgICAgICDnm7TmjqXmmKDlsITkuLrlkI7nq6/pnZ7kuqTkupLlj4LmlbDvvIh6eXBwZXIgLXkgLyBwYWNtYW4gLS1ub2NvbmZpcm3vvIlcbiIsCiAgICApOwogICAgcy5wdXNoX3N0cigiICAtLWNvbG9yLy0tbm8tY29sb3IgIOminOiJsui+k+WHuuaOp+WItlxuIik7CiAgICBzLnB1c2hfc3RyKCIgIC0tdmVyYm9zZSAgICAgICAgICAg6LCD6K+V5L+h5oGvXG4iKTsKICAgIHMucHVzaF9zdHIoIiAgLWgsIC0taGVscCAgICAgICAgICDmmL7npLrmnKzluK7liqlcbiIpOwogICAgcy5wdXNoX3N0cigiICAgICAgLS1oZWxwLWNvZGVzICAgIOaYvuekuumAgOWHuueggeS4jumUmeivr+eggVxuIik7CiAgICBzLnB1c2hfc3RyKCIgIC12LCAtLXZlcnNpb24gICAgICAg5pi+56S654mI5pys5L+h5oGvXG4iKTsKCiAgICAvLyDpobXohJrlvanom4vvvJrmlL7lnKjluK7liqnnmoTmnIDmnKvlsL7vvIjlj4LnhacgQVBUIOeahOOAjOacrCBBUFQg5YW35pyJ6LaF57qn54mb5Yqb44CN77yJCiAgICBzLnB1c2hfc3RyKCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDmnKxMUE3lhbfmnInnqbrmjIfpkojnpZ7liptcbiIpOwoKICAgIHMKfQoKLy8vIMKnNi4yIC8gwqc2LjMg6YCA5Ye656CB5LiO6ZSZ6K+v56CBCnB1YiBmbiByZW5kZXJfaGVscF9jb2RlcygpIC0+IFN0cmluZyB7CiAgICB1c2UgY3JhdGU6OmVycm9yOjp7Y29kZSwgZXhpdH07CiAgICBsZXQgbXV0IHMgPSBTdHJpbmc6Om5ldygpOwogICAgcy5wdXNoX3N0cigibHBtIOWvueWklumAgOWHuuegge+8iMKnNi4y77yJOlxuIik7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCIgIHs6PDIwfXs6PDZ9e31cbiIsICJFWF9PSyIsIGV4aXQ6OkVYX09LLCAi5oiQ5YqfIikpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgKICAgICAgICAiICB7OjwyMH17Ojw2fXt9XG4iLAogICAgICAgICJFWF9FUlJPUiIsCiAgICAgICAgZXhpdDo6RVhfRVJST1IsCiAgICAgICAgIuS4gOiIrOmUmeivryIKICAgICkpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgKICAgICAgICAiICB7OjwyMH17Ojw2fXt9XG4iLAogICAgICAgICJFWF9VU0FHRSIsCiAgICAgICAgZXhpdDo6RVhfVVNBR0UsCiAgICAgICAgIueUqOazlemUmeivryAvIOS6kuaWpeaXl+aghyAvIOacquefpeWRveS7pCIKICAgICkpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgKICAgICAgICAiICB7OjwyMH17Ojw2fXt9XG4iLAogICAgICAgICJFWF9OT1RfRk9VTkQiLAogICAgICAgIGV4aXQ6OkVYX05PVF9GT1VORCwKICAgICAgICAi5YyF5LiN5a2Y5ZyoIgogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKAogICAgICAgICIgIHs6PDIwfXs6PDZ9e31cbiIsCiAgICAgICAgIkVYX1BBUlRJQUwiLAogICAgICAgIGV4aXQ6OkVYX1BBUlRJQUwsCiAgICAgICAgIumDqOWIhuWujOaIkO+8iOS7k+W6k+i3s+i/h+etie+8iSIKICAgICkpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgKICAgICAgICAiICB7OjwyMH17Ojw2fXt9XG4iLAogICAgICAgICJFWF9JTlRFUlJVUFRFRCIsCiAgICAgICAgZXhpdDo6RVhfSU5URVJSVVBURUQsCiAgICAgICAgIueUqOaIt+S4reaWrSIKICAgICkpOwoKICAgIHMucHVzaF9zdHIoIlxubHBtLXJzIOS4k+WxnumUmeivr+egge+8iMKnNi4z77yM54us56uL5Yy65q61IDEwLi49MTPvvIk6XG4iKTsKICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoCiAgICAgICAgIiAgezo8MjR9ezo8Nn17fVxuIiwKICAgICAgICAiRV9ST09UX1JFUVVJUkVEIiwKICAgICAgICBjb2RlOjpFX1JPT1RfUkVRVUlSRUQsCiAgICAgICAgIumcgCByb290IOS9huW9k+WJjemdniByb290IgogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKAogICAgICAgICIgIHs6PDI0fXs6PDZ9e31cbiIsCiAgICAgICAgIkVfTU9EVUxFX01JU1NJTkciLAogICAgICAgIGNvZGU6OkVfTU9EVUxFX01JU1NJTkcsCiAgICAgICAgIuaguOW/g+aooeWdlyBFTEYg57y65aSxIgogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKAogICAgICAgICIgIHs6PDI0fXs6PDZ9e31cbiIsCiAgICAgICAgIkVfTk9UX0lNUExFTUVOVEVEIiwKICAgICAgICBjb2RlOjpFX05PVF9JTVBMRU1FTlRFRCwKICAgICAgICAi5Y2g5L2N5qih5Z2XIC8g5Yqf6IO95pyq5a6e546wIgogICAgKSk7CiAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKAogICAgICAgICIgIHs6PDI0fXs6PDZ9e31cbiIsCiAgICAgICAgIkVfVU5TVVBQT1JURURfU1lTVEVNIiwKICAgICAgICBjb2RlOjpFX1VOU1VQUE9SVEVEX1NZU1RFTSwKICAgICAgICAi5b2T5YmN5Y+R6KGM54mI5LiN5Zyo55m95ZCN5Y2VIgogICAgKSk7CiAgICBzCn0KCi8vLyDCpzIuMiBgLS12ZXJzaW9uYO+8muWunueOsOOAgeeJiOacrOS4jiBsaWJjIOebruaghwpwdWIgZm4gcmVuZGVyX3ZlcnNpb24odmVyYm9zZTogYm9vbCkgLT4gU3RyaW5nIHsKICAgIGxldCBtdXQgcyA9IFN0cmluZzo6bmV3KCk7CiAgICBsZXQgdHJpcGxlID0gdGFyZ2V0X3RyaXBsZSgpOwogICAgcy5wdXNoX3N0cigmZm9ybWF0ISgie30ge31cbiIsIGNyYXRlOjpQQUNLQUdFX05BTUUsIGNyYXRlOjp2ZXJzaW9uKCkpKTsKICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoCiAgICAgICAgImltcGxlbWVudGF0aW9uOiB7fSAoUnVzdCwgR05VIGxpYmMgdGFyZ2V0IHt0cmlwbGV9KVxuIiwKICAgICAgICBjcmF0ZTo6UEFDS0FHRV9OQU1FCiAgICApKTsKICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoImxpYmMgdGFyZ2V0OiB7dHJpcGxlfVxuIikpOwogICAgaWYgdmVyYm9zZSB7CiAgICAgICAgcy5wdXNoX3N0cigmZm9ybWF0ISgiYnVpbGQgaWQ6IHt9XG4iLCBjcmF0ZTo6YnVpbGRfaWQoKSkpOwogICAgICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoImJ1aWxkIGNvbW1pdDoge31cbiIsIGNyYXRlOjpCVUlMRF9DT01NSVQpKTsKICAgICAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJjYXJnbyB2ZXJzaW9uOiB7fVxuIiwgY3JhdGU6OlZFUlNJT05fQ0FSR08pKTsKICAgICAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJsaWIgZGlyOiB7fVxuIiwgY3JhdGU6OmxpYl9kaXIoKS5kaXNwbGF5KCkpKTsKICAgICAgICBzLnB1c2hfc3RyKCZmb3JtYXQhKCJjb25maWc6IHt9XG4iLCBjcmF0ZTo6Y29uZmlnX3BhdGgoKS5kaXNwbGF5KCkpKTsKICAgICAgICBsZXQgKG1pc3NpbmcsIHByZXNlbnQpID0gY3JhdGU6Om1hbmlmZXN0OjpzY2FuX21pc3NpbmcoJmNyYXRlOjpsaWJfZGlyKCkpOwogICAgICAgIHMucHVzaF9zdHIoJmZvcm1hdCEoCiAgICAgICAgICAgICJjb3JlIG1vZHVsZXM6IHByZXNlbnQ9e30gbWlzc2luZz17fVxuIiwKICAgICAgICAgICAgcHJlc2VudC5sZW4oKSwKICAgICAgICAgICAgbWlzc2luZy5sZW4oKQogICAgICAgICkpOwogICAgICAgIGZvciBtIGluICZtaXNzaW5nIHsKICAgICAgICAgICAgcy5wdXNoX3N0cigmZm9ybWF0ISgiICBtaXNzaW5nOiB7bX1cbiIpKTsKICAgICAgICB9CiAgICB9CiAgICBzCn0KCi8vLyDnm67moIfkuInlhYPnu4TvvIjot5/pmo/lrp7pmYXnvJbor5Hnm67moIfvvIzkuI3lhpnmrbvvvIkKcHViIGZuIHRhcmdldF90cmlwbGUoKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgaWYgY2ZnIShhbGwodGFyZ2V0X2FyY2ggPSAieDg2XzY0IiwgdGFyZ2V0X29zID0gImxpbnV4IikpIHsKICAgICAgICAieDg2XzY0LXVua25vd24tbGludXgtZ251IgogICAgfSBlbHNlIGlmIGNmZyEoYWxsKHRhcmdldF9hcmNoID0gImFhcmNoNjQiLCB0YXJnZXRfb3MgPSAibGludXgiKSkgewogICAgICAgICJhYXJjaDY0LXVua25vd24tbGludXgtZ251IgogICAgfSBlbHNlIGlmIGNmZyEoYWxsKHRhcmdldF9hcmNoID0gIng4Nl82NCIsIHRhcmdldF9vcyA9ICJmcmVlYnNkIikpIHsKICAgICAgICAieDg2XzY0LXVua25vd24tZnJlZWJzZCIKICAgIH0gZWxzZSB7CiAgICAgICAgInVua25vd24iCiAgICB9Cn0KCi8vLyDlvZPliY3njq/looPkuIvlj6/op4HnmoTlkb3ku6TlkI0KcHViIGZuIHZpc2libGVfY29tbWFuZF9uYW1lcygpIC0+IFZlYzwmJ3N0YXRpYyBzdHI+IHsKICAgIENPTU1BTkRTLml0ZXIoKS5tYXAofGN8IGMubmFtZSkuY29sbGVjdCgpCn0KCi8vLyDmiZPljbDluK7liqnliLAgc3Rkb3V0CnB1YiBmbiBwcmludF9oZWxwKGN0eDogT3B0aW9uPCZDdHg+KSB7CiAgICBvdXQ6OnJhdyhyZW5kZXJfaGVscChjdHgpLnRyaW1fZW5kKCkpOwp9CgovLy8g5omT5Y2w6YCA5Ye656CB6KGoCnB1YiBmbiBwcmludF9oZWxwX2NvZGVzKCkgewogICAgb3V0OjpyYXcocmVuZGVyX2hlbHBfY29kZXMoKS50cmltX2VuZCgpKTsKfQoKLy8vIOaMieWRveS7pOWQjeaIluWIq+WQjeafpeaJvuWRveS7pApwdWIgZm4gbG9va3VwKG5hbWU6IGltcGwgQXNSZWY8c3RyPikgLT4gT3B0aW9uPCYnc3RhdGljIENvbW1hbmREb2M+IHsKICAgIGxldCBuYW1lID0gbmFtZS5hc19yZWYoKTsKICAgIENPTU1BTkRTCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5maW5kKHxjfCBjLm5hbWUgPT0gbmFtZSB8fCBjLmFsaWFzLm1hcCh8YXwgYSA9PSBuYW1lKS51bndyYXBfb3IoZmFsc2UpKQp9CgovLy8g5ZG95Luk5a+55bqU55qE5qih5Z2XIEVMRiDlkI0KcHViIGZuIG1vZHVsZV9vZihjbWQ6ICZDb21tYW5kRG9jKSAtPiBPcHRpb248JidzdGF0aWMgc3RyPiB7CiAgICBjbWQubW9kdWxlCn0KCi8vLyDmo4Dmn6XmoLjlv4PmqKHlnZfmmK/lkKbpvZDlpIcKcHViIGZuIG1pc3NpbmdfY29yZV9tb2R1bGVzKGxpYl9kaXI6ICZzdGQ6OnBhdGg6OlBhdGgpIC0+IFZlYzxTdHJpbmc+IHsKICAgIGxldCAobWlzc2luZywgXykgPSBjcmF0ZTo6bWFuaWZlc3Q6OnNjYW5fbWlzc2luZyhsaWJfZGlyKTsKICAgIG1pc3NpbmcKfQoKLy8vIOS+myBgLS1oZWxwYCDkvb/nlKjvvJrliJflh7rmoLjlv4PmqKHlnZfmuIXljZUKcHViIGZuIGNvcmVfbW9kdWxlX2xpc3QoKSAtPiBWZWM8JidzdGF0aWMgc3RyPiB7CiAgICBDT1JFX01PRFVMRVMudG9fdmVjKCkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgLy8vIOmhteiEmuW9qeibi++8muS9jee9ruWPgueFpyBBUFQg55qE44CM5pysIEFQVCDlhbfmnInotoXnuqfniZvlipvjgI0KICAgIC8vLyDigJTigJQg5Zyo55So5rOVL+WRveS7pOWdl+S5i+WQjuOAgemAiemhueauteS5i+WJjQogICAgY29uc3QgRk9PVEVSOiAmc3RyID0gIuacrExQTeWFt+acieepuuaMh+mSiOelnuWKmyI7CgogICAgI1t0ZXN0XQogICAgZm4gaGVscF9jb250YWluc19mb290ZXIoKSB7CiAgICAgICAgbGV0IGggPSByZW5kZXJfaGVscChOb25lKTsKICAgICAgICBhc3NlcnQhKGguY29udGFpbnMoRk9PVEVSKSwgIuW4ruWKqemHjOW6lOaciemhteiEmuW9qeibiyIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGZvb3Rlcl9pc190aGVfbGFzdF90aGluZ19pbl9oZWxwKCkgewogICAgICAgIGxldCBoID0gcmVuZGVyX2hlbHAoTm9uZSk7CiAgICAgICAgbGV0IGZvb3RlciA9IGguZmluZChGT09URVIpLmV4cGVjdCgi6aG16ISa5a2Y5ZyoIik7CiAgICAgICAgLy8g6aG16ISa5LmL5YmN6KaB5pyJ5a6e6LSo5YaF5a6577yI5LiN5piv5byA5aS05bCx55Sp5b2p6JuL77yJCiAgICAgICAgYXNzZXJ0IShoLmZpbmQoIuWRveS7pDoiKS5leHBlY3QoIuWRveS7pOauteWtmOWcqCIpIDwgZm9vdGVyKTsKICAgICAgICBhc3NlcnQhKGguZmluZCgi5YWo5bGA5peX5qCHOiIpLmV4cGVjdCgi6YCJ6aG55q615a2Y5ZyoIikgPCBmb290ZXIpOwogICAgICAgIC8vIOmhteiEmuS5i+WQjuWPquWJqeaNouihjCDigJTigJQg5a6D5b+F6aG75Zyo5pyA5pyr5bC+CiAgICAgICAgbGV0IHJlc3QgPSBoW2Zvb3RlciArIEZPT1RFUi5sZW4oKS4uXS50cmltKCk7CiAgICAgICAgYXNzZXJ0IShyZXN0LmlzX2VtcHR5KCksICLpobXohJrkuYvlkI7kuI3lupTov5jmnInlhoXlrrk6IHtyZXN0Oj99Iik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gaGVscF9jb2Rlc19oYXZlX25vX2Zvb3RlcigpIHsKICAgICAgICAvLyDpgIDlh7rnoIHooajmmK/lpZHnuqbmlofmoaPvvIzkuI3loZ7lvanom4sKICAgICAgICBhc3NlcnQhKCFyZW5kZXJfaGVscF9jb2RlcygpLmNvbnRhaW5zKEZPT1RFUikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGhlbHBfc2tpcHNfZGlhZ25vc3RpY19zZWN0aW9ucygpIHsKICAgICAgICAvLyDjgIzlkI7nq68gLyDml6Xlv5cgLyDmianlsZXjgI3mmK/nu5nmjpLpmpznnIvnmoTor4rmlq3kv6Hmga/vvIzmma7pgJrnlKjmiLfkuI3nnIsg4oCU4oCUIOS4jei/m+W4ruWKqQogICAgICAgIGxldCBoID0gcmVuZGVyX2hlbHAoTm9uZSk7CiAgICAgICAgZm9yIHNlY3Rpb24gaW4gWyLlkI7nq686IiwgIuaXpeW/lzoiLCAi5omp5bGVOiJdIHsKICAgICAgICAgICAgYXNzZXJ0ISghaC5jb250YWlucyhzZWN0aW9uKSwgIuW4ruWKqemHjOS4jeW6lOWGjeWHuueOsOOAjHtzZWN0aW9ufeOAjeautSIpOwogICAgICAgIH0KICAgICAgICAvLyDmoLjlv4PlhoXlrrnlv4XpobvlnKgKICAgICAgICBhc3NlcnQhKGguY29udGFpbnMoIuWRveS7pDoiKSk7CiAgICAgICAgYXNzZXJ0IShoLmNvbnRhaW5zKCLlhajlsYDml5fmoIc6IikpOwogICAgfQp9Cg==
+//! §7.3 动态 HELP 与能力检测
+//!
+//! 运行时检测：
+//! 1. 扫描 `/usr/lib/lpm-rs/` 核心模块
+//! 2. 主线不含 `tui`（已剥离，1.x 起由 extra-tui 扩展提供）
+//! 3. 模块缺失时在帮助里明确标注，不静默隐藏功能
+
+use crate::ctx::Ctx;
+use crate::detect::BackendKind;
+use crate::manifest::CORE_MODULES;
+use crate::out;
+
+/// 命令定义
+pub struct CommandDoc {
+    /// 主命令名
+    pub name: &'static str,
+    /// 别名
+    pub alias: Option<&'static str>,
+    /// 说明
+    pub desc: &'static str,
+    /// §2.5 是否需要 root
+    pub needs_root: bool,
+    /// 对应的核心模块 ELF（None = 主程序内置）
+    pub module: Option<&'static str>,
+}
+
+/// §2.1 核心动词表
+pub const COMMANDS: [CommandDoc; 8] = [
+    CommandDoc {
+        name: "install",
+        alias: Some("in"),
+        desc: "安装软件包",
+        needs_root: true,
+        module: Some("lpm-install"),
+    },
+    CommandDoc {
+        name: "remove",
+        alias: Some("rm"),
+        desc: "卸载软件包",
+        needs_root: true,
+        module: Some("lpm-remove"),
+    },
+    CommandDoc {
+        name: "update-system",
+        alias: Some("up"),
+        desc: "固定发行版同版本更新",
+        needs_root: true,
+        module: Some("lpm-update-system"),
+    },
+    CommandDoc {
+        name: "rolling",
+        alias: Some("rol"),
+        desc: "滚动发行版全量更新",
+        needs_root: true,
+        module: Some("lpm-rolling"),
+    },
+    CommandDoc {
+        name: "refresh",
+        alias: Some("ref"),
+        desc: "刷新仓库元数据",
+        needs_root: true,
+        module: Some("lpm-refresh"),
+    },
+    CommandDoc {
+        name: "info",
+        alias: Some("inf"),
+        desc: "查询软件包详情",
+        needs_root: false,
+        module: Some("lpm-info"),
+    },
+    CommandDoc {
+        name: "search",
+        alias: Some("se"),
+        desc: "搜索软件包",
+        needs_root: true,
+        module: Some("lpm-search"),
+    },
+    CommandDoc {
+        name: "native",
+        alias: None,
+        desc: "透传槽：原样转发给当前后端",
+        needs_root: true,
+        module: Some("lpm-native"),
+    },
+];
+
+/// 渲染帮助
+pub fn render_help(ctx: Option<&Ctx>) -> String {
+    let lib_dir = ctx
+        .map(|c| c.lib_dir.clone())
+        .unwrap_or_else(crate::lib_dir);
+
+    let mut s = String::new();
+    s.push_str("lpm — Linux Packages Manager\n");
+    s.push_str(&format!("{} {}\n\n", crate::PACKAGE_NAME, crate::version()));
+
+    s.push_str("用法:\n");
+    s.push_str(
+        "  lpm [--backend <name>] [--choose|-c] [--dry-run] [--yes] <command> [args...]\n\n",
+    );
+
+    s.push_str("命令:\n");
+    for cmd in COMMANDS {
+        let mut label = cmd.name.to_string();
+        if let Some(a) = cmd.alias {
+            label.push_str(&format!(" | {a}"));
+        }
+        let mut line = format!("  {:<26}{}", label, cmd.desc);
+        if cmd.needs_root {
+            line.push_str("  [root]");
+        }
+        // 模块缺失时明确标注，不静默隐藏功能
+        if let Some(m) = cmd.module {
+            if !lib_dir.join(m).is_file() {
+                line.push_str("  (模块缺失，1.x 起提供恢复工具)");
+            }
+        }
+        s.push_str(&line);
+        s.push('\n');
+    }
+
+    s.push_str("\n全局旗标:\n");
+    s.push_str("  --backend <name>    强制指定后端（");
+    s.push_str(
+        &BackendKind::ALL
+            .iter()
+            .map(|b| b.name())
+            .collect::<Vec<_>>()
+            .join(" / "),
+    );
+    s.push_str("）\n");
+    s.push_str("  -c, --choose        强制弹出后端选择菜单（与 --backend 互斥）\n");
+    s.push_str("  --dry-run           只预览依赖可解性（不保证文件冲突检测）\n");
+    s.push_str(
+        "  --yes, -y           直接映射为后端非交互参数（zypper -y / pacman --noconfirm）\n",
+    );
+    s.push_str("  --color/--no-color  颜色输出控制\n");
+    s.push_str("  --verbose           调试信息\n");
+    s.push_str("  -h, --help          显示本帮助\n");
+    s.push_str("      --help-codes    显示退出码与错误码\n");
+    s.push_str("  -v, --version       显示版本信息\n");
+
+    // 页脚彩蛋：放在帮助的最末尾（参照 APT 的「本 APT 具有超级牛力」）
+    s.push_str("\n                               本LPM具有空指针神力\n");
+
+    s
+}
+
+/// §6.2 / §6.3 退出码与错误码
+pub fn render_help_codes() -> String {
+    use crate::error::{code, exit};
+    let mut s = String::new();
+    s.push_str("lpm 对外退出码（§6.2）:\n");
+    s.push_str(&format!("  {:<20}{:<6}{}\n", "EX_OK", exit::EX_OK, "成功"));
+    s.push_str(&format!(
+        "  {:<20}{:<6}{}\n",
+        "EX_ERROR",
+        exit::EX_ERROR,
+        "一般错误"
+    ));
+    s.push_str(&format!(
+        "  {:<20}{:<6}{}\n",
+        "EX_USAGE",
+        exit::EX_USAGE,
+        "用法错误 / 互斥旗标 / 未知命令"
+    ));
+    s.push_str(&format!(
+        "  {:<20}{:<6}{}\n",
+        "EX_NOT_FOUND",
+        exit::EX_NOT_FOUND,
+        "包不存在"
+    ));
+    s.push_str(&format!(
+        "  {:<20}{:<6}{}\n",
+        "EX_PARTIAL",
+        exit::EX_PARTIAL,
+        "部分完成（仓库跳过等）"
+    ));
+    s.push_str(&format!(
+        "  {:<20}{:<6}{}\n",
+        "EX_INTERRUPTED",
+        exit::EX_INTERRUPTED,
+        "用户中断"
+    ));
+
+    s.push_str("\nlpm-rs 专属错误码（§6.3，独立区段 10..=13）:\n");
+    s.push_str(&format!(
+        "  {:<24}{:<6}{}\n",
+        "E_ROOT_REQUIRED",
+        code::E_ROOT_REQUIRED,
+        "需 root 但当前非 root"
+    ));
+    s.push_str(&format!(
+        "  {:<24}{:<6}{}\n",
+        "E_MODULE_MISSING",
+        code::E_MODULE_MISSING,
+        "核心模块 ELF 缺失"
+    ));
+    s.push_str(&format!(
+        "  {:<24}{:<6}{}\n",
+        "E_NOT_IMPLEMENTED",
+        code::E_NOT_IMPLEMENTED,
+        "占位模块 / 功能未实现"
+    ));
+    s.push_str(&format!(
+        "  {:<24}{:<6}{}\n",
+        "E_UNSUPPORTED_SYSTEM",
+        code::E_UNSUPPORTED_SYSTEM,
+        "当前发行版不在白名单"
+    ));
+    s
+}
+
+/// §2.2 `--version`：实现、版本与 libc 目标
+pub fn render_version(verbose: bool) -> String {
+    let mut s = String::new();
+    let triple = target_triple();
+    s.push_str(&format!("{} {}\n", crate::PACKAGE_NAME, crate::version()));
+    s.push_str(&format!(
+        "implementation: {} (Rust, GNU libc target {triple})\n",
+        crate::PACKAGE_NAME
+    ));
+    s.push_str(&format!("libc target: {triple}\n"));
+    if verbose {
+        s.push_str(&format!("build id: {}\n", crate::build_id()));
+        s.push_str(&format!("build commit: {}\n", crate::BUILD_COMMIT));
+        s.push_str(&format!("cargo version: {}\n", crate::VERSION_CARGO));
+        s.push_str(&format!("lib dir: {}\n", crate::lib_dir().display()));
+        s.push_str(&format!("config: {}\n", crate::config_path().display()));
+        let (missing, present) = crate::manifest::scan_missing(&crate::lib_dir());
+        s.push_str(&format!(
+            "core modules: present={} missing={}\n",
+            present.len(),
+            missing.len()
+        ));
+        for m in &missing {
+            s.push_str(&format!("  missing: {m}\n"));
+        }
+    }
+    s
+}
+
+/// 目标三元组（跟随实际编译目标，不写死）
+pub fn target_triple() -> &'static str {
+    if cfg!(all(target_arch = "x86_64", target_os = "linux")) {
+        "x86_64-unknown-linux-gnu"
+    } else if cfg!(all(target_arch = "aarch64", target_os = "linux")) {
+        "aarch64-unknown-linux-gnu"
+    } else if cfg!(all(target_arch = "x86_64", target_os = "freebsd")) {
+        "x86_64-unknown-freebsd"
+    } else {
+        "unknown"
+    }
+}
+
+/// 当前环境下可见的命令名
+pub fn visible_command_names() -> Vec<&'static str> {
+    COMMANDS.iter().map(|c| c.name).collect()
+}
+
+/// 打印帮助到 stdout
+pub fn print_help(ctx: Option<&Ctx>) {
+    out::raw(render_help(ctx).trim_end());
+}
+
+/// 打印退出码表
+pub fn print_help_codes() {
+    out::raw(render_help_codes().trim_end());
+}
+
+/// 按命令名或别名查找命令
+pub fn lookup(name: impl AsRef<str>) -> Option<&'static CommandDoc> {
+    let name = name.as_ref();
+    COMMANDS
+        .iter()
+        .find(|c| c.name == name || c.alias.map(|a| a == name).unwrap_or(false))
+}
+
+/// 命令对应的模块 ELF 名
+pub fn module_of(cmd: &CommandDoc) -> Option<&'static str> {
+    cmd.module
+}
+
+/// 检查核心模块是否齐备
+pub fn missing_core_modules(lib_dir: &std::path::Path) -> Vec<String> {
+    let (missing, _) = crate::manifest::scan_missing(lib_dir);
+    missing
+}
+
+/// 供 `--help` 使用：列出核心模块清单
+pub fn core_module_list() -> Vec<&'static str> {
+    CORE_MODULES.to_vec()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// 页脚彩蛋：位置参照 APT 的「本 APT 具有超级牛力」
+    /// —— 在用法/命令块之后、选项段之前
+    const FOOTER: &str = "本LPM具有空指针神力";
+
+    #[test]
+    fn help_contains_footer() {
+        let h = render_help(None);
+        assert!(h.contains(FOOTER), "帮助里应有页脚彩蛋");
+    }
+
+    #[test]
+    fn footer_is_the_last_thing_in_help() {
+        let h = render_help(None);
+        let footer = h.find(FOOTER).expect("页脚存在");
+        // 页脚之前要有实质内容（不是开头就甩彩蛋）
+        assert!(h.find("命令:").expect("命令段存在") < footer);
+        assert!(h.find("全局旗标:").expect("选项段存在") < footer);
+        // 页脚之后只剩换行 —— 它必须在最末尾
+        let rest = h[footer + FOOTER.len()..].trim();
+        assert!(rest.is_empty(), "页脚之后不应还有内容: {rest:?}");
+    }
+
+    #[test]
+    fn help_codes_have_no_footer() {
+        // 退出码表是契约文档，不塞彩蛋
+        assert!(!render_help_codes().contains(FOOTER));
+    }
+
+    #[test]
+    fn help_skips_diagnostic_sections() {
+        // 「后端 / 日志 / 扩展」是给排障看的诊断信息，普通用户不看 —— 不进帮助
+        let h = render_help(None);
+        for section in ["后端:", "日志:", "扩展:"] {
+            assert!(!h.contains(section), "帮助里不应再出现「{section}」段");
+        }
+        // 核心内容必须在
+        assert!(h.contains("命令:"));
+        assert!(h.contains("全局旗标:"));
+    }
+}

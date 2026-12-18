@@ -1,1 +1,98 @@
-Ly8hIMKnMy4yIOezu+e7n+eUu+WDj+Wtl+aute+8mmAvZXRjL29zLXJlbGVhc2VgIOino+aekAovLyEKLy8hIG9zLXJlbGVhc2Ug5piv57qv5Y+Y6YeP6LWL5YC85paH5Lu277yM6L+Z6YeM5Y+q5YGa5a6J5YWo55qE6ZSu5YC86Kej5p6Q77yI5LiNIHNvdXJjZeOAgeS4jeaJp+ihjO+8ieOAggoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6OkJUcmVlTWFwOwoKLy8vIG9zLXJlbGVhc2Ug6Kej5p6Q57uT5p6cCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgRGVmYXVsdCldCnB1YiBzdHJ1Y3QgT3NSZWxlYXNlIHsKICAgIC8vLyBgJElEYCDljp/lgLzvvIjCpzMuMiBESVNUUk9fSUTvvIkKICAgIHB1YiBpZDogU3RyaW5nLAogICAgLy8vIGAkSURfTElLRWDvvIjnqbrmoLzliIbpmpTvvIkKICAgIHB1YiBpZF9saWtlOiBWZWM8U3RyaW5nPiwKICAgIC8vLyBgJFZFUlNJT05fSURgCiAgICBwdWIgdmVyc2lvbl9pZDogU3RyaW5nLAogICAgLy8vIGAkVkVSU0lPTl9DT0RFTkFNRWAKICAgIHB1YiB2ZXJzaW9uX2NvZGVuYW1lOiBTdHJpbmcsCiAgICAvLy8gYCRQUkVUVFlfTkFNRWDvvIjmi5Lnu53mlofmoYjnlKjvvIkKICAgIHB1YiBwcmV0dHlfbmFtZTogU3RyaW5nLAogICAgLy8vIGAkTkFNRWAKICAgIHB1YiBuYW1lOiBTdHJpbmcsCn0KCi8vLyDop6PmnpAgb3MtcmVsZWFzZSDmlofmnKwKcHViIGZuIHBhcnNlX29zX3JlbGVhc2UodGV4dDogJnN0cikgLT4gT3NSZWxlYXNlIHsKICAgIGxldCBtdXQgbWFwOiBCVHJlZU1hcDxTdHJpbmcsIFN0cmluZz4gPSBCVHJlZU1hcDo6bmV3KCk7CiAgICBmb3IgbGluZSBpbiB0ZXh0LmxpbmVzKCkgewogICAgICAgIGxldCBsaW5lID0gbGluZS50cmltKCk7CiAgICAgICAgaWYgbGluZS5pc19lbXB0eSgpIHx8IGxpbmUuc3RhcnRzX3dpdGgoJyMnKSB7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH0KICAgICAgICBsZXQgU29tZSgoaywgdikpID0gbGluZS5zcGxpdF9vbmNlKCc9JykgZWxzZSB7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH07CiAgICAgICAgbGV0IGtleSA9IGsudHJpbSgpLnRvX3N0cmluZygpOwogICAgICAgIGxldCB2YWwgPSB2LnRyaW0oKTsKICAgICAgICAvLyBvcy1yZWxlYXNlIOeahOWAvOWPr+S7peaYr+W4puW8leWPt+Wtl+espuS4sgogICAgICAgIGxldCB2YWwgPSBpZiB2YWwubGVuKCkgPj0gMgogICAgICAgICAgICAmJiAoKHZhbC5zdGFydHNfd2l0aCgnIicpICYmIHZhbC5lbmRzX3dpdGgoJyInKSkKICAgICAgICAgICAgICAgIHx8ICh2YWwuc3RhcnRzX3dpdGgoJ1wnJykgJiYgdmFsLmVuZHNfd2l0aCgnXCcnKSkpCiAgICAgICAgewogICAgICAgICAgICB2YWxbMS4udmFsLmxlbigpIC0gMV0udG9fc3RyaW5nKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwudG9fc3RyaW5nKCkKICAgICAgICB9OwogICAgICAgIG1hcC5pbnNlcnQoa2V5LCB2YWwpOwogICAgfQogICAgT3NSZWxlYXNlIHsKICAgICAgICBpZDogbWFwLmdldCgiSUQiKS5jbG9uZWQoKS51bndyYXBfb3JfZGVmYXVsdCgpLAogICAgICAgIGlkX2xpa2U6IG1hcAogICAgICAgICAgICAuZ2V0KCJJRF9MSUtFIikKICAgICAgICAgICAgLm1hcCh8dnwgdi5zcGxpdF93aGl0ZXNwYWNlKCkubWFwKHxzfCBzLnRvX3N0cmluZygpKS5jb2xsZWN0KCkpCiAgICAgICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpLAogICAgICAgIHZlcnNpb25faWQ6IG1hcC5nZXQoIlZFUlNJT05fSUQiKS5jbG9uZWQoKS51bndyYXBfb3JfZGVmYXVsdCgpLAogICAgICAgIHZlcnNpb25fY29kZW5hbWU6IG1hcC5nZXQoIlZFUlNJT05fQ09ERU5BTUUiKS5jbG9uZWQoKS51bndyYXBfb3JfZGVmYXVsdCgpLAogICAgICAgIHByZXR0eV9uYW1lOiBtYXAuZ2V0KCJQUkVUVFlfTkFNRSIpLmNsb25lZCgpLnVud3JhcF9vcl9kZWZhdWx0KCksCiAgICAgICAgbmFtZTogbWFwLmdldCgiTkFNRSIpLmNsb25lZCgpLnVud3JhcF9vcl9kZWZhdWx0KCksCiAgICB9Cn0KCi8vLyDor7vlj5bmnKzmnLogb3MtcmVsZWFzZe+8iGAvZXRjL29zLXJlbGVhc2VgIOS8mOWFiO+8jOWbnuiQvSBgL3Vzci9saWIvb3MtcmVsZWFzZWDvvIkKcHViIGZuIGxvYWQoKSAtPiBPc1JlbGVhc2UgewogICAgZm9yIHBhdGggaW4gWyIvZXRjL29zLXJlbGVhc2UiLCAiL3Vzci9saWIvb3MtcmVsZWFzZSJdIHsKICAgICAgICBpZiBsZXQgT2sodGV4dCkgPSBzdGQ6OmZzOjpyZWFkX3RvX3N0cmluZyhwYXRoKSB7CiAgICAgICAgICAgIHJldHVybiBwYXJzZV9vc19yZWxlYXNlKCZ0ZXh0KTsKICAgICAgICB9CiAgICB9CiAgICBPc1JlbGVhc2U6OmRlZmF1bHQoKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBwYXJzZXNfcXVvdGVkX2FuZF9wbGFpbl92YWx1ZXMoKSB7CiAgICAgICAgbGV0IHRleHQgPSByIyIKIyBjb21tZW50CklEPSJhcmNoIgpOQU1FPSJBcmNoIExpbnV4IgpQUkVUVFlfTkFNRT0iQXJjaCBMaW51eCIKSURfTElLRT0ibWFuamFybyIKVkVSU0lPTl9JRD0iIgoiIzsKICAgICAgICBsZXQgb3MgPSBwYXJzZV9vc19yZWxlYXNlKHRleHQpOwogICAgICAgIGFzc2VydF9lcSEob3MuaWQsICJhcmNoIik7CiAgICAgICAgYXNzZXJ0X2VxIShvcy5wcmV0dHlfbmFtZSwgIkFyY2ggTGludXgiKTsKICAgICAgICBhc3NlcnRfZXEhKG9zLmlkX2xpa2UsIHZlYyFbIm1hbmphcm8iLnRvX3N0cmluZygpXSk7CiAgICAgICAgYXNzZXJ0X2VxIShvcy52ZXJzaW9uX2lkLCAiIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGFyc2VzX3VucXVvdGVkX3ZhbHVlcygpIHsKICAgICAgICBsZXQgb3MgPSBwYXJzZV9vc19yZWxlYXNlKCJJRD1vcGVuc3VzZS10dW1ibGV3ZWVkXG5WRVJTSU9OX0lEPTIwMjYxMTA1XG4iKTsKICAgICAgICBhc3NlcnRfZXEhKG9zLmlkLCAib3BlbnN1c2UtdHVtYmxld2VlZCIpOwogICAgICAgIGFzc2VydF9lcSEob3MudmVyc2lvbl9pZCwgIjIwMjYxMTA1Iik7CiAgICB9Cn0K
+//! §3.2 系统画像字段：`/etc/os-release` 解析
+//!
+//! os-release 是纯变量赋值文件，这里只做安全的键值解析（不 source、不执行）。
+
+use std::collections::BTreeMap;
+
+/// os-release 解析结果
+#[derive(Debug, Clone, Default)]
+pub struct OsRelease {
+    /// `$ID` 原值（§3.2 DISTRO_ID）
+    pub id: String,
+    /// `$ID_LIKE`（空格分隔）
+    pub id_like: Vec<String>,
+    /// `$VERSION_ID`
+    pub version_id: String,
+    /// `$VERSION_CODENAME`
+    pub version_codename: String,
+    /// `$PRETTY_NAME`（拒绝文案用）
+    pub pretty_name: String,
+    /// `$NAME`
+    pub name: String,
+}
+
+/// 解析 os-release 文本
+pub fn parse_os_release(text: &str) -> OsRelease {
+    let mut map: BTreeMap<String, String> = BTreeMap::new();
+    for line in text.lines() {
+        let line = line.trim();
+        if line.is_empty() || line.starts_with('#') {
+            continue;
+        }
+        let Some((k, v)) = line.split_once('=') else {
+            continue;
+        };
+        let key = k.trim().to_string();
+        let val = v.trim();
+        // os-release 的值可以是带引号字符串
+        let val = if val.len() >= 2
+            && ((val.starts_with('"') && val.ends_with('"'))
+                || (val.starts_with('\'') && val.ends_with('\'')))
+        {
+            val[1..val.len() - 1].to_string()
+        } else {
+            val.to_string()
+        };
+        map.insert(key, val);
+    }
+    OsRelease {
+        id: map.get("ID").cloned().unwrap_or_default(),
+        id_like: map
+            .get("ID_LIKE")
+            .map(|v| v.split_whitespace().map(|s| s.to_string()).collect())
+            .unwrap_or_default(),
+        version_id: map.get("VERSION_ID").cloned().unwrap_or_default(),
+        version_codename: map.get("VERSION_CODENAME").cloned().unwrap_or_default(),
+        pretty_name: map.get("PRETTY_NAME").cloned().unwrap_or_default(),
+        name: map.get("NAME").cloned().unwrap_or_default(),
+    }
+}
+
+/// 读取本机 os-release（`/etc/os-release` 优先，回落 `/usr/lib/os-release`）
+pub fn load() -> OsRelease {
+    for path in ["/etc/os-release", "/usr/lib/os-release"] {
+        if let Ok(text) = std::fs::read_to_string(path) {
+            return parse_os_release(&text);
+        }
+    }
+    OsRelease::default()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parses_quoted_and_plain_values() {
+        let text = r#"
+# comment
+ID="arch"
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID_LIKE="manjaro"
+VERSION_ID=""
+"#;
+        let os = parse_os_release(text);
+        assert_eq!(os.id, "arch");
+        assert_eq!(os.pretty_name, "Arch Linux");
+        assert_eq!(os.id_like, vec!["manjaro".to_string()]);
+        assert_eq!(os.version_id, "");
+    }
+
+    #[test]
+    fn parses_unquoted_values() {
+        let os = parse_os_release("ID=opensuse-tumbleweed\nVERSION_ID=20261105\n");
+        assert_eq!(os.id, "opensuse-tumbleweed");
+        assert_eq!(os.version_id, "20261105");
+    }
+}

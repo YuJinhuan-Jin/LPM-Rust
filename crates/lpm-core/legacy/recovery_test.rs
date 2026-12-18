@@ -1,1 +1,155 @@
-Ly8hIMKnNy40IOaWh+S7tuaBouWkjeeahOmbhuaIkOa1i+ivlQovLyEKLy8hIOmHjeeCueWbnuW9kuS4gOS4quecn+Wunui4qei/h+eahOWdke+8muS4tOaXtuaWh+S7tuiLpeW7uuWcqCBgL3RtcGDvvIjlpJrmlbDlj5HooYzniYjkuIrmmK8gdG1wZnPvvInvvIwKLy8hIOS4juebruagh+ebruW9le+8iGJ0cmZzL2V4dDTvvInot6jorr7lpIfvvIxgcmVuYW1lYCDlv4XnhLYgRVhERVYg4oCU4oCUIOKAnOWOn+WtkOabv+aNouKAneaXoOS7juiwiOi1t+OAggovLyEg5pys5rWL6K+V5oqK55uu5qCH55uu5b2V5pS+5ZyoKirkuI4gVE1QRElSIOS4jeWQjOeahOaWh+S7tuezu+e7nyoq5LiK77yM6aqM6K+B5oGi5aSN5LuN54S25oiQ5Yqf44CCCgp1c2UgbHBtX2NvcmU6OmNvbmZpZzo6UmVjb3ZlcnlDb25maWc7CnVzZSBscG1fY29yZTo6bWFuaWZlc3Q7CnVzZSBzdGQ6OnBhdGg6OntQYXRoLCBQYXRoQnVmfTsKCmZuIGhhdmVfY3VybCgpIC0+IGJvb2wgewogICAgbHBtX2NvcmU6OmRldGVjdDo6d2hpY2goImN1cmwiKS5pc19zb21lKCkKfQoKLy8vIOaJvuS4gOS4quS4jiBUTVBESVIg5LiN5ZCM5paH5Lu257O757uf55qE55uu5b2V77yI55So5LqO6Kem5Y+R6Leo6K6+5aSH5Zy65pmv77yJCmZuIG90aGVyX2ZzX2RpcigpIC0+IE9wdGlvbjxQYXRoQnVmPiB7CiAgICBsZXQgY3dkID0gc3RkOjplbnY6OmN1cnJlbnRfZGlyKCkub2soKT87CiAgICBsZXQgdG1wID0gc3RkOjplbnY6OnRlbXBfZGlyKCk7CiAgICBsZXQgY3dkX2RldiA9IGRldl9vZigmY3dkKT87CiAgICBsZXQgdG1wX2RldiA9IGRldl9vZigmdG1wKT87CiAgICBpZiBjd2RfZGV2ICE9IHRtcF9kZXYgewogICAgICAgIFNvbWUoY3dkKQogICAgfSBlbHNlIHsKICAgICAgICBOb25lCiAgICB9Cn0KCmZuIGRldl9vZihwYXRoOiAmUGF0aCkgLT4gT3B0aW9uPHU2ND4gewogICAgdXNlIHN0ZDo6b3M6OnVuaXg6OmZzOjpNZXRhZGF0YUV4dDsKICAgIHN0ZDo6ZnM6Om1ldGFkYXRhKHBhdGgpLm9rKCkubWFwKHxtfCBtLmRldigpKQp9CgovLy8g6YCg5LiA5Liq5YGH55qE44CM5qih5Z2XIEVMRuOAje+8mkVMRiBtYWdpYyArIDY0IOS9jeWwj+erryArIHg4Ni02NCArIE9TQUJJIDAKZm4gZmFrZV9lbGYoKSAtPiBWZWM8dTg+IHsKICAgIGxldCBtdXQgZGF0YSA9IHZlYyFbMHU4OyA2NF07CiAgICBkYXRhWzAuLjRdLmNvcHlfZnJvbV9zbGljZShiIlx4N2ZFTEYiKTsKICAgIGRhdGFbNF0gPSAyOyAvLyA2NCDkvY0KICAgIGRhdGFbNV0gPSAxOyAvLyDlsI/nq68KICAgIGRhdGFbNl0gPSAxOyAvLyB2ZXJzaW9uCiAgICBkYXRhWzddID0gMDsgLy8gT1NBQkkgPSBFTEZPU0FCSV9OT05FCiAgICBkYXRhWzE4Li4yMF0uY29weV9mcm9tX3NsaWNlKCY2MnUxNi50b19sZV9ieXRlcygpKTsgLy8gZV9tYWNoaW5lID0geDg2LTY0CiAgICBkYXRhCn0KCiNbdGVzdF0KZm4gcmVzdG9yZV93b3Jrc19hY3Jvc3NfZmlsZXN5c3RlbXMoKSB7CiAgICBpZiAhaGF2ZV9jdXJsKCkgewogICAgICAgIGVwcmludGxuISgi6Lez6L+H77ya5rKh5pyJIGN1cmwiKTsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBsZXQgU29tZShiYXNlKSA9IG90aGVyX2ZzX2RpcigpIGVsc2UgewogICAgICAgIGVwcmludGxuISgi6Lez6L+H77ya5om+5LiN5Yiw5LiOIFRNUERJUiDkuI3lkIzmlofku7bns7vnu5/nmoTnm67lvZUiKTsKICAgICAgICByZXR1cm47CiAgICB9OwoKICAgIGxldCByb290ID0gYmFzZS5qb2luKCJ0YXJnZXQvbHBtLXJlY292ZXJ5LXRlc3QiKTsKICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJnJvb3QpOwogICAgbGV0IGxpYl9kaXIgPSByb290LmpvaW4oImxpYiIpOwogICAgbGV0IHNyY19kaXIgPSByb290LmpvaW4oInNyYyIpOwogICAgc3RkOjpmczo6Y3JlYXRlX2Rpcl9hbGwoJmxpYl9kaXIpLnVud3JhcCgpOwogICAgc3RkOjpmczo6Y3JlYXRlX2Rpcl9hbGwoJnNyY19kaXIpLnVud3JhcCgpOwoKICAgIGxldCB2ZXJzaW9uID0gbHBtX2NvcmU6OnZlcnNpb24oKTsKICAgIGxldCBhcmNoID0gbHBtX2NvcmU6OnJlY292ZXJ5OjphcmNoX25hbWUoKTsKICAgIGxldCByZW1vdGUgPSBzcmNfZGlyLmpvaW4oYXJjaCkuam9pbih2ZXJzaW9uKTsKICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKCZyZW1vdGUpLnVud3JhcCgpOwoKICAgIC8vIOaUvuS4gOS4quOAjOe8uuWkseeahOaooeWdl+OAjeWIsOa6kOebruW9lQogICAgbGV0IG1vZHVsZSA9ICJscG0taW5zdGFsbCI7CiAgICBsZXQgcGF5bG9hZCA9IGZha2VfZWxmKCk7CiAgICBzdGQ6OmZzOjp3cml0ZShyZW1vdGUuam9pbihtb2R1bGUpLCAmcGF5bG9hZCkudW53cmFwKCk7CgogICAgLy8g55Sf5oiQ5riF5Y2V77yIU0hBMjU2IOW/hemhu+WvueW+l+S4iu+8iQogICAgbGV0IHNoYSA9IGxwbV9jb3JlOjpzaGEyNTY6OnNoYTI1Nl9oZXgoJnBheWxvYWQpOwogICAgbGV0IG1hbmlmZXN0X3RleHQgPSBmb3JtYXQhKAogICAgICAgICJ2ZXJzaW9uID0gXCJ7dmVyc2lvbn1cIlxuYXJjaCA9IFwie2FyY2h9XCJcbmZpbGUgPSBcInttb2R1bGV9IHtzaGF9IHt9XCJcbiIsCiAgICAgICAgcGF5bG9hZC5sZW4oKQogICAgKTsKICAgIHN0ZDo6ZnM6OndyaXRlKG1hbmlmZXN0OjptYW5pZmVzdF9wYXRoKCZsaWJfZGlyKSwgJm1hbmlmZXN0X3RleHQpLnVud3JhcCgpOwoKICAgIC8vIOa6kOeUqCBmaWxlOi8vIFVSTO+8iGN1cmwg5pSv5oyB77yJ77yM5qih5ouf55yf5a6e5LiL6L29CiAgICBsZXQgc291cmNlID0gZm9ybWF0ISgiZmlsZTovL3t9Iiwgc3JjX2Rpci5kaXNwbGF5KCkpOwoKICAgIC8vIOebruagh+ebruW9leS4jiBUTVBESVIg6Leo6K6+5aSHIOKGkiDkuLTml7bmlofku7blv4Xpobvlu7rlnKjnm67moIfnm67lvZXlhoXmiY3og70gcmVuYW1lCiAgICBsZXQgcmVjb3ZlcnkgPSBSZWNvdmVyeUNvbmZpZyB7CiAgICAgICAgYmFzZV91cmw6IHNvdXJjZS5jbG9uZSgpLAogICAgICAgIHByb3h5OiBOb25lLAogICAgICAgIHRpbWVvdXRfc2VjczogMzAsCiAgICAgICAgdmVyaWZ5X3NoYTI1NjogdHJ1ZSwKICAgICAgICAuLkRlZmF1bHQ6OmRlZmF1bHQoKQogICAgfTsKICAgIGxldCByZXBvcnQgPSBscG1fY29yZTo6cmVjb3Zlcnk6OnJ1bl93aXRoX3NvdXJjZSgmbGliX2RpciwgJnNvdXJjZSwgJnJlY292ZXJ5KS51bndyYXAoKTsKCiAgICBhc3NlcnQhKAogICAgICAgIHJlcG9ydC5yZXN0b3JlZC5pdGVyKCkuYW55KHxtfCBtID09IG1vZHVsZSksCiAgICAgICAgIuaooeWdl+W6lOiiq+aBouWkje+8jOWunumZhTogcmVzdG9yZWQ9ezo/fSBtaXNzaW5nPXs6P30gc2tpcHBlZD17Oj99IiwKICAgICAgICByZXBvcnQucmVzdG9yZWQsCiAgICAgICAgcmVwb3J0Lm1pc3NpbmcsCiAgICAgICAgcmVwb3J0LnNraXBwZWQKICAgICk7CiAgICBsZXQgcmVzdG9yZWQgPSBsaWJfZGlyLmpvaW4obW9kdWxlKTsKICAgIGFzc2VydCEoCiAgICAgICAgcmVzdG9yZWQuaXNfZmlsZSgpLAogICAgICAgICLmgaLlpI3lkI7nmoTmlofku7blupTlrZjlnKjkuo4ge30iLAogICAgICAgIGxpYl9kaXIuZGlzcGxheSgpCiAgICApOwogICAgLy8g5p2D6ZmQIDA3NTUKICAgIHVzZSBzdGQ6Om9zOjp1bml4Ojpmczo6UGVybWlzc2lvbnNFeHQ7CiAgICBsZXQgbW9kZSA9IHN0ZDo6ZnM6Om1ldGFkYXRhKCZyZXN0b3JlZCkudW53cmFwKCkucGVybWlzc2lvbnMoKS5tb2RlKCk7CiAgICBhc3NlcnRfZXEhKG1vZGUgJiAwbzc3NywgMG83NTUsICLmgaLlpI3lkI7nmoTmqKHlnZflupTkuLogMDc1NSIpOwoKICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJnJvb3QpOwp9CgojW3Rlc3RdCmZuIHJlc3RvcmVfcmVmdXNlc193aGVuX3NoYTI1Nl9taXNzaW5nKCkgewogICAgaWYgIWhhdmVfY3VybCgpIHsKICAgICAgICBlcHJpbnRsbiEoIui3s+i/h++8muayoeaciSBjdXJsIik7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgbGV0IGJhc2UgPSBzdGQ6OmVudjo6dGVtcF9kaXIoKS5qb2luKCJscG0tcmVjb3Zlcnktbm9oYXNoIik7CiAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9kaXJfYWxsKCZiYXNlKTsKICAgIGxldCBsaWJfZGlyID0gYmFzZS5qb2luKCJsaWIiKTsKICAgIGxldCBzcmNfZGlyID0gYmFzZS5qb2luKCJzcmMiKTsKICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKCZsaWJfZGlyKS51bndyYXAoKTsKICAgIGxldCB2ZXJzaW9uID0gbHBtX2NvcmU6OnZlcnNpb24oKTsKICAgIGxldCBhcmNoID0gbHBtX2NvcmU6OnJlY292ZXJ5OjphcmNoX25hbWUoKTsKICAgIGxldCByZW1vdGUgPSBzcmNfZGlyLmpvaW4oYXJjaCkuam9pbih2ZXJzaW9uKTsKICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKCZyZW1vdGUpLnVud3JhcCgpOwogICAgc3RkOjpmczo6d3JpdGUocmVtb3RlLmpvaW4oImxwbS1pbnN0YWxsIiksIGZha2VfZWxmKCkpLnVud3JhcCgpOwogICAgLy8g5pWF5oSP5LiN5YaZ5riF5Y2VIOKGkiDmsqHmnIkgU0hBMjU2IOWPr+agoemqjAogICAgbGV0IHNvdXJjZSA9IGZvcm1hdCEoImZpbGU6Ly97fSIsIHNyY19kaXIuZGlzcGxheSgpKTsKCiAgICBsZXQgcmVwb3J0ID0gbHBtX2NvcmU6OnJlY292ZXJ5OjpydW5fd2l0aF9zb3VyY2UoCiAgICAgICAgJmxpYl9kaXIsCiAgICAgICAgJnNvdXJjZSwKICAgICAgICAmUmVjb3ZlcnlDb25maWcgewogICAgICAgICAgICBiYXNlX3VybDogc291cmNlLmNsb25lKCksCiAgICAgICAgICAgIHByb3h5OiBOb25lLAogICAgICAgICAgICB0aW1lb3V0X3NlY3M6IDMwLAogICAgICAgICAgICB2ZXJpZnlfc2hhMjU2OiB0cnVlLAogICAgICAgICAgICAuLkRlZmF1bHQ6OmRlZmF1bHQoKQogICAgICAgIH0sCiAgICApCiAgICAudW53cmFwKCk7CgogICAgLy8g5a6q5rOV5LqM77ya5a6B5Y+v5ouS57ud77yM5LiN5Y+v6Z2Z6buY6ZmN57qnIOKAlOKAlCDmsqHmnInmoKHpqozkvp3mja7lsLHkuI3lronoo4UKICAgIGFzc2VydCEoCiAgICAgICAgcmVwb3J0LnJlc3RvcmVkLmlzX2VtcHR5KCksCiAgICAgICAgIue8uuWwkSBTSEEyNTYg5pe25LiN5bqU5a6J6KOF5Lu75L2V5qih5Z2XOiB7Oj99IiwKICAgICAgICByZXBvcnQucmVzdG9yZWQKICAgICk7CiAgICBhc3NlcnQhKCFsaWJfZGlyLmpvaW4oImxwbS1pbnN0YWxsIikuZXhpc3RzKCkpOwogICAgbGV0IF8gPSBzdGQ6OmZzOjpyZW1vdmVfZGlyX2FsbCgmYmFzZSk7Cn0K
+//! §7.4 文件恢复的集成测试
+//!
+//! 重点回归一个真实踩过的坑：临时文件若建在 `/tmp`（多数发行版上是 tmpfs），
+//! 与目标目录（btrfs/ext4）跨设备，`rename` 必然 EXDEV —— “原子替换”无从谈起。
+//! 本测试把目标目录放在**与 TMPDIR 不同的文件系统**上，验证恢复仍然成功。
+
+use lpm_core::config::RecoveryConfig;
+use lpm_core::manifest;
+use std::path::{Path, PathBuf};
+
+fn have_curl() -> bool {
+    lpm_core::detect::which("curl").is_some()
+}
+
+/// 找一个与 TMPDIR 不同文件系统的目录（用于触发跨设备场景）
+fn other_fs_dir() -> Option<PathBuf> {
+    let cwd = std::env::current_dir().ok()?;
+    let tmp = std::env::temp_dir();
+    let cwd_dev = dev_of(&cwd)?;
+    let tmp_dev = dev_of(&tmp)?;
+    if cwd_dev != tmp_dev {
+        Some(cwd)
+    } else {
+        None
+    }
+}
+
+fn dev_of(path: &Path) -> Option<u64> {
+    use std::os::unix::fs::MetadataExt;
+    std::fs::metadata(path).ok().map(|m| m.dev())
+}
+
+/// 造一个假的「模块 ELF」：ELF magic + 64 位小端 + x86-64 + OSABI 0
+fn fake_elf() -> Vec<u8> {
+    let mut data = vec![0u8; 64];
+    data[0..4].copy_from_slice(b"\x7fELF");
+    data[4] = 2; // 64 位
+    data[5] = 1; // 小端
+    data[6] = 1; // version
+    data[7] = 0; // OSABI = ELFOSABI_NONE
+    data[18..20].copy_from_slice(&62u16.to_le_bytes()); // e_machine = x86-64
+    data
+}
+
+#[test]
+fn restore_works_across_filesystems() {
+    if !have_curl() {
+        eprintln!("跳过：没有 curl");
+        return;
+    }
+    let Some(base) = other_fs_dir() else {
+        eprintln!("跳过：找不到与 TMPDIR 不同文件系统的目录");
+        return;
+    };
+
+    let root = base.join("target/lpm-recovery-test");
+    let _ = std::fs::remove_dir_all(&root);
+    let lib_dir = root.join("lib");
+    let src_dir = root.join("src");
+    std::fs::create_dir_all(&lib_dir).unwrap();
+    std::fs::create_dir_all(&src_dir).unwrap();
+
+    let version = lpm_core::version();
+    let arch = lpm_core::recovery::arch_name();
+    let remote = src_dir.join(arch).join(version);
+    std::fs::create_dir_all(&remote).unwrap();
+
+    // 放一个「缺失的模块」到源目录
+    let module = "lpm-install";
+    let payload = fake_elf();
+    std::fs::write(remote.join(module), &payload).unwrap();
+
+    // 生成清单（SHA256 必须对得上）
+    let sha = lpm_core::sha256::sha256_hex(&payload);
+    let manifest_text = format!(
+        "version = \"{version}\"\narch = \"{arch}\"\nfile = \"{module} {sha} {}\"\n",
+        payload.len()
+    );
+    std::fs::write(manifest::manifest_path(&lib_dir), &manifest_text).unwrap();
+
+    // 源用 file:// URL（curl 支持），模拟真实下载
+    let source = format!("file://{}", src_dir.display());
+
+    // 目标目录与 TMPDIR 跨设备 → 临时文件必须建在目标目录内才能 rename
+    let recovery = RecoveryConfig {
+        base_url: source.clone(),
+        proxy: None,
+        timeout_secs: 30,
+        verify_sha256: true,
+        ..Default::default()
+    };
+    let report = lpm_core::recovery::run_with_source(&lib_dir, &source, &recovery).unwrap();
+
+    assert!(
+        report.restored.iter().any(|m| m == module),
+        "模块应被恢复，实际: restored={:?} missing={:?} skipped={:?}",
+        report.restored,
+        report.missing,
+        report.skipped
+    );
+    let restored = lib_dir.join(module);
+    assert!(
+        restored.is_file(),
+        "恢复后的文件应存在于 {}",
+        lib_dir.display()
+    );
+    // 权限 0755
+    use std::os::unix::fs::PermissionsExt;
+    let mode = std::fs::metadata(&restored).unwrap().permissions().mode();
+    assert_eq!(mode & 0o777, 0o755, "恢复后的模块应为 0755");
+
+    let _ = std::fs::remove_dir_all(&root);
+}
+
+#[test]
+fn restore_refuses_when_sha256_missing() {
+    if !have_curl() {
+        eprintln!("跳过：没有 curl");
+        return;
+    }
+    let base = std::env::temp_dir().join("lpm-recovery-nohash");
+    let _ = std::fs::remove_dir_all(&base);
+    let lib_dir = base.join("lib");
+    let src_dir = base.join("src");
+    std::fs::create_dir_all(&lib_dir).unwrap();
+    let version = lpm_core::version();
+    let arch = lpm_core::recovery::arch_name();
+    let remote = src_dir.join(arch).join(version);
+    std::fs::create_dir_all(&remote).unwrap();
+    std::fs::write(remote.join("lpm-install"), fake_elf()).unwrap();
+    // 故意不写清单 → 没有 SHA256 可校验
+    let source = format!("file://{}", src_dir.display());
+
+    let report = lpm_core::recovery::run_with_source(
+        &lib_dir,
+        &source,
+        &RecoveryConfig {
+            base_url: source.clone(),
+            proxy: None,
+            timeout_secs: 30,
+            verify_sha256: true,
+            ..Default::default()
+        },
+    )
+    .unwrap();
+
+    // 宪法二：宁可拒绝，不可静默降级 —— 没有校验依据就不安装
+    assert!(
+        report.restored.is_empty(),
+        "缺少 SHA256 时不应安装任何模块: {:?}",
+        report.restored
+    );
+    assert!(!lib_dir.join("lpm-install").exists());
+    let _ = std::fs::remove_dir_all(&base);
+}

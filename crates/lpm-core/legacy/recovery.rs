@@ -1,1 +1,299 @@
-Ly8hIMKnNy40IGAtZnIgLyAtLWZpbGUtcmVjb3Zlcnlg77ya6KGl5YWo57y65aSx5qih5Z2XIEVMRgovLyEKLy8hIOa1geeoi++8iMKnNy40IOesrCA1IOadoe+8ie+8muS4tOaXtuaWh+S7tiDihpIgU0hBMjU2IOagoemqjCDihpIgRUxGIOaetuaehC9BQkkg5qOA5p+lIOKGkgovLyEgYGNobW9kIDA3NTVgIOKGkiDljp/lrZDmm7/mjaLjgIIKLy8hCi8vISDmgaLlpI3mupAgLyDku6PnkIYgLyDotoXml7YgLyDmoKHpqozlvIDlhbPlhajpg6jku44gYC9ldGMvbHBtLmQvY29uZmlnLnRvbWxgIOivu+WPlu+8jAovLyEgKirnpoHmraLnoaznvJbnoIEgR2l0SHViIOebtOi/nioq77yIwqc3LjQg56ysIDYg5p2h77yJ44CCCgp1c2UgY3JhdGU6OmVycm9yOjp7YmFja2VuZF9lcnIsIExwbUVycm9yLCBSZXN1bHR9Owp1c2UgY3JhdGU6Om1hbmlmZXN0Ojp7c2VsZiwgTWFuaWZlc3R9Owp1c2UgY3JhdGU6Om91dDsKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9OwoKLy8vIOaBouWkjee7k+aenAojW2Rlcml2ZShEZWJ1ZywgRGVmYXVsdCldCnB1YiBzdHJ1Y3QgUmVjb3ZlcnlSZXBvcnQgewogICAgLy8vIOW3suaBouWkjeeahOaooeWdlwogICAgcHViIHJlc3RvcmVkOiBWZWM8U3RyaW5nPiwKICAgIC8vLyDku43nhLbnvLrlpLHnmoTmqKHlnZcKICAgIHB1YiBtaXNzaW5nOiBWZWM8U3RyaW5nPiwKICAgIC8vLyDot7Pov4fnmoTmqKHlnZfvvIjlkKvljp/lm6DvvIkKICAgIHB1YiBza2lwcGVkOiBWZWM8KFN0cmluZywgU3RyaW5nKT4sCn0KCi8vLyDmiafooYzmlofku7bmgaLlpI0KcHViIGZuIHJ1bihsaWJfZGlyOiAmUGF0aCkgLT4gUmVzdWx0PFJlY292ZXJ5UmVwb3J0PiB7CiAgICBsZXQgY2ZnID0gY3JhdGU6OmNvbmZpZzo6bG9hZCgmY3JhdGU6OmNvbmZpZ19wYXRoKCkpPy51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgcnVuX3dpdGhfc291cmNlKGxpYl9kaXIsICZjZmcucmVjb3ZlcnkuYmFzZV91cmwsICZjZmcucmVjb3ZlcnkpCn0KCi8vLyDmiafooYzmlofku7bmgaLlpI3vvIjmmL7lvI/nu5nlh7rmgaLlpI3mupDvvIzkvr/kuo7mtYvor5XkuI7nibnmrorlnLrmma/vvIkKcHViIGZuIHJ1bl93aXRoX3NvdXJjZSgKICAgIGxpYl9kaXI6ICZQYXRoLAogICAgc291cmNlOiAmc3RyLAogICAgcmVjb3Zlcnk6ICZjcmF0ZTo6Y29uZmlnOjpSZWNvdmVyeUNvbmZpZywKKSAtPiBSZXN1bHQ8UmVjb3ZlcnlSZXBvcnQ+IHsKICAgIGxldCBtdXQgcmVwb3J0ID0gUmVjb3ZlcnlSZXBvcnQ6OmRlZmF1bHQoKTsKCiAgICBsZXQgKG1pc3NpbmdfY29yZSwgcHJlc2VudCkgPSBtYW5pZmVzdDo6c2Nhbl9taXNzaW5nKGxpYl9kaXIpOwogICAgaWYgIXByZXNlbnQuaXNfZW1wdHkoKSB7CiAgICAgICAgb3V0OjppbmZvKGZvcm1hdCEoCiAgICAgICAgICAgICLmoLjlv4PmqKHlnZflt7LlsLHkvY0ge30g5LiqOiB7fSIsCiAgICAgICAgICAgIHByZXNlbnQubGVuKCksCiAgICAgICAgICAgIHByZXNlbnQuam9pbigiLCAiKQogICAgICAgICkpOwogICAgfQogICAgaWYgbWlzc2luZ19jb3JlLmlzX2VtcHR5KCkgewogICAgICAgIG91dDo6aW5mbygi5omA5pyJ5qC45b+D5qih5Z2X6YO95Zyo77yM5peg6ZyA5oGi5aSN44CCIik7CiAgICB9IGVsc2UgewogICAgICAgIG91dDo6d2Fybihmb3JtYXQhKAogICAgICAgICAgICAi57y65aSx5qC45b+D5qih5Z2XIHt9IOS4qjoge30iLAogICAgICAgICAgICBtaXNzaW5nX2NvcmUubGVuKCksCiAgICAgICAgICAgIG1pc3NpbmdfY29yZS5qb2luKCIsICIpCiAgICAgICAgKSk7CiAgICB9CgogICAgLy8g5Y+q5oGi5aSN5qC45b+D5qih5Z2X77yI5omp5bGV5L2T57O75b2SIDEueO+8jOS4jeWcqOacrOeJiOacrOeahOaBouWkjeiMg+WbtOWGhe+8iQogICAgbGV0IHRhcmdldHM6IFZlYzxTdHJpbmc+ID0gbWlzc2luZ19jb3JlLmNsb25lKCk7CgogICAgaWYgdGFyZ2V0cy5pc19lbXB0eSgpIHsKICAgICAgICByZXBvcnQubWlzc2luZyA9IG1pc3NpbmdfY29yZTsKICAgICAgICByZXR1cm4gT2socmVwb3J0KTsKICAgIH0KCiAgICAvLyDmgaLlpI3mupDlv4XpobvmnaXoh6rphY3nva4KICAgIGxldCBzb3VyY2UgPSBzb3VyY2UudHJpbSgpLnRvX3N0cmluZygpOwogICAgaWYgc291cmNlLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBFcnIoTHBtRXJyb3I6OlVzYWdlIHsKICAgICAgICAgICAgbXNnOiAi5pyq6YWN572u5oGi5aSN5rqQ77yM5ouS57ud56Gs57yW56CBIEdpdEh1YiDnm7Tov57jgIIiLnRvX3N0cmluZygpLAogICAgICAgICAgICBoaW50OiBmb3JtYXQhKAogICAgICAgICAgICAgICAgIuivt+WcqCB7fSDnmoQgW3JlY292ZXJ5XSDmrrXorr7nva4gc291cmNlID0gXCI85LuT5bqTIGV4ZXMg55uu5b2VIFVSTD5cIuOAgiIsCiAgICAgICAgICAgICAgICBjcmF0ZTo6Y29uZmlnX3BhdGgoKS5kaXNwbGF5KCkKICAgICAgICAgICAgKSwKICAgICAgICB9KTsKICAgIH0KCiAgICBsZXQgbWFuaWZlc3RfZGF0YSA9IG1hbmlmZXN0Ojpsb2FkKGxpYl9kaXIpOwogICAgbGV0IHZlcnNpb24gPSBtYW5pZmVzdF9kYXRhCiAgICAgICAgLmFzX3JlZigpCiAgICAgICAgLm1hcCh8bXwgbS52ZXJzaW9uLmNsb25lKCkpCiAgICAgICAgLmZpbHRlcih8dnwgIXYuaXNfZW1wdHkoKSkKICAgICAgICAudW53cmFwX29yX2Vsc2UofHwgY3JhdGU6OnZlcnNpb24oKS50b19zdHJpbmcoKSk7CiAgICBsZXQgYXJjaCA9IG1hbmlmZXN0X2RhdGEKICAgICAgICAuYXNfcmVmKCkKICAgICAgICAubWFwKHxtfCBtLmFyY2guY2xvbmUoKSkKICAgICAgICAuZmlsdGVyKHxhfCAhYS5pc19lbXB0eSgpKQogICAgICAgIC51bndyYXBfb3JfZWxzZSh8fCBhcmNoX25hbWUoKS50b19zdHJpbmcoKSk7CgogICAgZm9yIG5hbWUgaW4gJnRhcmdldHMgewogICAgICAgIG1hdGNoIHJlc3RvcmVfb25lKAogICAgICAgICAgICAmc291cmNlLAogICAgICAgICAgICAmYXJjaCwKICAgICAgICAgICAgJnZlcnNpb24sCiAgICAgICAgICAgIG5hbWUsCiAgICAgICAgICAgIGxpYl9kaXIsCiAgICAgICAgICAgIG1hbmlmZXN0X2RhdGEuYXNfcmVmKCksCiAgICAgICAgICAgIHJlY292ZXJ5LAogICAgICAgICkgewogICAgICAgICAgICBPaygoKSkgPT4gewogICAgICAgICAgICAgICAgb3V0OjppbmZvKGZvcm1hdCEoIuW3suaBouWkjToge25hbWV9IikpOwogICAgICAgICAgICAgICAgcmVwb3J0LnJlc3RvcmVkLnB1c2gobmFtZS5jbG9uZSgpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBFcnIoZSkgPT4gewogICAgICAgICAgICAgICAgb3V0Ojp3YXJuKGZvcm1hdCEoIuaBouWkjeWksei0pSB7bmFtZX06IHtlfSIpKTsKICAgICAgICAgICAgICAgIHJlcG9ydC5za2lwcGVkLnB1c2goKG5hbWUuY2xvbmUoKSwgZS50b19zdHJpbmcoKSkpOwogICAgICAgICAgICAgICAgcmVwb3J0Lm1pc3NpbmcucHVzaChuYW1lLmNsb25lKCkpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIE9rKHJlcG9ydCkKfQoKLy8vIOaBouWkjeWNleS4quaooeWdlwpmbiByZXN0b3JlX29uZSgKICAgIHNvdXJjZTogJnN0ciwKICAgIGFyY2g6ICZzdHIsCiAgICB2ZXJzaW9uOiAmc3RyLAogICAgbmFtZTogJnN0ciwKICAgIGxpYl9kaXI6ICZQYXRoLAogICAgbWFuaWZlc3RfZGF0YTogT3B0aW9uPCZNYW5pZmVzdD4sCiAgICByZWNvdmVyeTogJmNyYXRlOjpjb25maWc6OlJlY292ZXJ5Q29uZmlnLAopIC0+IFJlc3VsdDwoKT4gewogICAgbGV0IHVybCA9IGZvcm1hdCEoCiAgICAgICAgInt9L3t9L3t9L3t9IiwKICAgICAgICBzb3VyY2UudHJpbV9lbmRfbWF0Y2hlcygnLycpLAogICAgICAgIGFyY2gsCiAgICAgICAgdmVyc2lvbiwKICAgICAgICBuYW1lCiAgICApOwogICAgb3V0OjpkZWJ1Zyhmb3JtYXQhKCLkuIvovb3lnLDlnYA6IHt1cmx9IikpOwoKICAgIC8vIOebruagh+i3r+W+hO+8iOaguOW/g+aooeWdl+ebtOaOpeiQveWcqOaooeWdl+ebruW9leS4i++8iQogICAgbGV0IGRlc3Q6IFBhdGhCdWYgPSBsaWJfZGlyLmpvaW4obmFtZSk7CgogICAgLy8gwqc3LjQg55qE44CM5Y6f5a2Q5pu/5o2i44CN77ya5Li05pe25paH5Lu25b+F6aG75LiO55uu5qCH5ZCM5aSE5LiA5Liq5paH5Lu257O757uf44CCCiAgICAvLyAvdG1wIOWcqOWkmuaVsOWPkeihjOeJiOS4iuaYryB0bXBmc++8jOi3qOiuvuWkhyByZW5hbWUg5Lya5LulIEVYREVWIOWksei0pe+8jAogICAgLy8g5Zug5q2k5paH5Lu25oGi5aSN5Zy65pmv5oqK5Li05pe25paH5Lu25bu65Zyo55uu5qCH55uu5b2V5YaF44CCCiAgICBsZXQgZGVzdF9kaXIgPSBkZXN0LnBhcmVudCgpLm9rX29yX2Vsc2UofHwgTHBtRXJyb3I6OklvIHsKICAgICAgICBtc2c6IGZvcm1hdCEoIuebruagh+i3r+W+hCB7fSDmsqHmnInniLbnm67lvZUiLCBkZXN0LmRpc3BsYXkoKSksCiAgICB9KT87CiAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbChkZXN0X2RpcikubWFwX2Vycih8ZXwgTHBtRXJyb3I6OklvIHsKICAgICAgICBtc2c6IGZvcm1hdCEoIuWIm+W7uuebruW9lSB7fSDlpLHotKU6IHtlfSIsIGRlc3RfZGlyLmRpc3BsYXkoKSksCiAgICB9KT87CiAgICBsZXQgdG1wID0gY3JhdGU6OmV4ZWM6OlRlbXBGaWxlOjppbl9kaXIoZGVzdF9kaXIsICJscG0tZnIiKT87CiAgICBkb3dubG9hZCgmdXJsLCAmdG1wLnBhdGgsIHJlY292ZXJ5KT87CgogICAgLy8gU0hBMjU2IOagoemqjO+8iMKnNy40IOesrCA1IOadoe+8muagoemqjOaYr+a1geeoi+S4reeahOW8uuWItuatpemqpO+8iQogICAgaWYgcmVjb3ZlcnkudmVyaWZ5X3NoYTI1NiB7CiAgICAgICAgbGV0IGV4cGVjdGVkID0gbWFuaWZlc3RfZGF0YQogICAgICAgICAgICAuYW5kX3RoZW4ofG18IG0uZmluZChuYW1lKSkKICAgICAgICAgICAgLm1hcCh8ZnwgZi5zaGEyNTYuY2xvbmUoKSk7CiAgICAgICAgbWF0Y2ggZXhwZWN0ZWQgewogICAgICAgICAgICBTb21lKGV4cCkgPT4gewogICAgICAgICAgICAgICAgbGV0IGFjdHVhbCA9IGNyYXRlOjpzaGEyNTY6OnNoYTI1Nl9maWxlKCZ0bXAucGF0aCkubWFwX2Vycih8ZXwgTHBtRXJyb3I6OklvIHsKICAgICAgICAgICAgICAgICAgICBtc2c6IGZvcm1hdCEoIuiuoeeulyBTSEEyNTYg5aSx6LSlOiB7ZX0iKSwKICAgICAgICAgICAgICAgIH0pPzsKICAgICAgICAgICAgICAgIGlmICFhY3R1YWwuZXFfaWdub3JlX2FzY2lpX2Nhc2UoJmV4cCkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBFcnIoYmFja2VuZF9lcnIoCiAgICAgICAgICAgICAgICAgICAgICAgIGZvcm1hdCEoIlNIQTI1NiDmoKHpqozlpLHotKXvvIjmnJ/mnJsge2V4cH3vvIzlrp7pmYUge2FjdHVhbH3vvInjgIIiKSwKICAgICAgICAgICAgICAgICAgICAgICAgIuaWh+S7tuWPr+iDveaNn+Wdj+aIluiiq+evoeaUue+8jOW3suaUvuW8g+abv+aNouOAgiIsCiAgICAgICAgICAgICAgICAgICAgKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBvdXQ6OmRlYnVnKCJTSEEyNTYg5qCh6aqM6YCa6L+H44CCIik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTm9uZSA9PiB7CiAgICAgICAgICAgICAgICAvLyDlrqrms5XkuozvvJrlroHlj6/mi5Lnu53vvIzkuI3lj6/pnZnpu5jpmY3nuqcg4oCU4oCUIOaXoOazleagoemqjOWwseS4jeWuieijhQogICAgICAgICAgICAgICAgcmV0dXJuIEVycihiYWNrZW5kX2VycigKICAgICAgICAgICAgICAgICAgICBmb3JtYXQhKCLml6Dms5XmoKHpqowge25hbWV977ya54mI5pys5riF5Y2V6YeM5rKh5pyJ5a6D55qEIFNIQTI1NuOAgiIpLAogICAgICAgICAgICAgICAgICAgICLor7fnlKggbHBtLW1hbmlmZXN0IOeUn+aIkCBtYW5pZmVzdC50b21s77yb5oiW5pi+5byP5YWz6ZetIFtyZWNvdmVyeV0udmVyaWZ5X3NoYTI1Nu+8iOS4jeaOqOiNkO+8ieOAgiIsCiAgICAgICAgICAgICAgICApKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0gZWxzZSB7CiAgICAgICAgb3V0Ojp3YXJuKCLphY3nva7lt7LlhbPpl60gU0hBMjU2IOagoemqjO+8iFtyZWNvdmVyeV0udmVyaWZ5X3NoYTI1NiA9IGZhbHNl77yJ44CCIik7CiAgICB9CgogICAgLy8gRUxGIOaetuaehCAvIEFCSSDmo4Dmn6UKICAgIGNoZWNrX2VsZigmdG1wLnBhdGgsIGFyY2gpPzsKCiAgICAvLyBjaG1vZCAwNzU1ICsg5Y6f5a2Q5pu/5o2i77yI5ZCM55uu5b2VIHJlbmFtZe+8iQogICAgdXNlIHN0ZDo6b3M6OnVuaXg6OmZzOjpQZXJtaXNzaW9uc0V4dDsKICAgIHN0ZDo6ZnM6OnNldF9wZXJtaXNzaW9ucygmdG1wLnBhdGgsIHN0ZDo6ZnM6OlBlcm1pc3Npb25zOjpmcm9tX21vZGUoMG83NTUpKS5tYXBfZXJyKHxlfCB7CiAgICAgICAgTHBtRXJyb3I6OklvIHsKICAgICAgICAgICAgbXNnOiBmb3JtYXQhKCLorr7nva7mnYPpmZDlpLHotKU6IHtlfSIpLAogICAgICAgIH0KICAgIH0pPzsKICAgIHN0ZDo6ZnM6OnJlbmFtZSgmdG1wLnBhdGgsICZkZXN0KS5tYXBfZXJyKHxlfCBMcG1FcnJvcjo6SW8gewogICAgICAgIG1zZzogZm9ybWF0ISgi5pu/5o2iIHt9IOWksei0pToge2V9IiwgZGVzdC5kaXNwbGF5KCkpLAogICAgfSk/OwogICAgT2soKCkpCn0KCi8vLyDkuIvovb3vvIjnlKjlpJbpg6ggY3VybO+8jOmBv+WFjeW8leWFpSBUTFMg5L6d6LWW77yb5rqQ5LiO5Luj55CG5p2l6Ieq6YWN572u77yJCmZuIGRvd25sb2FkKHVybDogJnN0ciwgZGVzdDogJlBhdGgsIHJlY292ZXJ5OiAmY3JhdGU6OmNvbmZpZzo6UmVjb3ZlcnlDb25maWcpIC0+IFJlc3VsdDwoKT4gewogICAgbGV0IGN1cmwgPSBtYXRjaCBjcmF0ZTo6ZGV0ZWN0Ojp3aGljaCgiY3VybCIpIHsKICAgICAgICBTb21lKHApID0+IHAsCiAgICAgICAgTm9uZSA9PiB7CiAgICAgICAgICAgIHJldHVybiBFcnIoTHBtRXJyb3I6OkJhY2tlbmQgewogICAgICAgICAgICAgICAgbXNnOiAi5pyq5om+5YiwIGN1cmzvvIzml6Dms5XkuIvovb3mgaLlpI3mlofku7bjgIIiLnRvX3N0cmluZygpLAogICAgICAgICAgICAgICAgaGludDogIuivt+WuieijhSBjdXJs77yM5oiW5omL5bel5oqK5qih5Z2X5pS+5YiwIC91c3IvbGliL2xwbS1ycy/jgIIiLnRvX3N0cmluZygpLAogICAgICAgICAgICB9KQogICAgICAgIH0KICAgIH07CiAgICBsZXQgbXV0IGNtZCA9IHN0ZDo6cHJvY2Vzczo6Q29tbWFuZDo6bmV3KGN1cmwpOwogICAgY21kLmFyZygiLWZzU0wiKQogICAgICAgIC5hcmcoIi0tbWF4LXRpbWUiKQogICAgICAgIC5hcmcocmVjb3ZlcnkudGltZW91dF9zZWNzLnRvX3N0cmluZygpKQogICAgICAgIC5hcmcoIi0tb3V0cHV0IikKICAgICAgICAuYXJnKGRlc3QpCiAgICAgICAgLmFyZyh1cmwpOwogICAgaWYgbGV0IFNvbWUocHJveHkpID0gJnJlY292ZXJ5LnByb3h5IHsKICAgICAgICBpZiAhcHJveHkuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIGNtZC5hcmcoIi0tcHJveHkiKS5hcmcocHJveHkpOwogICAgICAgIH0KICAgIH0KICAgIGxldCBzdGF0dXMgPSBjbWQuc3RhdHVzKCkubWFwX2Vycih8ZXwgTHBtRXJyb3I6OklvIHsKICAgICAgICBtc2c6IGZvcm1hdCEoIuaJp+ihjCBjdXJsIOWksei0pToge2V9IiksCiAgICB9KT87CiAgICBpZiAhc3RhdHVzLnN1Y2Nlc3MoKSB7CiAgICAgICAgcmV0dXJuIEVycihiYWNrZW5kX2VycigKICAgICAgICAgICAgZm9ybWF0ISgi5LiL6L295aSx6LSl77yIY3VybCDpgIDlh7rnoIEge33vvInjgIIiLCBzdGF0dXMuY29kZSgpLnVud3JhcF9vcigtMSkpLAogICAgICAgICAgICAi6K+35qOA5p+l5oGi5aSN5rqQ5Zyw5Z2A44CB572R57uc5LiO5Luj55CG6YWN572u44CCIiwKICAgICAgICApKTsKICAgIH0KICAgIE9rKCgpKQp9CgovLy8gwqc3LjQgRUxGIOaetuaehCAvIEFCSSDmo4Dmn6UKcHViIGZuIGNoZWNrX2VsZihwYXRoOiAmUGF0aCwgYXJjaDogJnN0cikgLT4gUmVzdWx0PCgpPiB7CiAgICBsZXQgZGF0YSA9IHN0ZDo6ZnM6OnJlYWQocGF0aCkubWFwX2Vycih8ZXwgTHBtRXJyb3I6OklvIHsKICAgICAgICBtc2c6IGZvcm1hdCEoIuivu+WPliB7fSDlpLHotKU6IHtlfSIsIHBhdGguZGlzcGxheSgpKSwKICAgIH0pPzsKICAgIGlmIGRhdGEubGVuKCkgPCAyMCB7CiAgICAgICAgcmV0dXJuIEVycihiYWNrZW5kX2VycigKICAgICAgICAgICAgIuS4i+i9veeahOaWh+S7tuS4jeaYr+acieaViOeahCBFTEbvvIjplb/luqbov4fnn63vvInjgIIiLAogICAgICAgICAgICAi6K+35qOA5p+l5oGi5aSN5rqQ44CCIiwKICAgICAgICApKTsKICAgIH0KICAgIGlmICZkYXRhWzAuLjRdICE9IGIiXHg3ZkVMRiIgewogICAgICAgIHJldHVybiBFcnIoYmFja2VuZF9lcnIoCiAgICAgICAgICAgICLkuIvovb3nmoTmlofku7bkuI3mmK/mnInmlYjnmoQgRUxG77yIbWFnaWMg5LiN5Yy56YWN77yJ44CCIiwKICAgICAgICAgICAgIuivt+ajgOafpeaBouWkjea6kOOAgiIsCiAgICAgICAgKSk7CiAgICB9CiAgICBsZXQgY2xhc3MgPSBkYXRhWzRdOyAvLyAxID0gMzJiaXQsIDIgPSA2NGJpdAogICAgbGV0IGRhdGFfZW5jID0gZGF0YVs1XTsgLy8gMSA9IGxpdHRsZSBlbmRpYW4KICAgIGxldCBvc2FiaSA9IGRhdGFbN107CiAgICBsZXQgbWFjaGluZSA9IHUxNjo6ZnJvbV9sZV9ieXRlcyhbZGF0YVsxOF0sIGRhdGFbMTldXSk7CgogICAgbGV0IHdhbnRfbWFjaGluZTogdTE2ID0gaWYgYXJjaC5zdGFydHNfd2l0aCgiYWFyY2g2NCIpIHsKICAgICAgICAxODMKICAgIH0gZWxzZSB7CiAgICAgICAgNjIgLy8geDg2LTY0CiAgICB9OwogICAgaWYgbWFjaGluZSAhPSB3YW50X21hY2hpbmUgewogICAgICAgIHJldHVybiBFcnIoYmFja2VuZF9lcnIoCiAgICAgICAgICAgIGZvcm1hdCEoCiAgICAgICAgICAgICAgICAiRUxGIOaetuaehOS4jeWMuemFje+8muaWh+S7tuaYryBtYWNoaW5lPXttYWNoaW5lfe+8jOW9k+WJjeezu+e7n+acn+acmyB7d2FudF9tYWNoaW5lfe+8iHthcmNofe+8ieOAgiIKICAgICAgICAgICAgKSwKICAgICAgICAgICAgIuaLkue7neWuieijheaetuaehOS4jeespueahOaooeWdl+OAgiIsCiAgICAgICAgKSk7CiAgICB9CiAgICBpZiBjbGFzcyAhPSAyIHx8IGRhdGFfZW5jICE9IDEgewogICAgICAgIHJldHVybiBFcnIoYmFja2VuZF9lcnIoCiAgICAgICAgICAgIGZvcm1hdCEoIkVMRiDmoLzlvI/kuI3ljLnphY3vvJpjbGFzcz17Y2xhc3N9IGVuZGlhbj17ZGF0YV9lbmN977yM5pyf5pybIDY0IOS9jeWwj+err+OAgiIpLAogICAgICAgICAgICAi5ouS57ud5a6J6KOF5qC85byP5LiN56ym55qE5qih5Z2X44CCIiwKICAgICAgICApKTsKICAgIH0KICAgIC8vIEFCSSDmo4Dmn6XvvJowID0gRUxGT1NBQklfTk9ORe+8iGdsaWJjIOW4uOinhO+8ie+8jDMgPSBFTEZPU0FCSV9MSU5VWO+8iG11c2wgLyDpnZnmgIHpk77mjqXluLjop4HvvIkKICAgIGNvbnN0IEVMRk9TQUJJX05PTkU6IHU4ID0gMDsKICAgIGNvbnN0IEVMRk9TQUJJX0xJTlVYOiB1OCA9IDM7CiAgICBpZiBvc2FiaSAhPSBFTEZPU0FCSV9OT05FICYmIG9zYWJpICE9IEVMRk9TQUJJX0xJTlVYIHsKICAgICAgICByZXR1cm4gRXJyKGJhY2tlbmRfZXJyKAogICAgICAgICAgICBmb3JtYXQhKAogICAgICAgICAgICAgICAgIkVMRiBBQkkg5LiN5Yy56YWN77yaT1NBQkk9e29zYWJpfe+8jOacn+acmyB7RUxGT1NBQklfTk9ORX3vvIhHTlUvTGludXjvvInmiJYgXAogICAgICAgICAgICAgICAgIHtFTEZPU0FCSV9MSU5VWH3vvIhMaW51eO+8ieOAgiIKICAgICAgICAgICAgKSwKICAgICAgICAgICAgIuaLkue7neWuieijhSBBQkkg5LiN56ym55qE5qih5Z2X44CCIiwKICAgICAgICApKTsKICAgIH0KICAgIG91dDo6ZGVidWcoZm9ybWF0ISgKICAgICAgICAiRUxGIOajgOafpemAmui/h++8mjY0IOS9jeWwj+err++8jG1hY2hpbmU9e21hY2hpbmV977yMT1NBQkk9e29zYWJpfeOAgiIKICAgICkpOwogICAgT2soKCkpCn0KCi8vLyDmnrbmnoTnm67lvZXlkI3vvIjCpzcuNCDnmoQgYGV4ZXMveDg2XzY0LWdudS8yNi4xLy4uLmDvvIkKcHViIGZuIGFyY2hfbmFtZSgpIC0+ICYnc3RhdGljIHN0ciB7CiAgICBpZiBjZmchKHRhcmdldF9hcmNoID0gIng4Nl82NCIpIHsKICAgICAgICAieDg2XzY0LWdudSIKICAgIH0gZWxzZSBpZiBjZmchKHRhcmdldF9hcmNoID0gImFhcmNoNjQiKSB7CiAgICAgICAgImFhcmNoNjQtZ251IgogICAgfSBlbHNlIGlmIGNmZyEodGFyZ2V0X2FyY2ggPSAiYXJtIikgewogICAgICAgICJhcm0tZ251ZWFiaWhmIgogICAgfSBlbHNlIHsKICAgICAgICAidW5rbm93biIKICAgIH0KfQo=
+//! §7.4 `-fr / --file-recovery`：补全缺失模块 ELF
+//!
+//! 流程（§7.4 第 5 条）：临时文件 → SHA256 校验 → ELF 架构/ABI 检查 →
+//! `chmod 0755` → 原子替换。
+//!
+//! 恢复源 / 代理 / 超时 / 校验开关全部从 `/etc/lpm.d/config.toml` 读取，
+//! **禁止硬编码 GitHub 直连**（§7.4 第 6 条）。
+
+use crate::error::{backend_err, LpmError, Result};
+use crate::manifest::{self, Manifest};
+use crate::out;
+use std::path::{Path, PathBuf};
+
+/// 恢复结果
+#[derive(Debug, Default)]
+pub struct RecoveryReport {
+    /// 已恢复的模块
+    pub restored: Vec<String>,
+    /// 仍然缺失的模块
+    pub missing: Vec<String>,
+    /// 跳过的模块（含原因）
+    pub skipped: Vec<(String, String)>,
+}
+
+/// 执行文件恢复
+pub fn run(lib_dir: &Path) -> Result<RecoveryReport> {
+    let cfg = crate::config::load(&crate::config_path())?.unwrap_or_default();
+    run_with_source(lib_dir, &cfg.recovery.base_url, &cfg.recovery)
+}
+
+/// 执行文件恢复（显式给出恢复源，便于测试与特殊场景）
+pub fn run_with_source(
+    lib_dir: &Path,
+    source: &str,
+    recovery: &crate::config::RecoveryConfig,
+) -> Result<RecoveryReport> {
+    let mut report = RecoveryReport::default();
+
+    let (missing_core, present) = manifest::scan_missing(lib_dir);
+    if !present.is_empty() {
+        out::info(format!(
+            "核心模块已就位 {} 个: {}",
+            present.len(),
+            present.join(", ")
+        ));
+    }
+    if missing_core.is_empty() {
+        out::info("所有核心模块都在，无需恢复。");
+    } else {
+        out::warn(format!(
+            "缺失核心模块 {} 个: {}",
+            missing_core.len(),
+            missing_core.join(", ")
+        ));
+    }
+
+    // 只恢复核心模块（扩展体系归 1.x，不在本版本的恢复范围内）
+    let targets: Vec<String> = missing_core.clone();
+
+    if targets.is_empty() {
+        report.missing = missing_core;
+        return Ok(report);
+    }
+
+    // 恢复源必须来自配置
+    let source = source.trim().to_string();
+    if source.is_empty() {
+        return Err(LpmError::Usage {
+            msg: "未配置恢复源，拒绝硬编码 GitHub 直连。".to_string(),
+            hint: format!(
+                "请在 {} 的 [recovery] 段设置 source = \"<仓库 exes 目录 URL>\"。",
+                crate::config_path().display()
+            ),
+        });
+    }
+
+    let manifest_data = manifest::load(lib_dir);
+    let version = manifest_data
+        .as_ref()
+        .map(|m| m.version.clone())
+        .filter(|v| !v.is_empty())
+        .unwrap_or_else(|| crate::version().to_string());
+    let arch = manifest_data
+        .as_ref()
+        .map(|m| m.arch.clone())
+        .filter(|a| !a.is_empty())
+        .unwrap_or_else(|| arch_name().to_string());
+
+    for name in &targets {
+        match restore_one(
+            &source,
+            &arch,
+            &version,
+            name,
+            lib_dir,
+            manifest_data.as_ref(),
+            recovery,
+        ) {
+            Ok(()) => {
+                out::info(format!("已恢复: {name}"));
+                report.restored.push(name.clone());
+            }
+            Err(e) => {
+                out::warn(format!("恢复失败 {name}: {e}"));
+                report.skipped.push((name.clone(), e.to_string()));
+                report.missing.push(name.clone());
+            }
+        }
+    }
+
+    Ok(report)
+}
+
+/// 恢复单个模块
+fn restore_one(
+    source: &str,
+    arch: &str,
+    version: &str,
+    name: &str,
+    lib_dir: &Path,
+    manifest_data: Option<&Manifest>,
+    recovery: &crate::config::RecoveryConfig,
+) -> Result<()> {
+    let url = format!(
+        "{}/{}/{}/{}",
+        source.trim_end_matches('/'),
+        arch,
+        version,
+        name
+    );
+    out::debug(format!("下载地址: {url}"));
+
+    // 目标路径（核心模块直接落在模块目录下）
+    let dest: PathBuf = lib_dir.join(name);
+
+    // §7.4 的「原子替换」：临时文件必须与目标同处一个文件系统。
+    // /tmp 在多数发行版上是 tmpfs，跨设备 rename 会以 EXDEV 失败，
+    // 因此文件恢复场景把临时文件建在目标目录内。
+    let dest_dir = dest.parent().ok_or_else(|| LpmError::Io {
+        msg: format!("目标路径 {} 没有父目录", dest.display()),
+    })?;
+    std::fs::create_dir_all(dest_dir).map_err(|e| LpmError::Io {
+        msg: format!("创建目录 {} 失败: {e}", dest_dir.display()),
+    })?;
+    let tmp = crate::exec::TempFile::in_dir(dest_dir, "lpm-fr")?;
+    download(&url, &tmp.path, recovery)?;
+
+    // SHA256 校验（§7.4 第 5 条：校验是流程中的强制步骤）
+    if recovery.verify_sha256 {
+        let expected = manifest_data
+            .and_then(|m| m.find(name))
+            .map(|f| f.sha256.clone());
+        match expected {
+            Some(exp) => {
+                let actual = crate::sha256::sha256_file(&tmp.path).map_err(|e| LpmError::Io {
+                    msg: format!("计算 SHA256 失败: {e}"),
+                })?;
+                if !actual.eq_ignore_ascii_case(&exp) {
+                    return Err(backend_err(
+                        format!("SHA256 校验失败（期望 {exp}，实际 {actual}）。"),
+                        "文件可能损坏或被篡改，已放弃替换。",
+                    ));
+                }
+                out::debug("SHA256 校验通过。");
+            }
+            None => {
+                // 宪法二：宁可拒绝，不可静默降级 —— 无法校验就不安装
+                return Err(backend_err(
+                    format!("无法校验 {name}：版本清单里没有它的 SHA256。"),
+                    "请用 lpm-manifest 生成 manifest.toml；或显式关闭 [recovery].verify_sha256（不推荐）。",
+                ));
+            }
+        }
+    } else {
+        out::warn("配置已关闭 SHA256 校验（[recovery].verify_sha256 = false）。");
+    }
+
+    // ELF 架构 / ABI 检查
+    check_elf(&tmp.path, arch)?;
+
+    // chmod 0755 + 原子替换（同目录 rename）
+    use std::os::unix::fs::PermissionsExt;
+    std::fs::set_permissions(&tmp.path, std::fs::Permissions::from_mode(0o755)).map_err(|e| {
+        LpmError::Io {
+            msg: format!("设置权限失败: {e}"),
+        }
+    })?;
+    std::fs::rename(&tmp.path, &dest).map_err(|e| LpmError::Io {
+        msg: format!("替换 {} 失败: {e}", dest.display()),
+    })?;
+    Ok(())
+}
+
+/// 下载（用外部 curl，避免引入 TLS 依赖；源与代理来自配置）
+fn download(url: &str, dest: &Path, recovery: &crate::config::RecoveryConfig) -> Result<()> {
+    let curl = match crate::detect::which("curl") {
+        Some(p) => p,
+        None => {
+            return Err(LpmError::Backend {
+                msg: "未找到 curl，无法下载恢复文件。".to_string(),
+                hint: "请安装 curl，或手工把模块放到 /usr/lib/lpm-rs/。".to_string(),
+            })
+        }
+    };
+    let mut cmd = std::process::Command::new(curl);
+    cmd.arg("-fsSL")
+        .arg("--max-time")
+        .arg(recovery.timeout_secs.to_string())
+        .arg("--output")
+        .arg(dest)
+        .arg(url);
+    if let Some(proxy) = &recovery.proxy {
+        if !proxy.is_empty() {
+            cmd.arg("--proxy").arg(proxy);
+        }
+    }
+    let status = cmd.status().map_err(|e| LpmError::Io {
+        msg: format!("执行 curl 失败: {e}"),
+    })?;
+    if !status.success() {
+        return Err(backend_err(
+            format!("下载失败（curl 退出码 {}）。", status.code().unwrap_or(-1)),
+            "请检查恢复源地址、网络与代理配置。",
+        ));
+    }
+    Ok(())
+}
+
+/// §7.4 ELF 架构 / ABI 检查
+pub fn check_elf(path: &Path, arch: &str) -> Result<()> {
+    let data = std::fs::read(path).map_err(|e| LpmError::Io {
+        msg: format!("读取 {} 失败: {e}", path.display()),
+    })?;
+    if data.len() < 20 {
+        return Err(backend_err(
+            "下载的文件不是有效的 ELF（长度过短）。",
+            "请检查恢复源。",
+        ));
+    }
+    if &data[0..4] != b"\x7fELF" {
+        return Err(backend_err(
+            "下载的文件不是有效的 ELF（magic 不匹配）。",
+            "请检查恢复源。",
+        ));
+    }
+    let class = data[4]; // 1 = 32bit, 2 = 64bit
+    let data_enc = data[5]; // 1 = little endian
+    let osabi = data[7];
+    let machine = u16::from_le_bytes([data[18], data[19]]);
+
+    let want_machine: u16 = if arch.starts_with("aarch64") {
+        183
+    } else {
+        62 // x86-64
+    };
+    if machine != want_machine {
+        return Err(backend_err(
+            format!(
+                "ELF 架构不匹配：文件是 machine={machine}，当前系统期望 {want_machine}（{arch}）。"
+            ),
+            "拒绝安装架构不符的模块。",
+        ));
+    }
+    if class != 2 || data_enc != 1 {
+        return Err(backend_err(
+            format!("ELF 格式不匹配：class={class} endian={data_enc}，期望 64 位小端。"),
+            "拒绝安装格式不符的模块。",
+        ));
+    }
+    // ABI 检查：0 = ELFOSABI_NONE（glibc 常规），3 = ELFOSABI_LINUX（musl / 静态链接常见）
+    const ELFOSABI_NONE: u8 = 0;
+    const ELFOSABI_LINUX: u8 = 3;
+    if osabi != ELFOSABI_NONE && osabi != ELFOSABI_LINUX {
+        return Err(backend_err(
+            format!(
+                "ELF ABI 不匹配：OSABI={osabi}，期望 {ELFOSABI_NONE}（GNU/Linux）或 \
+                 {ELFOSABI_LINUX}（Linux）。"
+            ),
+            "拒绝安装 ABI 不符的模块。",
+        ));
+    }
+    out::debug(format!(
+        "ELF 检查通过：64 位小端，machine={machine}，OSABI={osabi}。"
+    ));
+    Ok(())
+}
+
+/// 架构目录名（§7.4 的 `exes/x86_64-gnu/26.1/...`）
+pub fn arch_name() -> &'static str {
+    if cfg!(target_arch = "x86_64") {
+        "x86_64-gnu"
+    } else if cfg!(target_arch = "aarch64") {
+        "aarch64-gnu"
+    } else if cfg!(target_arch = "arm") {
+        "arm-gnueabihf"
+    } else {
+        "unknown"
+    }
+}

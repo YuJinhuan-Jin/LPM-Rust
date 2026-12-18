@@ -1,1 +1,18 @@
-IyBsZWdhY3kg4oCU4oCUIOW3suS7juS4u+e6v+WJpeemu+eahOS7o+eggQoK6L+Z6YeM55qE5paH5Lu2KirkuI3lj4LkuI7nvJbor5EqKu+8iGBjcmF0ZXMvbHBtLWNvcmUvc3JjL2xpYi5yc2Ag5rKh5pyJIGBtb2RgIOWjsOaYjuWug+S7rO+8ie+8jArnlZnkvZzov73muq/kuI7lsIbmnaXlpI3nlKjnmoTlupXnqL/jgIIKCnwg5paH5Lu2IHwg5Yml56a75Y6f5ZugIHwg5aSN55So5Y675aSEIHwKfC0tLXwtLS18LS0tfAp8IGB0dWkucnNgIHwgwqczLjHvvJpUVUkg5LuO5Li757q/5b275bqV5Yml56a777yMMS54IOi1t+eUsSBleHRyYSDmianlsZXkvZPns7vmj5DkvpvvvIhgZXh0cmEtdHVpYO+8iSB8IDEueCDnmoQgYGxwbS1leHRyYWAg5LuT5bqT6YeM55qEIGBleHRyYS10dWlgIHwKfCBgcmVjb3ZlcnkucnNgIHwgwqc3LjQgLyDCpzkuMe+8mmAtZnJgIOaWh+S7tuaBouWkjeS+nei1lue6ryBSdXN0IOe9kee7nOagiO+8iHVyZXEgKyBydXN0bHMgKyB3ZWJwa2ktcm9vdHPvvInkuI7lhazlvIDlj5HluIPmuKDpgZPvvIwwLngg5LiN5YW35aSH77yM6ZqPIDEueCDnmoTmianlsZXkvZPns7vkuIDlubblrp7njrAgfCAxLngg55qEIGAtZnJgIOWunueOsO+8iCoq5LiL6L296YOo5YiG5b+F6aG76YeN5YaZKirvvJrlupXnqL/ph4znmoQgYGRvd25sb2FkKClgIOi1sOWklumDqCBgY3VybGDvvIzov53lj40gwqc5LjHjgIznpoHmraLkvp3otZbns7vnu58gY3VybC93Z2V044CN77yJIHwKfCBgcmVjb3ZlcnlfdGVzdC5yc2AgfCDkuIrpnaLlkIzmupDvvJvmtYvor5Xph4znmoQgYGZpbGU6Ly9gIOa6kOS+nei1liBjdXJsIOeahOWNj+iuruaUr+aMge+8jDEueCDmlLnnlKggSFRUUCDmtYvor5XmnI3liqHlmaggfCAxLngg55qEIGAtZnJgIOmbhuaIkOa1i+ivlSB8Cgrms6jvvJpUVUkg5L6d6LWW55qE5Li757q/6IO95Yqb77yIUFRZIOahpeOAgeaTjeS9nOaXpeW/l++8ieS7jeeVmeWcqCBgY3JhdGVzL2xwbS1jb3JlL3NyYy9g77yMCuWboOS4uuWxgiAxIOeahOWQjuerr+aJp+ihjOimgeeUqOWug+S7rOOAggoKYHJlY292ZXJ5LnJzYCDph4wqKuS4jeS+nei1lue9kee7nCoq55qE6YOo5YiG77yI5riF5Y2V5q+U5a+544CBU0hBMjU2IOagoemqjOOAgUVMRiDmnrbmnoQvQUJJIOajgOafpeOAgQrlkIzmlofku7bns7vnu5/kuLTml7bmlofku7YgKyDljp/lrZDph43lkb3lkI3vvInlt7Lnu4/or4HmmI7mnInmlYjvvIwxLngg5Y+v5Lul55u05o6l5aSN55So77ybCuWFtuS4reOAjOS4tOaXtuaWh+S7tuW/hemhu+W7uuWcqOebruagh+ebruW9leWGheOAjei/meadoeWwpOWFtuimgeS/neeVmSDigJTigJQKYC90bXBgIOWkmuS4uiB0bXBmc++8jOi3qOiuvuWkhyBgcmVuYW1lYCDlv4XnhLYgRVhERVbjgIIK
+# legacy —— 已从主线剥离的代码
+
+这里的文件**不参与编译**（`crates/lpm-core/src/lib.rs` 没有 `mod` 声明它们），
+留作追溯与将来复用的底稿。
+
+| 文件 | 剥离原因 | 复用去处 |
+|---|---|---|
+| `tui.rs` | §3.1：TUI 从主线彻底剥离，1.x 起由 extra 扩展体系提供（`extra-tui`） | 1.x 的 `lpm-extra` 仓库里的 `extra-tui` |
+| `recovery.rs` | §7.4 / §9.1：`-fr` 文件恢复依赖纯 Rust 网络栈（ureq + rustls + webpki-roots）与公开发布渠道，0.x 不具备，随 1.x 的扩展体系一并实现 | 1.x 的 `-fr` 实现（**下载部分必须重写**：底稿里的 `download()` 走外部 `curl`，违反 §9.1「禁止依赖系统 curl/wget」） |
+| `recovery_test.rs` | 上面同源；测试里的 `file://` 源依赖 curl 的协议支持，1.x 改用 HTTP 测试服务器 | 1.x 的 `-fr` 集成测试 |
+
+注：TUI 依赖的主线能力（PTY 桥、操作日志）仍留在 `crates/lpm-core/src/`，
+因为层 1 的后端执行要用它们。
+
+`recovery.rs` 里**不依赖网络**的部分（清单比对、SHA256 校验、ELF 架构/ABI 检查、
+同文件系统临时文件 + 原子重命名）已经证明有效，1.x 可以直接复用；
+其中「临时文件必须建在目标目录内」这条尤其要保留 ——
+`/tmp` 多为 tmpfs，跨设备 `rename` 必然 EXDEV。

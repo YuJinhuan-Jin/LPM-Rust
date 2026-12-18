@@ -1,1 +1,12 @@
-W3BhY2thZ2VdCm5hbWUgPSAibHBtLWNvcmUiCmRlc2NyaXB0aW9uID0gImxwbS1ycyDmoLjlv4PlupPvvJrmjqLmtYvlsYLjgIHmiafooYzlsYLjgIHor63kuYnnn6npmLXkuI7lkI7nq6/lrp7njrAiCnZlcnNpb24ud29ya3NwYWNlID0gdHJ1ZQplZGl0aW9uLndvcmtzcGFjZSA9IHRydWUKcnVzdC12ZXJzaW9uLndvcmtzcGFjZSA9IHRydWUKbGljZW5zZS53b3Jrc3BhY2UgPSB0cnVlCmF1dGhvcnMud29ya3NwYWNlID0gdHJ1ZQpyZXBvc2l0b3J5LndvcmtzcGFjZSA9IHRydWUKCltkZXBlbmRlbmNpZXNdCmxpYmMgPSB7IHdvcmtzcGFjZSA9IHRydWUgfQo=
+[package]
+name = "lpm-core"
+description = "lpm-rs 核心库：探测层、执行层、语义矩阵与后端实现"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+libc = { workspace = true }

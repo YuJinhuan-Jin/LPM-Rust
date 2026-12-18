@@ -1,1 +1,129 @@
-Ly8hIMKnNCDor63kuYnnn6npmLXnmoTlkI7nq6/lrp7njrAKLy8hCi8vISDmnKzniYjmnKzvvIgyNi4x77yJ5Y+q5a6e546w5Lik5Liq5ZCO56uv77yaCi8vISAtIFtgenlwcGVyYF0g4oCU4oCUIG9wZW5TVVNFIOezu++8iExlYXAgLyBUdW1ibGV3ZWVk77yJCi8vISAtIFtgcGFjbWFuYF0g4oCU4oCUIEFyY2gg57O777yIQXJjaCAvIENhY2h5T1MgLyBFbmRlYXZvdXJPUyAvIE1hbmphcm/vvIkKLy8hCi8vISDlkI7nq6/lj6rotJ/otKPigJzmioogbHBtIOWKqOivjee/u+ivkeaIkOWOn+eUn+iwg+eUqOKAne+8jCoq5LiN57+76K+R57O757uf566h55CG5ZOy5a2mKirvvIjlrqrms5Xlm5vvvInvvJoKLy8hIOS6pOS6kuOAgUdQR+OAgWxpY2Vuc2XjgIFzb2x2ZXIg5LiA5b6L55WZ57uZ5ZCO56uv6Ieq5bex44CCCgpwdWIgbW9kIHBhY21hbjsKcHViIG1vZCB6eXBwZXI7CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzOwoKdXNlIGNyYXRlOjpjdHg6OkN0eDsKdXNlIGNyYXRlOjpkZXRlY3Q6OkJhY2tlbmRLaW5kOwp1c2UgY3JhdGU6OmVycm9yOjpMcG1FcnJvcjsKCi8vLyDCpzYuNCBgYmVfZXhpc3RzYCDkuInliIbmlK8KI1tkZXJpdmUoRGVidWcsIENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxKV0KcHViIGVudW0gRXhpc3RzIHsKICAgIC8vLyDnoa7lrp7lrZjlnKgKICAgIFllcywKICAgIC8vLyDnoa7lrp7kuI3lrZjlnKgKICAgIE5vLAogICAgLy8vIOafpeivouWHuumUme+8iOe9kee7nCAvIOmUgSAvIOW6k+W8guW4uO+8ieKAlOKAlCDnu53kuI3og73or6/liKTkuLrigJzkuI3lrZjlnKjigJ0KICAgIEVycm9yLAp9CgovLy8gwqcyLjMgYGxwbSByb2xgIOeahOWRveS7pOe6p+aXl+aghwojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIENvcHksIERlZmF1bHQpXQpwdWIgc3RydWN0IFJvbGxPcHRzIHsKICAgIC8vLyBgLXVgIC8gYC0tdXBkYXRlYO+8mlNVU0UgTGVhcCDmlLnlpb0gcmVwbyDlkI7miafooYwgYHp5cHBlciBkdXBgCiAgICBwdWIgdXBkYXRlOiBib29sLAogICAgLy8vIGAtLXVzZXJg77ya5LuF5pu05pawIG5peCDnlKjmiLcgcHJvZmlsZe+8iG5peCDkuJPlsZ7vvIkKICAgIHB1YiB1c2VyOiBib29sLAogICAgLy8vIGAtLXJlYnVpbGRg77ya6YeN5bu6IE5peE9TIOezu+e7n+mFjee9ru+8iG5peCDkuJPlsZ7vvIkKICAgIHB1YiByZWJ1aWxkOiBib29sLAp9CgppbXBsIFJvbGxPcHRzIHsKICAgIC8vLyBgLS11c2VyYCDkuI4gYC0tcmVidWlsZGAg5LqS5pal77yIwqc0LjTvvJrkuKTml5fmoIflkIznu5kg4oaSIOehrOmUmeivr++8iQogICAgcHViIGZuIGJvdGhfbml4X2ZsYWdzKCZzZWxmKSAtPiBib29sIHsKICAgICAgICBzZWxmLnVzZXIgJiYgc2VsZi5yZWJ1aWxkCiAgICB9Cn0KCi8vLyDCpzYuMSByYz03IOeahOetieW+hemHjeivleetlueVpQojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUpXQpwdWIgc3RydWN0IExvY2tSZXRyeSB7CiAgICAvLy8g562J5b6F56eS5pWwCiAgICBwdWIgZGVsYXlfc2VjczogdTY0LAogICAgLy8vIOaPkOekuuaWh+ahiAogICAgcHViIG1lc3NhZ2U6IFN0cmluZywKfQoKLy8vIOWQjuerr+Wlkee6pgpwdWIgdHJhaXQgQmFja2VuZCB7CiAgICAvLy8g5ZCO56uv56eN57G7CiAgICBmbiBraW5kKCZzZWxmKSAtPiBCYWNrZW5kS2luZDsKCiAgICAvLy8g5Y+v5omn6KGM56iL5bqP5ZCNCiAgICBmbiBwcm9ncmFtKCZzZWxmKSAtPiAmJ3N0YXRpYyBzdHI7CgogICAgLy8vIOWQjuerr+S4k+eUqOeOr+Wig+WPmOmHj++8iOWmgiB6eXBwZXIg55qEIFpZUFBfQ1VSTDIgLyBaWVBQX1BDS19QUkVMT0FE77yJCiAgICBmbiBlbnZzKCZzZWxmKSAtPiBWZWM8KFN0cmluZywgU3RyaW5nKT47CgogICAgLy8vIMKnNC4xIGluc3RhbGwKICAgIGZuIGluc3RhbGxfYXJncygmc2VsZiwgY3R4OiAmQ3R4LCBwa2dzOiAmW1N0cmluZ10pIC0+IFZlYzxTdHJpbmc+OwoKICAgIC8vLyDCpzQuMSByZW1vdmUKICAgIGZuIHJlbW92ZV9hcmdzKCZzZWxmLCBjdHg6ICZDdHgsIHBrZ3M6ICZbU3RyaW5nXSkgLT4gVmVjPFN0cmluZz47CgogICAgLy8vIMKnNC4yIHVwCiAgICBmbiB1cGRhdGVfYXJncygmc2VsZiwgY3R4OiAmQ3R4KSAtPiBWZWM8U3RyaW5nPjsKCiAgICAvLy8gwqc0LjIgcm9sCiAgICBmbiByb2xsaW5nX2FyZ3MoJnNlbGYsIGN0eDogJkN0eCwgb3B0czogJlJvbGxPcHRzKSAtPiBWZWM8U3RyaW5nPjsKCiAgICAvLy8gwqc0LjMgcmVmcmVzaAogICAgZm4gcmVmcmVzaF9hcmdzKCZzZWxmLCBjdHg6ICZDdHgpIC0+IFZlYzxTdHJpbmc+OwoKICAgIC8vLyDCpzQuMSBpbmZvCiAgICBmbiBpbmZvX2FyZ3MoJnNlbGYsIHBrZzogJnN0cikgLT4gVmVjPFN0cmluZz47CgogICAgLy8vIMKnNC4xIHNlYXJjaAogICAgZm4gc2VhcmNoX2FyZ3MoJnNlbGYsIGtleXdvcmQ6ICZzdHIpIC0+IFZlYzxTdHJpbmc+OwoKICAgIC8vLyDCpzIuNCDpgI/kvKDmp70KICAgIGZuIG5hdGl2ZV9hcmdzKCZzZWxmLCBhcmdzOiAmW1N0cmluZ10pIC0+IFZlYzxTdHJpbmc+OwoKICAgIC8vLyDCpzYuNCDkuInliIbmlK/lrZjlnKjmgKfliKTlrpoKICAgIGZuIGV4aXN0cygmc2VsZiwgY3R4OiAmQ3R4LCBwa2c6ICZzdHIpIC0+IEV4aXN0czsKCiAgICAvLy8g5aSx6LSl5YiG57G777ya6YCA5Ye656CBICsgc3RkZXJyIOKGkiDnu5/kuIDor63kuYkKICAgIGZuIGNsYXNzaWZ5KCZzZWxmLCBjdHg6ICZDdHgsIHJjOiBpMzIsIHN0ZGVycjogJnN0cikgLT4gTHBtRXJyb3I7CgogICAgLy8vIMKnNS4zIOWGsueqgeWkhOeQhuiPnOWNle+8iOWQjuerr+WPr+mAieWunueOsO+8iQogICAgLy8vCiAgICAvLy8g6L+U5ZueIGBTb21lYCDooajnpLrlt7Lnu4/lpITnkIblrozov5nmrKHlpLHotKXvvIjph43or5XmiJDlip8gLyDnlKjmiLfmlL7lvIPvvInjgIIKICAgIC8vLyBgbG9nYCDpgI/kvKDnu5nlhrLnqoHph43or5Xph4znmoTlkI7nq6/osIPnlKjvvIzkv53or4Hph43or5Xov4fnqIvkuZ/nlZnmoaPjgIIKICAgIGZuIGNvbmZsaWN0X21lbnUoCiAgICAgICAgJnNlbGYsCiAgICAgICAgX2N0eDogJkN0eCwKICAgICAgICBfcmM6IGkzMiwKICAgICAgICBfc3RkZXJyOiAmc3RyLAogICAgICAgIF9jbWQ6ICZbU3RyaW5nXSwKICAgICAgICBfbG9nOiAmbXV0IE9wdGlvbjxjcmF0ZTo6bG9nZ2luZzo6TG9nU2Vzc2lvbj4sCiAgICApIC0+IE9wdGlvbjxjcmF0ZTo6ZXJyb3I6OlJlc3VsdDwoKT4+IHsKICAgICAgICBOb25lCiAgICB9CgogICAgLy8vIMKnNi4xIC8gwqcxMC4yICMxMO+8muafkOS6m+mAgOWHuueggeWFgeiuuOOAjOaPkOekuuWNoOeUqCArIOS4gOasoeetieW+hemHjeivleOAjeOAggogICAgLy8vCiAgICAvLy8g6L+U5ZueIGBOb25lYCDooajnpLror6XpgIDlh7rnoIHkuI3lgZrph43or5XvvJvov5Tlm54gYFNvbWVgIOaXtuaJp+ihjOWxguS8muetieW+heWQjumHjeivlSoq5LiA5qyhKirvvIwKICAgIC8vLyDku43lpLHotKXlsLHmlL7lvIMg4oCU4oCUIOe7neS4jemdmem7mOW+queOr+mHjeivleOAggogICAgZm4gbG9ja19yZXRyeSgmc2VsZiwgX3JjOiBpMzIpIC0+IE9wdGlvbjxMb2NrUmV0cnk+IHsKICAgICAgICBOb25lCiAgICB9Cn0KCi8vLyDmjInlkI3lrZfmnoTpgKDlkI7nq68KcHViIGZuIGJhY2tlbmRfZm9yKGtpbmQ6IEJhY2tlbmRLaW5kKSAtPiBCb3g8ZHluIEJhY2tlbmQ+IHsKICAgIG1hdGNoIGtpbmQgewogICAgICAgIEJhY2tlbmRLaW5kOjpaeXBwZXIgPT4gQm94OjpuZXcoenlwcGVyOjpaeXBwZXIpLAogICAgICAgIEJhY2tlbmRLaW5kOjpQYWNtYW4gPT4gQm94OjpuZXcocGFjbWFuOjpQYWNtYW4pLAogICAgfQp9Cg==
+//! §4 语义矩阵的后端实现
+//!
+//! 本版本（26.1）只实现两个后端：
+//! - [`zypper`] —— openSUSE 系（Leap / Tumbleweed）
+//! - [`pacman`] —— Arch 系（Arch / CachyOS / EndeavourOS / Manjaro）
+//!
+//! 后端只负责“把 lpm 动词翻译成原生调用”，**不翻译系统管理哲学**（宪法四）：
+//! 交互、GPG、license、solver 一律留给后端自己。
+
+pub mod pacman;
+pub mod zypper;
+
+#[cfg(test)]
+mod tests;
+
+use crate::ctx::Ctx;
+use crate::detect::BackendKind;
+use crate::error::LpmError;
+
+/// §6.4 `be_exists` 三分支
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Exists {
+    /// 确实存在
+    Yes,
+    /// 确实不存在
+    No,
+    /// 查询出错（网络 / 锁 / 库异常）—— 绝不能误判为“不存在”
+    Error,
+}
+
+/// §2.3 `lpm rol` 的命令级旗标
+#[derive(Debug, Clone, Copy, Default)]
+pub struct RollOpts {
+    /// `-u` / `--update`：SUSE Leap 改好 repo 后执行 `zypper dup`
+    pub update: bool,
+    /// `--user`：仅更新 nix 用户 profile（nix 专属）
+    pub user: bool,
+    /// `--rebuild`：重建 NixOS 系统配置（nix 专属）
+    pub rebuild: bool,
+}
+
+impl RollOpts {
+    /// `--user` 与 `--rebuild` 互斥（§4.4：两旗标同给 → 硬错误）
+    pub fn both_nix_flags(&self) -> bool {
+        self.user && self.rebuild
+    }
+}
+
+/// §6.1 rc=7 的等待重试策略
+#[derive(Debug, Clone)]
+pub struct LockRetry {
+    /// 等待秒数
+    pub delay_secs: u64,
+    /// 提示文案
+    pub message: String,
+}
+
+/// 后端契约
+pub trait Backend {
+    /// 后端种类
+    fn kind(&self) -> BackendKind;
+
+    /// 可执行程序名
+    fn program(&self) -> &'static str;
+
+    /// 后端专用环境变量（如 zypper 的 ZYPP_CURL2 / ZYPP_PCK_PRELOAD）
+    fn envs(&self) -> Vec<(String, String)>;
+
+    /// §4.1 install
+    fn install_args(&self, ctx: &Ctx, pkgs: &[String]) -> Vec<String>;
+
+    /// §4.1 remove
+    fn remove_args(&self, ctx: &Ctx, pkgs: &[String]) -> Vec<String>;
+
+    /// §4.2 up
+    fn update_args(&self, ctx: &Ctx) -> Vec<String>;
+
+    /// §4.2 rol
+    fn rolling_args(&self, ctx: &Ctx, opts: &RollOpts) -> Vec<String>;
+
+    /// §4.3 refresh
+    fn refresh_args(&self, ctx: &Ctx) -> Vec<String>;
+
+    /// §4.1 info
+    fn info_args(&self, pkg: &str) -> Vec<String>;
+
+    /// §4.1 search
+    fn search_args(&self, keyword: &str) -> Vec<String>;
+
+    /// §2.4 透传槽
+    fn native_args(&self, args: &[String]) -> Vec<String>;
+
+    /// §6.4 三分支存在性判定
+    fn exists(&self, ctx: &Ctx, pkg: &str) -> Exists;
+
+    /// 失败分类：退出码 + stderr → 统一语义
+    fn classify(&self, ctx: &Ctx, rc: i32, stderr: &str) -> LpmError;
+
+    /// §5.3 冲突处理菜单（后端可选实现）
+    ///
+    /// 返回 `Some` 表示已经处理完这次失败（重试成功 / 用户放弃）。
+    /// `log` 透传给冲突重试里的后端调用，保证重试过程也留档。
+    fn conflict_menu(
+        &self,
+        _ctx: &Ctx,
+        _rc: i32,
+        _stderr: &str,
+        _cmd: &[String],
+        _log: &mut Option<crate::logging::LogSession>,
+    ) -> Option<crate::error::Result<()>> {
+        None
+    }
+
+    /// §6.1 / §10.2 #10：某些退出码允许「提示占用 + 一次等待重试」。
+    ///
+    /// 返回 `None` 表示该退出码不做重试；返回 `Some` 时执行层会等待后重试**一次**，
+    /// 仍失败就放弃 —— 绝不静默循环重试。
+    fn lock_retry(&self, _rc: i32) -> Option<LockRetry> {
+        None
+    }
+}
+
+/// 按名字构造后端
+pub fn backend_for(kind: BackendKind) -> Box<dyn Backend> {
+    match kind {
+        BackendKind::Zypper => Box::new(zypper::Zypper),
+        BackendKind::Pacman => Box::new(pacman::Pacman),
+    }
+}

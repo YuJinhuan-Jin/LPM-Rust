@@ -1,1 +1,12 @@
-W3BhY2thZ2VdCm5hbWUgPSAibHBtLW1vZHVsZXMiCmRlc2NyaXB0aW9uID0gImxwbS1ycyDlip/og73mqKHlnZfvvJrmr4/kuKrmoLjlv4Pliqjor43kuIDkuKrni6znq4sgRUxG77yIwqc3LjIg5qih5Z2X5YyW5p625p6E77yJIgp2ZXJzaW9uLndvcmtzcGFjZSA9IHRydWUKZWRpdGlvbi53b3Jrc3BhY2UgPSB0cnVlCnJ1c3QtdmVyc2lvbi53b3Jrc3BhY2UgPSB0cnVlCmxpY2Vuc2Uud29ya3NwYWNlID0gdHJ1ZQphdXRob3JzLndvcmtzcGFjZSA9IHRydWUKcmVwb3NpdG9yeS53b3Jrc3BhY2UgPSB0cnVlCgpbZGVwZW5kZW5jaWVzXQpscG0tY29yZSA9IHsgd29ya3NwYWNlID0gdHJ1ZSB9Cg==
+[package]
+name = "lpm-modules"
+description = "lpm-rs 功能模块：每个核心动词一个独立 ELF（§7.2 模块化架构）"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+lpm-core = { workspace = true }

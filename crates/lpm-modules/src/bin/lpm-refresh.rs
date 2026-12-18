@@ -1,1 +1,22 @@
-Ly8hIGBscG0tcmVmcmVzaGAg5qih5Z2X77yawqcyLjEgcmVmcmVzaCAvIHJlZu+8iOWIt+aWsOS7k+W6k+WFg+aVsOaNru+8iQoKdXNlIGxwbV9jb3JlOjpvcHM7CnVzZSBscG1fbW9kdWxlczo6e2FwcGx5X2ZsYWdzLCBwYXJzZV9hcmdzLCBydW5fbW9kdWxlfTsKCmZuIG1haW4oKSB7CiAgICBydW5fbW9kdWxlKHxjdHh8IHsKICAgICAgICBsZXQgYXJndjogVmVjPFN0cmluZz4gPSBzdGQ6OmVudjo6YXJncygpLnNraXAoMSkuY29sbGVjdCgpOwogICAgICAgIGxldCBhcmdzID0gcGFyc2VfYXJncygmYXJndik/OwogICAgICAgIGlmIGFyZ3MuZmxhZ3MuaGVscCB7CiAgICAgICAgICAgIGxwbV9jb3JlOjpvdXQ6OnJhdygi55So5rOVOiBscG0gcmVmcmVzaCIpOwogICAgICAgICAgICBscG1fY29yZTo6b3V0OjpyYXcoIiAgICDliLfmlrDku5PlupPlhYPmlbDmja7jgILnrYnku7fljp/nlJ/lkb3ku6Q6Iik7CiAgICAgICAgICAgIGxwbV9jb3JlOjpvdXQ6OnJhdygKICAgICAgICAgICAgICAgICIgICAgICB6eXBwZXIgcmVmICAgLyAgIHBhY21hbiAtU3nvvIjkvJrlvLrorablkYogcGFydGlhbCB1cGdyYWRlIOmjjumZqe+8iSIsCiAgICAgICAgICAgICk7CiAgICAgICAgICAgIHJldHVybiBPaygoKSk7CiAgICAgICAgfQogICAgICAgIGxldCBtdXQgY3R4ID0gY3R4LmNsb25lKCk7CiAgICAgICAgYXBwbHlfZmxhZ3MoJm11dCBjdHgsICZhcmdzLmZsYWdzKTsKICAgICAgICBvcHM6OnJlZnJlc2goJmN0eCkKICAgIH0pOwp9Cg==
+//! `lpm-refresh` 模块：§2.1 refresh / ref（刷新仓库元数据）
+
+use lpm_core::ops;
+use lpm_modules::{apply_flags, parse_args, run_module};
+
+fn main() {
+    run_module(|ctx| {
+        let argv: Vec<String> = std::env::args().skip(1).collect();
+        let args = parse_args(&argv)?;
+        if args.flags.help {
+            lpm_core::out::raw("用法: lpm refresh");
+            lpm_core::out::raw("    刷新仓库元数据。等价原生命令:");
+            lpm_core::out::raw(
+                "      zypper ref   /   pacman -Sy（会强警告 partial upgrade 风险）",
+            );
+            return Ok(());
+        }
+        let mut ctx = ctx.clone();
+        apply_flags(&mut ctx, &args.flags);
+        ops::refresh(&ctx)
+    });
+}

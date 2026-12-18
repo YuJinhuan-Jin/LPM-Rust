@@ -1,1 +1,461 @@
-Ly8hIHBhY21hbiDlkI7nq6/vvIhBcmNoIC8gQ2FjaHlPUyAvIEVuZGVhdm91ck9TIC8gTWFuamFyb++8iQovLyEKLy8hIOinhOagvOS5puS+neaNru+8mgovLyEgLSDCpzQuMSBpbnN0YWxs4oaSYHBhY21hbiAtU2AgLyByZW1vdmXihpJgcGFjbWFuIC1SYO+8iCoq5LiN55SoIGAtUnNgKirvvIkvIHNlYXJjaOKGkmBwYWNtYW4gLVNzYCAvIGluZm/ihpJgcGFjbWFuIC1TaWAKLy8hIC0gwqc0LjIgdXAvcm9sIOS6kuaWpe+8iHBhY21hbiDmmK/mu5rliqjmqKHlnovvvInvvJp1cCDmlZnogrLlvI/mi5Lnu53ihpLmjIfot68gYGxwbSByb2xg77ybcm9sIOKGkiBgcGFjbWFuIC1TeXVgCi8vISAtIMKnNC4zIHJlZnJlc2gg4oaSIGBwYWNtYW4gLVN5YCArIHBhcnRpYWwgdXBncmFkZSDlvLrorablkYoKLy8hIC0gwqc1LjIgcGFjbWFuIOS4jemcgOimgSBleHBlY3QgUFRZIOahpe+8iOWGsueqgeWNs+eCuOWei++8jOS6i+WQjuino+aekOi2s+Wkn++8iQovLyEgLSDCpzUuMyDlhrLnqoHliIbmtYHvvJrkuovlkI7mj5Dlj5Ygc3RkZXJyIOWGsueqgeS/oeaBryDihpIg576O5YyWIOKGkiDoj5zljZUKLy8hICAg4pGg5pS+5byDIOKRoeWNuOi9veWGsueqgeWMhemHjeivle+8iOS6jOasoeehruiupCArIOWxleekuuWwhuWIoOWIl+ihqO+8ieKRouaWh+S7tuWGsueqgeW8leWvvCBgLS1vdmVyd3JpdGVg77yI6aOO6Zmp6K2m5ZGK77yJCi8vISAtIMKnNi40IGBiZV9leGlzdHNgIOS4ieWIhuaUrwoKdXNlIHN1cGVyOjp7QmFja2VuZCwgRXhpc3RzLCBSb2xsT3B0c307CnVzZSBjcmF0ZTo6Y3R4OjpDdHg7CnVzZSBjcmF0ZTo6ZGV0ZWN0OjpCYWNrZW5kS2luZDsKdXNlIGNyYXRlOjplcnJvcjo6e2JhY2tlbmRfZXJyLCBub3RfZm91bmQsIExwbUVycm9yLCBSZXN1bHR9Owp1c2UgY3JhdGU6OmV4ZWM6OntjbGVhbl9sb2csIHJ1bl9jYXB0dXJlLCBydW5fZm9yZWdyb3VuZH07CnVzZSBjcmF0ZTo6b3V0OwoKcHViIHN0cnVjdCBQYWNtYW47CgovLy8gwqc1LjMgcGFjbWFuIOWksei0peWIhuexu++8iHBhY21hbiDmiYDmnInplJnor6/pg73ov5Tlm54gMe+8jOWPquiDvemdoCBzdGRlcnIg5YaF5a655Yy65YiG77yJCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSldCmVudW0gRmFpbEtpbmQgewogICAgTm90Rm91bmQsCiAgICBMb2NrZWQsCiAgICBDb25mbGljdCwKICAgIEVycm9yLAp9CgppbXBsIEZhaWxLaW5kIHsKICAgIGZuIGRldGVjdChzdGRlcnI6ICZzdHIpIC0+IEZhaWxLaW5kIHsKICAgICAgICBsZXQgcyA9IHN0ZGVyci50b19sb3dlcmNhc2UoKTsKICAgICAgICBpZiBzLmNvbnRhaW5zKCJjb25mbGljdHMgd2l0aCIpCiAgICAgICAgICAgIHx8IHMuY29udGFpbnMoImFyZSBpbiBjb25mbGljdCIpCiAgICAgICAgICAgIHx8IHMuY29udGFpbnMoImNvbmZsaWN0aW5nIGZpbGVzIikKICAgICAgICAgICAgfHwgcy5jb250YWlucygiZmFpbGVkIHRvIGNvbW1pdCB0cmFuc2FjdGlvbiIpCiAgICAgICAgICAgIHx8IHMuY29udGFpbnMoImJyZWFrcyBkZXBlbmRlbmN5IikKICAgICAgICAgICAgfHwgcy5jb250YWlucygiY291bGQgbm90IHNhdGlzZnkgZGVwZW5kZW5jaWVzIikKICAgICAgICB7CiAgICAgICAgICAgIEZhaWxLaW5kOjpDb25mbGljdAogICAgICAgIH0gZWxzZSBpZiBzLmNvbnRhaW5zKCJ0YXJnZXQgbm90IGZvdW5kIikgfHwgcy5jb250YWlucygid2FzIG5vdCBmb3VuZCIpIHsKICAgICAgICAgICAgRmFpbEtpbmQ6Ok5vdEZvdW5kCiAgICAgICAgfSBlbHNlIGlmIHMuY29udGFpbnMoInVuYWJsZSB0byBsb2NrIGRhdGFiYXNlIikgfHwgcy5jb250YWlucygiY291bGQgbm90IGxvY2siKSB7CiAgICAgICAgICAgIEZhaWxLaW5kOjpMb2NrZWQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBGYWlsS2luZDo6RXJyb3IKICAgICAgICB9CiAgICB9Cn0KCmltcGwgQmFja2VuZCBmb3IgUGFjbWFuIHsKICAgIGZuIGtpbmQoJnNlbGYpIC0+IEJhY2tlbmRLaW5kIHsKICAgICAgICBCYWNrZW5kS2luZDo6UGFjbWFuCiAgICB9CgogICAgZm4gcHJvZ3JhbSgmc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICAicGFjbWFuIgogICAgfQoKICAgIGZuIGVudnMoJnNlbGYpIC0+IFZlYzwoU3RyaW5nLCBTdHJpbmcpPiB7CiAgICAgICAgVmVjOjpuZXcoKQogICAgfQoKICAgIC8vLyDCpzQuMSBpbnN0YWxsIOKGkiBgcGFjbWFuIC1TIFhgCiAgICAvLy8KICAgIC8vLyBgLS1kcnktcnVuYCDihpIgYHBhY21hbiAtU3AgWGDvvJpgLXAvLS1wcmludGAg5Y+q5omT5Y2wIFVSSSDkuI3miafooYzlronoo4XvvIwKICAgIC8vLyDphY3lkIggc3luYyDlupPlj6/ku6Xnu5nlh7oqKuS+nei1luWPr+ino+aAp+mihOiniCoq77yIwqcyLjIgZHJ5LXJ1biDlpZHnuqbvvInjgIIKICAgIGZuIGluc3RhbGxfYXJncygmc2VsZiwgY3R4OiAmQ3R4LCBwa2dzOiAmW1N0cmluZ10pIC0+IFZlYzxTdHJpbmc+IHsKICAgICAgICBsZXQgbXV0IGFyZ3MgPSB2ZWMhW2lmIGN0eC5kcnlfcnVuIHsgIi1TcCIgfSBlbHNlIHsgIi1TIiB9LnRvX3N0cmluZygpXTsKICAgICAgICBpZiBjdHgueWVzIHsKICAgICAgICAgICAgYXJncy5wdXNoKCItLW5vY29uZmlybSIudG9fc3RyaW5nKCkpOwogICAgICAgIH0KICAgICAgICBhcmdzLmV4dGVuZChwa2dzLml0ZXIoKS5jbG9uZWQoKSk7CiAgICAgICAgYXJncwogICAgfQoKICAgIC8vLyDCpzQuMSByZW1vdmUg4oaSIGBwYWNtYW4gLVIgWGAKICAgIC8vLwogICAgLy8vIOW8uuWItuS4jeeUqCBgLVJuc2DvvJrlj6rliKDmjIflrprljIXmnKzouqvvvIzlraTlhL/kvp3otZbnlZnnu5nlsIbmnaXnmoQgYGxwbSBjbGVhbmDjgIIKICAgIGZuIHJlbW92ZV9hcmdzKCZzZWxmLCBjdHg6ICZDdHgsIHBrZ3M6ICZbU3RyaW5nXSkgLT4gVmVjPFN0cmluZz4gewogICAgICAgIGxldCBtdXQgYXJncyA9IHZlYyFbaWYgY3R4LmRyeV9ydW4geyAiLVJwIiB9IGVsc2UgeyAiLVIiIH0udG9fc3RyaW5nKCldOwogICAgICAgIGlmIGN0eC55ZXMgewogICAgICAgICAgICBhcmdzLnB1c2goIi0tbm9jb25maXJtIi50b19zdHJpbmcoKSk7CiAgICAgICAgfQogICAgICAgIGFyZ3MuZXh0ZW5kKHBrZ3MuaXRlcigpLmNsb25lZCgpKTsKICAgICAgICBhcmdzCiAgICB9CgogICAgLy8vIMKnNC4yIHVw77yacGFjbWFuIOaYr+a7muWKqOaooeWei++8jOacrOS4jeivpei1sOWIsOi/memHjO+8m+S/neW6lee7meWFqOmHj+WNh+e6pwogICAgZm4gdXBkYXRlX2FyZ3MoJnNlbGYsIGN0eDogJkN0eCkgLT4gVmVjPFN0cmluZz4gewogICAgICAgIGxldCBtdXQgYXJncyA9IHZlYyFbIi1TeXUiLnRvX3N0cmluZygpXTsKICAgICAgICBpZiBjdHgueWVzIHsKICAgICAgICAgICAgYXJncy5wdXNoKCItLW5vY29uZmlybSIudG9fc3RyaW5nKCkpOwogICAgICAgIH0KICAgICAgICBhcmdzCiAgICB9CgogICAgLy8vIMKnNC4yIHJvbCDihpIgYHBhY21hbiAtU3l1YAogICAgZm4gcm9sbGluZ19hcmdzKCZzZWxmLCBjdHg6ICZDdHgsIF9vcHRzOiAmUm9sbE9wdHMpIC0+IFZlYzxTdHJpbmc+IHsKICAgICAgICBsZXQgbXV0IGFyZ3MgPSB2ZWMhWyItU3l1Ii50b19zdHJpbmcoKV07CiAgICAgICAgaWYgY3R4LmRyeV9ydW4gewogICAgICAgICAgICBhcmdzLnB1c2goIi0tcHJpbnQiLnRvX3N0cmluZygpKTsKICAgICAgICB9CiAgICAgICAgaWYgY3R4LnllcyB7CiAgICAgICAgICAgIGFyZ3MucHVzaCgiLS1ub2NvbmZpcm0iLnRvX3N0cmluZygpKTsKICAgICAgICB9CiAgICAgICAgYXJncwogICAgfQoKICAgIC8vLyDCpzQuMyByZWZyZXNoIOKGkiBgcGFjbWFuIC1TeWAKICAgIGZuIHJlZnJlc2hfYXJncygmc2VsZiwgY3R4OiAmQ3R4KSAtPiBWZWM8U3RyaW5nPiB7CiAgICAgICAgbGV0IG11dCBhcmdzID0gdmVjIVsiLVN5Ii50b19zdHJpbmcoKV07CiAgICAgICAgaWYgY3R4LnllcyB7CiAgICAgICAgICAgIGFyZ3MucHVzaCgiLS1ub2NvbmZpcm0iLnRvX3N0cmluZygpKTsKICAgICAgICB9CiAgICAgICAgYXJncwogICAgfQoKICAgIC8vLyDCpzQuMSBpbmZvIOKGkiBgcGFjbWFuIC1TaSBYYAogICAgZm4gaW5mb19hcmdzKCZzZWxmLCBwa2c6ICZzdHIpIC0+IFZlYzxTdHJpbmc+IHsKICAgICAgICB2ZWMhWyItU2kiLnRvX3N0cmluZygpLCBwa2cudG9fc3RyaW5nKCldCiAgICB9CgogICAgLy8vIMKnNC4xIHNlYXJjaCDihpIgYHBhY21hbiAtU3MgWGAKICAgIGZuIHNlYXJjaF9hcmdzKCZzZWxmLCBrZXl3b3JkOiAmc3RyKSAtPiBWZWM8U3RyaW5nPiB7CiAgICAgICAgdmVjIVsiLVNzIi50b19zdHJpbmcoKSwga2V5d29yZC50b19zdHJpbmcoKV0KICAgIH0KCiAgICAvLy8gwqcyLjQg6YCP5Lyg5qe977ya5Y6f5qC36L2s5Y+RCiAgICBmbiBuYXRpdmVfYXJncygmc2VsZiwgYXJnczogJltTdHJpbmddKSAtPiBWZWM8U3RyaW5nPiB7CiAgICAgICAgYXJncy50b192ZWMoKQogICAgfQoKICAgIC8vLyDCpzYuNCDkuInliIbmlK8KICAgIC8vLwogICAgLy8vIHBhY21hbiDmib7kuI3liLDljIXkuI7lhbblroPplJnor6/pg73ov5Tlm54gMSDihpIg5b+F6aG755yLIHN0ZGVyciDlhoXlrrnljLrliIbvvIwKICAgIC8vLyDnu53kuI3miormn6Xor6Llh7rplJnliKTmiJDjgIzkuI3lrZjlnKjjgI3vvIjpmYTlvZUgQSAjMe+8ieOAggogICAgZm4gZXhpc3RzKCZzZWxmLCBfY3R4OiAmQ3R4LCBwa2c6ICZzdHIpIC0+IEV4aXN0cyB7CiAgICAgICAgLy8g5ZCM5q2l5bqT5LiN5Y+v6K+7IOKGkiDmn6Xor6Llv4XnhLblh7rplJnvvIzkuI3og73liKTmiJDjgIzkuI3lrZjlnKjjgI0KICAgICAgICBpZiAhc3RkOjpwYXRoOjpQYXRoOjpuZXcoIi92YXIvbGliL3BhY21hbi9zeW5jIikuaXNfZGlyKCkgewogICAgICAgICAgICByZXR1cm4gRXhpc3RzOjpFcnJvcjsKICAgICAgICB9CiAgICAgICAgbGV0IGFyZ3MgPSB2ZWMhWyItU2kiLnRvX3N0cmluZygpLCBwa2cudG9fc3RyaW5nKCldOwogICAgICAgIG1hdGNoIHJ1bl9jYXB0dXJlKHNlbGYucHJvZ3JhbSgpLCAmYXJncywgJnNlbGYuZW52cygpKSB7CiAgICAgICAgICAgIE9rKG8pIGlmIG8ucmMgPT0gMCA9PiBFeGlzdHM6OlllcywKICAgICAgICAgICAgT2sobykgPT4gewogICAgICAgICAgICAgICAgbGV0IGNsZWFuZWQgPSBjbGVhbl9sb2coJm8uc3RkZXJyKS50b19sb3dlcmNhc2UoKTsKICAgICAgICAgICAgICAgIGlmIGNsZWFuZWQuY29udGFpbnMoIndhcyBub3QgZm91bmQiKSB8fCBjbGVhbmVkLmNvbnRhaW5zKCJ0YXJnZXQgbm90IGZvdW5kIikgewogICAgICAgICAgICAgICAgICAgIEV4aXN0czo6Tm8KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgRXhpc3RzOjpFcnJvcgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIEVycihfKSA9PiBFeGlzdHM6OkVycm9yLAogICAgICAgIH0KICAgIH0KCiAgICAvLy8g5aSx6LSl5YiG57G7CiAgICBmbiBjbGFzc2lmeSgmc2VsZiwgX2N0eDogJkN0eCwgcmM6IGkzMiwgc3RkZXJyOiAmc3RyKSAtPiBMcG1FcnJvciB7CiAgICAgICAgbGV0IGNsZWFuZWQgPSBjbGVhbl9sb2coc3RkZXJyKTsKICAgICAgICBtYXRjaCBGYWlsS2luZDo6ZGV0ZWN0KCZjbGVhbmVkKSB7CiAgICAgICAgICAgIEZhaWxLaW5kOjpOb3RGb3VuZCA9PiBub3RfZm91bmQoCiAgICAgICAgICAgICAgICAi55uu5qCH5YyF5LiN5a2Y5Zyo77yIcGFjbWFuIOaJvuS4jeWIsOivpeWMheWQje+8ieOAgiIsCiAgICAgICAgICAgICAgICAi6K+355SoIGxwbSBzZSA85YWz6ZSu5a2XPiDmkJzntKLmraPnoa7ljIXlkI3vvIhBcmNoIOezu+WMheWQjeS4juWFtuWug+WPkeihjOeJiOS4jeWQjO+8jOS4jeWBmui3qOWPkeihjOeJiOaYoOWwhO+8ieOAgiIsCiAgICAgICAgICAgICkKICAgICAgICAgICAgLndpdGhfY29udGV4dCgmY2xlYW5lZCksCiAgICAgICAgICAgIEZhaWxLaW5kOjpMb2NrZWQgPT4gYmFja2VuZF9lcnIoCiAgICAgICAgICAgICAgICAicGFjbWFuIOaVsOaNruW6k+iiq+mUge+8iOWPpuS4gOS4qiBwYWNtYW4g5a6e5L6L5q2j5Zyo6L+Q6KGM77yJ44CCIiwKICAgICAgICAgICAgICAgICLor7flhbPpl63ljaDnlKjov5vnqIvlkI7ph43or5XjgIIiLAogICAgICAgICAgICApCiAgICAgICAgICAgIC53aXRoX2NvbnRleHQoJmNsZWFuZWQpLAogICAgICAgICAgICBGYWlsS2luZDo6Q29uZmxpY3QgPT4gYmFja2VuZF9lcnIoCiAgICAgICAgICAgICAgICBmb3JtYXQhKCJwYWNtYW4g5LqL5Yqh5aSx6LSl77ya5qOA5rWL5Yiw5Yay56qB77yI6YCA5Ye656CBIHtyY33vvInjgIIiKSwKICAgICAgICAgICAgICAgICLlhrLnqoHpgInpobnop4HkuIvmlrnoj5zljZXvvJvkuZ/lj6/nm7TmjqXnlKggbHBtIG5hdGl2ZSDph43mlL7ljp/lp4vlkb3ku6TjgIIiLAogICAgICAgICAgICApCiAgICAgICAgICAgIC53aXRoX2NvbnRleHQoJmNsZWFuZWQpLAogICAgICAgICAgICBGYWlsS2luZDo6RXJyb3IgPT4gYmFja2VuZF9lcnIoCiAgICAgICAgICAgICAgICBmb3JtYXQhKCJwYWNtYW4g5omn6KGM5aSx6LSl77yI6YCA5Ye656CBIHtyY33vvInjgIIiKSwKICAgICAgICAgICAgICAgICLnlKggbHBtIG5hdGl2ZSDmn6XnnIvljp/lp4vovpPlh7rvvIzmiJbnm7TmjqXov5DooYznrYnku7fljp/nlJ/lkb3ku6TlrprkvY3pl67popjjgIIiLAogICAgICAgICAgICApCiAgICAgICAgICAgIC53aXRoX2NvbnRleHQoJmNsZWFuZWQpLAogICAgICAgIH0KICAgIH0KCiAgICAvLy8gwqc1LjMg5Yay56qB5aSE55CG6I+c5Y2VCiAgICBmbiBjb25mbGljdF9tZW51KAogICAgICAgICZzZWxmLAogICAgICAgIGN0eDogJkN0eCwKICAgICAgICBfcmM6IGkzMiwKICAgICAgICBzdGRlcnI6ICZzdHIsCiAgICAgICAgY21kOiAmW1N0cmluZ10sCiAgICAgICAgbG9nOiAmbXV0IE9wdGlvbjxjcmF0ZTo6bG9nZ2luZzo6TG9nU2Vzc2lvbj4sCiAgICApIC0+IE9wdGlvbjxSZXN1bHQ8KCk+PiB7CiAgICAgICAgbGV0IGNsZWFuZWQgPSBjbGVhbl9sb2coc3RkZXJyKTsKICAgICAgICBpZiBGYWlsS2luZDo6ZGV0ZWN0KCZjbGVhbmVkKSAhPSBGYWlsS2luZDo6Q29uZmxpY3QgewogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CgogICAgICAgIG91dDo6ZXJyb3IoInBhY21hbiDkuovliqHlpLHotKXvvJrmo4DmtYvliLDlhrLnqoHvvIhwYWNtYW4g5Yay56qB5Y2z54K477yM5rKh5pyJIHNvbHZlciDoj5zljZXvvInjgIIiKTsKICAgICAgICBwcmludF9jb25mbGljdF9kZXRhaWwoJmNsZWFuZWQpOwoKICAgICAgICBpZiAhY3JhdGU6OnRlcm06OnN0ZGluX2lzX3R0eSgpIHsKICAgICAgICAgICAgb3V0OjpoaW50KCLpnZ7kuqTkupLnjq/looPvvJrkuI3mj5DkvpvlhrLnqoHlpITnkIboj5zljZXvvIzor7fmiYvliqjlpITnkIblkI7ph43or5XjgIIiKTsKICAgICAgICAgICAgcmV0dXJuIFNvbWUoRXJyKGJhY2tlbmRfZXJyKAogICAgICAgICAgICAgICAgInBhY21hbiDkuovliqHlm6DlhrLnqoHlpLHotKXjgIIiLAogICAgICAgICAgICAgICAgIumdnuS6pOS6kueOr+Wig+S4jeaPkOS+m+WGsueqgeiPnOWNle+8m+ivt+aJi+WKqOWkhOeQhuWGsueqgeWQjumHjeivleOAgiIsCiAgICAgICAgICAgICkpKTsKICAgICAgICB9CgogICAgICAgIG91dDo6cmF3KCIiKTsKICAgICAgICBvdXQ6OnJhdygiICAxKSDmlL7lvIPvvIjmjqjojZDvvIkiKTsKICAgICAgICBvdXQ6OnJhdygiICAyKSDljbjovb3lhrLnqoHljIXlkI7ph43or5XvvIhwYWNtYW4gLVLvvIkiKTsKICAgICAgICBvdXQ6OnJhdygiICAzKSDmlofku7blhrLnqoEg4oaSIOW8leWvvCAtLW92ZXJ3cml0Ze+8iOmrmOmjjumZqe+8iSIpOwogICAgICAgIGxldCBjaG9pY2UgPSBtYXRjaCBjcmF0ZTo6Y29uZmlybTo6cmVhZF9saW5lKCLor7fpgInmi6kgKDEvMi8zLCDpu5jorqQgMSk6ICIpIHsKICAgICAgICAgICAgT2soU29tZShjKSkgPT4gYywKICAgICAgICAgICAgXyA9PiB7CiAgICAgICAgICAgICAgICBvdXQ6OmluZm8oIuW3suWPlua2iOOAgiIpOwogICAgICAgICAgICAgICAgcmV0dXJuIFNvbWUoRXJyKGJhY2tlbmRfZXJyKAogICAgICAgICAgICAgICAgICAgICJwYWNtYW4g5LqL5Yqh5Zug5Yay56qB5aSx6LSl44CCIiwKICAgICAgICAgICAgICAgICAgICAi55So5oi35Y+W5raI5LqG5Yay56qB5aSE55CG6I+c5Y2V44CCIiwKICAgICAgICAgICAgICAgICkpKTsKICAgICAgICAgICAgfQogICAgICAgIH07CgogICAgICAgIG1hdGNoIGNob2ljZS50cmltKCkgewogICAgICAgICAgICAiMiIgPT4gU29tZShzZWxmLnJldHJ5X2FmdGVyX3JlbW92ZShjdHgsICZjbGVhbmVkLCBjbWQsIGxvZykpLAogICAgICAgICAgICAiMyIgPT4gU29tZShzZWxmLnJldHJ5X292ZXJ3cml0ZShjdHgsIGNtZCwgbG9nKSksCiAgICAgICAgICAgIF8gPT4gewogICAgICAgICAgICAgICAgb3V0OjppbmZvKCLlt7LmlL7lvIPjgIIiKTsKICAgICAgICAgICAgICAgIFNvbWUoRXJyKGJhY2tlbmRfZXJyKAogICAgICAgICAgICAgICAgICAgICJwYWNtYW4g5LqL5Yqh5Zug5Yay56qB5aSx6LSl44CCIiwKICAgICAgICAgICAgICAgICAgICAi55So5oi36YCJ5oup5LqG5pS+5byD77yI6YCJ6aG5IDHvvInjgIIiLAogICAgICAgICAgICAgICAgKSkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCmltcGwgUGFjbWFuIHsKICAgIC8vLyDCpzUuMyDpgInpobnikaHvvJrlsZXnpLrlsIbliKDliJfooagg4oaSIOS6jOasoeehruiupCDihpIgYHBhY21hbiAtUmAg4oaSIOmHjeivleWOn+WRveS7pAogICAgZm4gcmV0cnlfYWZ0ZXJfcmVtb3ZlKAogICAgICAgICZzZWxmLAogICAgICAgIGN0eDogJkN0eCwKICAgICAgICBzdGRlcnI6ICZzdHIsCiAgICAgICAgY21kOiAmW1N0cmluZ10sCiAgICAgICAgbG9nOiAmbXV0IE9wdGlvbjxjcmF0ZTo6bG9nZ2luZzo6TG9nU2Vzc2lvbj4sCiAgICApIC0+IFJlc3VsdDwoKT4gewogICAgICAgIGxldCB2aWN0aW1zID0gZXh0cmFjdF9jb25mbGljdGluZ19wa2dzKHN0ZGVycik7CiAgICAgICAgaWYgdmljdGltcy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgcmV0dXJuIEVycihiYWNrZW5kX2VycigKICAgICAgICAgICAgICAgICLmnKrog73ku44gcGFjbWFuIOi+k+WHuuS4reino+aekOWHuuWGsueqgeWMheWQje+8jOaXoOazleiHquWKqOWNuOi9vemHjeivleOAgiIsCiAgICAgICAgICAgICAgICAi6K+35omL5Yqo5aSE55CG5ZCO6YeN6K+V44CCIiwKICAgICAgICAgICAgKSk7CiAgICAgICAgfQoKICAgICAgICBvdXQ6Ondhcm4oIuWwhuWNuOi9veS7peS4i+WGsueqgeWMhe+8iOWPquWIoOi/meS6m+WMheacrOi6q++8jOWtpOWEv+S+nei1lueVmee7meWwhuadpeeahCBscG0gY2xlYW7vvIk6Iik7CiAgICAgICAgZm9yIHYgaW4gJnZpY3RpbXMgewogICAgICAgICAgICBvdXQ6OnJhdyhmb3JtYXQhKCIgICAgLSB7dn0iKSk7CiAgICAgICAgfQogICAgICAgIGlmICFjcmF0ZTo6Y29uZmlybTo6Y29uZmlybSgKICAgICAgICAgICAgZm9ybWF0ISgi56Gu6K6k5Y246L295LiK6L+wIHt9IOS4quWMheW5tumHjeivleWOn+aTjeS9nO+8nyIsIHZpY3RpbXMubGVuKCkpLAogICAgICAgICAgICBjdHgueWVzLAogICAgICAgICk/IHsKICAgICAgICAgICAgb3V0OjppbmZvKCLlt7Llj5bmtojjgIIiKTsKICAgICAgICAgICAgcmV0dXJuIEVycihiYWNrZW5kX2VycigKICAgICAgICAgICAgICAgICJwYWNtYW4g5LqL5Yqh5Zug5Yay56qB5aSx6LSl44CCIiwKICAgICAgICAgICAgICAgICLnlKjmiLflj5bmtojkuobop6PpmaTlhrLnqoHljIXnmoTmk43kvZzjgIIiLAogICAgICAgICAgICApKTsKICAgICAgICB9CgogICAgICAgIGxldCBtdXQgcm06IFZlYzxTdHJpbmc+ID0gdmVjIVsiLVIiLnRvX3N0cmluZygpXTsKICAgICAgICBybS5leHRlbmQodmljdGltcy5pdGVyKCkuY2xvbmVkKCkpOwogICAgICAgIGxldCBvdXRjb21lID0gcnVuX2ZvcmVncm91bmQoc2VsZi5wcm9ncmFtKCksICZybSwgJnNlbGYuZW52cygpLCBsb2cpPzsKICAgICAgICBpZiBvdXRjb21lLnJjICE9IDAgewogICAgICAgICAgICByZXR1cm4gRXJyKGJhY2tlbmRfZXJyKAogICAgICAgICAgICAgICAgZm9ybWF0ISgi5Y246L295Yay56qB5YyF5aSx6LSl77yI6YCA5Ye656CBIHt977yJ77yM5bey5Lit5q2i6YeN6K+V44CCIiwgb3V0Y29tZS5yYyksCiAgICAgICAgICAgICAgICAi6K+35omL5Yqo5aSE55CG5Yay56qB5ZCO6YeN6K+V44CCIiwKICAgICAgICAgICAgKSk7CiAgICAgICAgfQoKICAgICAgICBvdXQ6OmluZm8oIuWGsueqgeWMheW3suWNuOi9ve+8jOmHjeivleWOn+aTjeS9nC4uLiIpOwogICAgICAgIGxldCBvdXRjb21lID0gcnVuX2ZvcmVncm91bmQoc2VsZi5wcm9ncmFtKCksIGNtZCwgJnNlbGYuZW52cygpLCBsb2cpPzsKICAgICAgICBpZiBvdXRjb21lLnJjID09IDAgewogICAgICAgICAgICBPaygoKSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBFcnIoc2VsZi5jbGFzc2lmeShjdHgsIG91dGNvbWUucmMsICZvdXRjb21lLnN0ZGVycikpCiAgICAgICAgfQogICAgfQoKICAgIC8vLyDCpzUuMyDpgInpobnikaLvvJrmlofku7blhrLnqoEg4oaSIOmjjumZqeitpuWRiiDihpIg5byV5a+8IGAtLW92ZXJ3cml0ZWAKICAgIGZuIHJldHJ5X292ZXJ3cml0ZSgKICAgICAgICAmc2VsZiwKICAgICAgICBjdHg6ICZDdHgsCiAgICAgICAgY21kOiAmW1N0cmluZ10sCiAgICAgICAgbG9nOiAmbXV0IE9wdGlvbjxjcmF0ZTo6bG9nZ2luZzo6TG9nU2Vzc2lvbj4sCiAgICApIC0+IFJlc3VsdDwoKT4gewogICAgICAgIG91dDo6d2Fybigi5paH5Lu25Yay56qB5by65Yi26KaG55uW77yILS1vdmVyd3JpdGUgJyon77yJ5Lya55u05o6l6KaG55uW57O757uf5LiK5bey5a2Y5Zyo55qE5paH5Lu277yMIik7CiAgICAgICAgb3V0Ojp3YXJuKCLlj6/og73lr7zoh7Tns7vnu5/kuI3lj6/mgaLlpI3mjZ/lnY/jgILor7fku4XlnKjnoa7orqTlhrLnqoHmlofku7bnoa7lsZ7ml6DlrrPml7bkvb/nlKjjgIIiKTsKICAgICAgICBvdXQ6OmhpbnQoZm9ybWF0ISgKICAgICAgICAgICAgIuetieS7t+WOn+eUn+WRveS7pDogcGFjbWFuIC0tb3ZlcndyaXRlICcqJyB7fSIsCiAgICAgICAgICAgIGNtZC5qb2luKCIgIikKICAgICAgICApKTsKICAgICAgICBpZiAhY3JhdGU6OmNvbmZpcm06OmNvbmZpcm0oIuehruiupOS7pSAtLW92ZXJ3cml0ZSAnKicg6YeN6K+V77yfIiwgY3R4Lnllcyk/IHsKICAgICAgICAgICAgb3V0OjppbmZvKCLlt7Llj5bmtojjgIIiKTsKICAgICAgICAgICAgcmV0dXJuIEVycihiYWNrZW5kX2VycigKICAgICAgICAgICAgICAgICJwYWNtYW4g5LqL5Yqh5Zug5Yay56qB5aSx6LSl44CCIiwKICAgICAgICAgICAgICAgICLnlKjmiLflj5bmtojkuoYgLS1vdmVyd3JpdGUg6YeN6K+V44CCIiwKICAgICAgICAgICAgKSk7CiAgICAgICAgfQogICAgICAgIGxldCBtdXQgbmV3Y21kOiBWZWM8U3RyaW5nPiA9IHZlYyFbIi0tb3ZlcndyaXRlIi50b19zdHJpbmcoKSwgIioiLnRvX3N0cmluZygpXTsKICAgICAgICBuZXdjbWQuZXh0ZW5kKGNtZC5pdGVyKCkuY2xvbmVkKCkpOwogICAgICAgIGxldCBvdXRjb21lID0gcnVuX2ZvcmVncm91bmQoc2VsZi5wcm9ncmFtKCksICZuZXdjbWQsICZzZWxmLmVudnMoKSwgbG9nKT87CiAgICAgICAgaWYgb3V0Y29tZS5yYyA9PSAwIHsKICAgICAgICAgICAgT2soKCkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgRXJyKHNlbGYuY2xhc3NpZnkoY3R4LCBvdXRjb21lLnJjLCAmb3V0Y29tZS5zdGRlcnIpKQogICAgICAgIH0KICAgIH0KfQoKLy8vIMKnNS4z77ya5o+Q5Y+W5Yay56qB55u45YWz6KGM57uZ5Lq655yL77yI6L+Z5piv5Yay56qB5o+Q5Y+W77yM5LiN5piv56m657uT5p6c5Yik5a6a77yJCmZuIHByaW50X2NvbmZsaWN0X2RldGFpbChjbGVhbmVkOiAmc3RyKSB7CiAgICBsZXQgbXV0IG4gPSAwOwogICAgZm9yIGxpbmUgaW4gY2xlYW5lZC5saW5lcygpIHsKICAgICAgICBsZXQgbG93ZXIgPSBsaW5lLnRvX2xvd2VyY2FzZSgpOwogICAgICAgIGlmICEobG93ZXIuY29udGFpbnMoImNvbmZsaWN0IikKICAgICAgICAgICAgfHwgbG93ZXIuY29udGFpbnMoImJyZWFrcyBkZXBlbmRlbmN5IikKICAgICAgICAgICAgfHwgbG93ZXIuY29udGFpbnMoImRlcGVuZHMgb24iKQogICAgICAgICAgICB8fCBsb3dlci5jb250YWlucygicmVxdWlyZWQgYnkiKQogICAgICAgICAgICB8fCBsb3dlci5jb250YWlucygiZmFpbGVkIHRvIGNvbW1pdCIpKQogICAgICAgIHsKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgfQogICAgICAgIG91dDo6cmF3X2Vycihmb3JtYXQhKCIgICAgfCB7fSIsIGxpbmUudHJpbV9lbmQoKSkpOwogICAgICAgIG4gKz0gMTsKICAgICAgICBpZiBuID49IDggewogICAgICAgICAgICBicmVhazsKICAgICAgICB9CiAgICB9Cn0KCi8vLyDCpzUuM++8muS7jiBwYWNtYW4g6L6T5Ye66YeM6Kej5p6Q5Ye65Yay56qB5YyF5ZCNCmZuIGV4dHJhY3RfY29uZmxpY3RpbmdfcGtncyhjbGVhbmVkOiAmc3RyKSAtPiBWZWM8U3RyaW5nPiB7CiAgICBsZXQgbXV0IG91dDogVmVjPFN0cmluZz4gPSBWZWM6Om5ldygpOwogICAgbGV0IG11dCBwdXNoID0gfHM6IFN0cmluZ3wgewogICAgICAgIGlmICFzLmlzX2VtcHR5KCkgJiYgIW91dC5jb250YWlucygmcykgewogICAgICAgICAgICBvdXQucHVzaChzKTsKICAgICAgICB9CiAgICB9OwogICAgZm9yIGxpbmUgaW4gY2xlYW5lZC5saW5lcygpIHsKICAgICAgICBsZXQgbGluZSA9IGxpbmUudHJpbSgpOwogICAgICAgIC8vIGBmb28gY29uZmxpY3RzIHdpdGggcGFja2FnZSAnYmFyJ2AKICAgICAgICBpZiBsZXQgU29tZShpZHgpID0gbGluZS5maW5kKCJjb25mbGljdHMgd2l0aCBwYWNrYWdlIikgewogICAgICAgICAgICBpZiBsZXQgU29tZShuYW1lKSA9IHF1b3RlZF9hZnRlcihsaW5lLCBpZHgpIHsKICAgICAgICAgICAgICAgIHB1c2gobmFtZSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLy8gYCdmb28nIGFuZCAnYmFyJyBhcmUgaW4gY29uZmxpY3RgCiAgICAgICAgaWYgbGluZS5jb250YWlucygiYXJlIGluIGNvbmZsaWN0IikgewogICAgICAgICAgICBmb3IgbmFtZSBpbiBhbGxfcXVvdGVkKGxpbmUpIHsKICAgICAgICAgICAgICAgIHB1c2gobmFtZSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLy8gYCdmb28nIGJyZWFrcyBkZXBlbmRlbmN5YAogICAgICAgIGlmIGxpbmUuY29udGFpbnMoImJyZWFrcyBkZXBlbmRlbmN5IikgewogICAgICAgICAgICBmb3IgbmFtZSBpbiBhbGxfcXVvdGVkKGxpbmUpIHsKICAgICAgICAgICAgICAgIHB1c2gobmFtZSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBvdXQKfQoKLy8vIOWPliBgbWFya2VyYCDkuYvlkI7nrKzkuIDkuKrlvJXlj7fph4znmoTlhoXlrrkKZm4gcXVvdGVkX2FmdGVyKGxpbmU6ICZzdHIsIGZyb206IHVzaXplKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgcmVzdCA9ICZsaW5lW2Zyb20uLl07CiAgICBsZXQgc3RhcnQgPSByZXN0LmZpbmQoJ1wnJyk/OwogICAgbGV0IHJlc3QyID0gJnJlc3Rbc3RhcnQgKyAxLi5dOwogICAgbGV0IGVuZCA9IHJlc3QyLmZpbmQoJ1wnJyk/OwogICAgU29tZShyZXN0MlsuLmVuZF0udG9fc3RyaW5nKCkpCn0KCi8vLyDlj5bkuIDooYzph4zmiYDmnInljZXlvJXlj7fljIXoo7nnmoTlhoXlrrkKZm4gYWxsX3F1b3RlZChsaW5lOiAmc3RyKSAtPiBWZWM8U3RyaW5nPiB7CiAgICBsZXQgbXV0IHJlcyA9IFZlYzo6bmV3KCk7CiAgICBsZXQgbXV0IGNoYXJzID0gbGluZS5jaGFycygpOwogICAgd2hpbGUgbGV0IFNvbWUoYykgPSBjaGFycy5uZXh0KCkgewogICAgICAgIGlmIGMgPT0gJ1wnJyB7CiAgICAgICAgICAgIGxldCBtdXQgcyA9IFN0cmluZzo6bmV3KCk7CiAgICAgICAgICAgIGZvciBjMiBpbiBjaGFycy5ieV9yZWYoKSB7CiAgICAgICAgICAgICAgICBpZiBjMiA9PSAnXCcnIHsKICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHMucHVzaChjMik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgIXMuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgICAgICByZXMucHVzaChzKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIHJlcwp9CgovLy8g5oqKIHN0ZGVyciDkuIrkuIvmlofmjILliLDplJnor6/kuIrvvIjCpzUuMSDlsYIzIOS6i+WQjuino+aekO+8iQpwdWIoY3JhdGUpIHRyYWl0IFdpdGhDb250ZXh0IHsKICAgIGZuIHdpdGhfY29udGV4dChzZWxmLCBzdGRlcnI6ICZzdHIpIC0+IExwbUVycm9yOwp9CgppbXBsIFdpdGhDb250ZXh0IGZvciBMcG1FcnJvciB7CiAgICBmbiB3aXRoX2NvbnRleHQoc2VsZiwgc3RkZXJyOiAmc3RyKSAtPiBMcG1FcnJvciB7CiAgICAgICAgbGV0IGNsZWFuZWQgPSBzdGRlcnIudHJpbSgpOwogICAgICAgIGlmIGNsZWFuZWQuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHJldHVybiBzZWxmOwogICAgICAgIH0KICAgICAgICBsZXQgc25pcHBldDogVmVjPCZzdHI+ID0gY2xlYW5lZC5saW5lcygpLnRha2UoOCkuY29sbGVjdCgpOwogICAgICAgIGxldCBkZXRhaWwgPSBzbmlwcGV0LmpvaW4oIlxuICAgIHwgIik7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIExwbUVycm9yOjpCYWNrZW5kIHsgbXNnLCBoaW50IH0gPT4gTHBtRXJyb3I6OkJhY2tlbmQgewogICAgICAgICAgICAgICAgbXNnOiBmb3JtYXQhKCJ7bXNnfVxuICAgIHwge2RldGFpbH0iKSwKICAgICAgICAgICAgICAgIGhpbnQsCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIExwbUVycm9yOjpOb3RGb3VuZCB7IG1zZywgaGludCB9ID0+IExwbUVycm9yOjpOb3RGb3VuZCB7CiAgICAgICAgICAgICAgICBtc2c6IGZvcm1hdCEoInttc2d9XG4gICAgfCB7ZGV0YWlsfSIpLAogICAgICAgICAgICAgICAgaGludCwKICAgICAgICAgICAgfSwKICAgICAgICAgICAgb3RoZXIgPT4gb3RoZXIsCiAgICAgICAgfQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBkZXRlY3RzX2NvbmZsaWN0X2tpbmQoKSB7CiAgICAgICAgbGV0IHMgPSAiZXJyb3I6IGZvbyBjb25mbGljdHMgd2l0aCBiYXIgKDEuMC0xKSI7CiAgICAgICAgYXNzZXJ0X2VxIShGYWlsS2luZDo6ZGV0ZWN0KHMpLCBGYWlsS2luZDo6Q29uZmxpY3QpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRldGVjdHNfbm90X2ZvdW5kX2tpbmQoKSB7CiAgICAgICAgbGV0IHMgPSAiZXJyb3I6IHRhcmdldCBub3QgZm91bmQ6IG5vc3VjaHBrZyI7CiAgICAgICAgYXNzZXJ0X2VxIShGYWlsS2luZDo6ZGV0ZWN0KHMpLCBGYWlsS2luZDo6Tm90Rm91bmQpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRldGVjdHNfbG9ja2VkX2tpbmQoKSB7CiAgICAgICAgbGV0IHMgPSAiZXJyb3I6IGZhaWxlZCB0byBpbml0IHRyYW5zYWN0aW9uICh1bmFibGUgdG8gbG9jayBkYXRhYmFzZSkiOwogICAgICAgIGFzc2VydF9lcSEoRmFpbEtpbmQ6OmRldGVjdChzKSwgRmFpbEtpbmQ6OkxvY2tlZCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZXh0cmFjdHNfY29uZmxpY3RpbmdfcGFja2FnZV9uYW1lcygpIHsKICAgICAgICBsZXQgcyA9ICJlcnJvcjogJ2ZvbycgYW5kICdiYXInIGFyZSBpbiBjb25mbGljdFxuZXJyb3I6IGZvbyBjb25mbGljdHMgd2l0aCBwYWNrYWdlICdiYXonIjsKICAgICAgICBsZXQgdiA9IGV4dHJhY3RfY29uZmxpY3RpbmdfcGtncyhzKTsKICAgICAgICBhc3NlcnQhKHYuY29udGFpbnMoJiJmb28iLnRvX3N0cmluZygpKSk7CiAgICAgICAgYXNzZXJ0ISh2LmNvbnRhaW5zKCYiYmFyIi50b19zdHJpbmcoKSkpOwogICAgICAgIGFzc2VydCEodi5jb250YWlucygmImJheiIudG9fc3RyaW5nKCkpKTsKICAgIH0KfQo=
+//! pacman 后端（Arch / CachyOS / EndeavourOS / Manjaro）
+//!
+//! 规格书依据：
+//! - §4.1 install→`pacman -S` / remove→`pacman -R`（**不用 `-Rs`**）/ search→`pacman -Ss` / info→`pacman -Si`
+//! - §4.2 up/rol 互斥（pacman 是滚动模型）：up 教育式拒绝→指路 `lpm rol`；rol → `pacman -Syu`
+//! - §4.3 refresh → `pacman -Sy` + partial upgrade 强警告
+//! - §5.2 pacman 不需要 expect PTY 桥（冲突即炸型，事后解析足够）
+//! - §5.3 冲突分流：事后提取 stderr 冲突信息 → 美化 → 菜单
+//!   ①放弃 ②卸载冲突包重试（二次确认 + 展示将删列表）③文件冲突引导 `--overwrite`（风险警告）
+//! - §6.4 `be_exists` 三分支
+
+use super::{Backend, Exists, RollOpts};
+use crate::ctx::Ctx;
+use crate::detect::BackendKind;
+use crate::error::{backend_err, not_found, LpmError, Result};
+use crate::exec::{clean_log, run_capture, run_foreground};
+use crate::out;
+
+pub struct Pacman;
+
+/// §5.3 pacman 失败分类（pacman 所有错误都返回 1，只能靠 stderr 内容区分）
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum FailKind {
+    NotFound,
+    Locked,
+    Conflict,
+    Error,
+}
+
+impl FailKind {
+    fn detect(stderr: &str) -> FailKind {
+        let s = stderr.to_lowercase();
+        if s.contains("conflicts with")
+            || s.contains("are in conflict")
+            || s.contains("conflicting files")
+            || s.contains("failed to commit transaction")
+            || s.contains("breaks dependency")
+            || s.contains("could not satisfy dependencies")
+        {
+            FailKind::Conflict
+        } else if s.contains("target not found") || s.contains("was not found") {
+            FailKind::NotFound
+        } else if s.contains("unable to lock database") || s.contains("could not lock") {
+            FailKind::Locked
+        } else {
+            FailKind::Error
+        }
+    }
+}
+
+impl Backend for Pacman {
+    fn kind(&self) -> BackendKind {
+        BackendKind::Pacman
+    }
+
+    fn program(&self) -> &'static str {
+        "pacman"
+    }
+
+    fn envs(&self) -> Vec<(String, String)> {
+        Vec::new()
+    }
+
+    /// §4.1 install → `pacman -S X`
+    ///
+    /// `--dry-run` → `pacman -Sp X`：`-p/--print` 只打印 URI 不执行安装，
+    /// 配合 sync 库可以给出**依赖可解性预览**（§2.2 dry-run 契约）。
+    fn install_args(&self, ctx: &Ctx, pkgs: &[String]) -> Vec<String> {
+        let mut args = vec![if ctx.dry_run { "-Sp" } else { "-S" }.to_string()];
+        if ctx.yes {
+            args.push("--noconfirm".to_string());
+        }
+        args.extend(pkgs.iter().cloned());
+        args
+    }
+
+    /// §4.1 remove → `pacman -R X`
+    ///
+    /// 强制不用 `-Rns`：只删指定包本身，孤儿依赖留给将来的 `lpm clean`。
+    fn remove_args(&self, ctx: &Ctx, pkgs: &[String]) -> Vec<String> {
+        let mut args = vec![if ctx.dry_run { "-Rp" } else { "-R" }.to_string()];
+        if ctx.yes {
+            args.push("--noconfirm".to_string());
+        }
+        args.extend(pkgs.iter().cloned());
+        args
+    }
+
+    /// §4.2 up：pacman 是滚动模型，本不该走到这里；保底给全量升级
+    fn update_args(&self, ctx: &Ctx) -> Vec<String> {
+        let mut args = vec!["-Syu".to_string()];
+        if ctx.yes {
+            args.push("--noconfirm".to_string());
+        }
+        args
+    }
+
+    /// §4.2 rol → `pacman -Syu`
+    fn rolling_args(&self, ctx: &Ctx, _opts: &RollOpts) -> Vec<String> {
+        let mut args = vec!["-Syu".to_string()];
+        if ctx.dry_run {
+            args.push("--print".to_string());
+        }
+        if ctx.yes {
+            args.push("--noconfirm".to_string());
+        }
+        args
+    }
+
+    /// §4.3 refresh → `pacman -Sy`
+    fn refresh_args(&self, ctx: &Ctx) -> Vec<String> {
+        let mut args = vec!["-Sy".to_string()];
+        if ctx.yes {
+            args.push("--noconfirm".to_string());
+        }
+        args
+    }
+
+    /// §4.1 info → `pacman -Si X`
+    fn info_args(&self, pkg: &str) -> Vec<String> {
+        vec!["-Si".to_string(), pkg.to_string()]
+    }
+
+    /// §4.1 search → `pacman -Ss X`
+    fn search_args(&self, keyword: &str) -> Vec<String> {
+        vec!["-Ss".to_string(), keyword.to_string()]
+    }
+
+    /// §2.4 透传槽：原样转发
+    fn native_args(&self, args: &[String]) -> Vec<String> {
+        args.to_vec()
+    }
+
+    /// §6.4 三分支
+    ///
+    /// pacman 找不到包与其它错误都返回 1 → 必须看 stderr 内容区分，
+    /// 绝不把查询出错判成「不存在」（附录 A #1）。
+    fn exists(&self, _ctx: &Ctx, pkg: &str) -> Exists {
+        // 同步库不可读 → 查询必然出错，不能判成「不存在」
+        if !std::path::Path::new("/var/lib/pacman/sync").is_dir() {
+            return Exists::Error;
+        }
+        let args = vec!["-Si".to_string(), pkg.to_string()];
+        match run_capture(self.program(), &args, &self.envs()) {
+            Ok(o) if o.rc == 0 => Exists::Yes,
+            Ok(o) => {
+                let cleaned = clean_log(&o.stderr).to_lowercase();
+                if cleaned.contains("was not found") || cleaned.contains("target not found") {
+                    Exists::No
+                } else {
+                    Exists::Error
+                }
+            }
+            Err(_) => Exists::Error,
+        }
+    }
+
+    /// 失败分类
+    fn classify(&self, _ctx: &Ctx, rc: i32, stderr: &str) -> LpmError {
+        let cleaned = clean_log(stderr);
+        match FailKind::detect(&cleaned) {
+            FailKind::NotFound => not_found(
+                "目标包不存在（pacman 找不到该包名）。",
+                "请用 lpm se <关键字> 搜索正确包名（Arch 系包名与其它发行版不同，不做跨发行版映射）。",
+            )
+            .with_context(&cleaned),
+            FailKind::Locked => backend_err(
+                "pacman 数据库被锁（另一个 pacman 实例正在运行）。",
+                "请关闭占用进程后重试。",
+            )
+            .with_context(&cleaned),
+            FailKind::Conflict => backend_err(
+                format!("pacman 事务失败：检测到冲突（退出码 {rc}）。"),
+                "冲突选项见下方菜单；也可直接用 lpm native 重放原始命令。",
+            )
+            .with_context(&cleaned),
+            FailKind::Error => backend_err(
+                format!("pacman 执行失败（退出码 {rc}）。"),
+                "用 lpm native 查看原始输出，或直接运行等价原生命令定位问题。",
+            )
+            .with_context(&cleaned),
+        }
+    }
+
+    /// §5.3 冲突处理菜单
+    fn conflict_menu(
+        &self,
+        ctx: &Ctx,
+        _rc: i32,
+        stderr: &str,
+        cmd: &[String],
+        log: &mut Option<crate::logging::LogSession>,
+    ) -> Option<Result<()>> {
+        let cleaned = clean_log(stderr);
+        if FailKind::detect(&cleaned) != FailKind::Conflict {
+            return None;
+        }
+
+        out::error("pacman 事务失败：检测到冲突（pacman 冲突即炸，没有 solver 菜单）。");
+        print_conflict_detail(&cleaned);
+
+        if !crate::term::stdin_is_tty() {
+            out::hint("非交互环境：不提供冲突处理菜单，请手动处理后重试。");
+            return Some(Err(backend_err(
+                "pacman 事务因冲突失败。",
+                "非交互环境不提供冲突菜单；请手动处理冲突后重试。",
+            )));
+        }
+
+        out::raw("");
+        out::raw("  1) 放弃（推荐）");
+        out::raw("  2) 卸载冲突包后重试（pacman -R）");
+        out::raw("  3) 文件冲突 → 引导 --overwrite（高风险）");
+        let choice = match crate::confirm::read_line("请选择 (1/2/3, 默认 1): ") {
+            Ok(Some(c)) => c,
+            _ => {
+                out::info("已取消。");
+                return Some(Err(backend_err(
+                    "pacman 事务因冲突失败。",
+                    "用户取消了冲突处理菜单。",
+                )));
+            }
+        };
+
+        match choice.trim() {
+            "2" => Some(self.retry_after_remove(ctx, &cleaned, cmd, log)),
+            "3" => Some(self.retry_overwrite(ctx, cmd, log)),
+            _ => {
+                out::info("已放弃。");
+                Some(Err(backend_err(
+                    "pacman 事务因冲突失败。",
+                    "用户选择了放弃（选项 1）。",
+                )))
+            }
+        }
+    }
+}
+
+impl Pacman {
+    /// §5.3 选项②：展示将删列表 → 二次确认 → `pacman -R` → 重试原命令
+    fn retry_after_remove(
+        &self,
+        ctx: &Ctx,
+        stderr: &str,
+        cmd: &[String],
+        log: &mut Option<crate::logging::LogSession>,
+    ) -> Result<()> {
+        let victims = extract_conflicting_pkgs(stderr);
+        if victims.is_empty() {
+            return Err(backend_err(
+                "未能从 pacman 输出中解析出冲突包名，无法自动卸载重试。",
+                "请手动处理后重试。",
+            ));
+        }
+
+        out::warn("将卸载以下冲突包（只删这些包本身，孤儿依赖留给将来的 lpm clean）:");
+        for v in &victims {
+            out::raw(format!("    - {v}"));
+        }
+        if !crate::confirm::confirm(
+            format!("确认卸载上述 {} 个包并重试原操作？", victims.len()),
+            ctx.yes,
+        )? {
+            out::info("已取消。");
+            return Err(backend_err(
+                "pacman 事务因冲突失败。",
+                "用户取消了解除冲突包的操作。",
+            ));
+        }
+
+        let mut rm: Vec<String> = vec!["-R".to_string()];
+        rm.extend(victims.iter().cloned());
+        let outcome = run_foreground(self.program(), &rm, &self.envs(), log)?;
+        if outcome.rc != 0 {
+            return Err(backend_err(
+                format!("卸载冲突包失败（退出码 {}），已中止重试。", outcome.rc),
+                "请手动处理冲突后重试。",
+            ));
+        }
+
+        out::info("冲突包已卸载，重试原操作...");
+        let outcome = run_foreground(self.program(), cmd, &self.envs(), log)?;
+        if outcome.rc == 0 {
+            Ok(())
+        } else {
+            Err(self.classify(ctx, outcome.rc, &outcome.stderr))
+        }
+    }
+
+    /// §5.3 选项③：文件冲突 → 风险警告 → 引导 `--overwrite`
+    fn retry_overwrite(
+        &self,
+        ctx: &Ctx,
+        cmd: &[String],
+        log: &mut Option<crate::logging::LogSession>,
+    ) -> Result<()> {
+        out::warn("文件冲突强制覆盖（--overwrite '*'）会直接覆盖系统上已存在的文件，");
+        out::warn("可能导致系统不可恢复损坏。请仅在确认冲突文件确属无害时使用。");
+        out::hint(format!(
+            "等价原生命令: pacman --overwrite '*' {}",
+            cmd.join(" ")
+        ));
+        if !crate::confirm::confirm("确认以 --overwrite '*' 重试？", ctx.yes)? {
+            out::info("已取消。");
+            return Err(backend_err(
+                "pacman 事务因冲突失败。",
+                "用户取消了 --overwrite 重试。",
+            ));
+        }
+        let mut newcmd: Vec<String> = vec!["--overwrite".to_string(), "*".to_string()];
+        newcmd.extend(cmd.iter().cloned());
+        let outcome = run_foreground(self.program(), &newcmd, &self.envs(), log)?;
+        if outcome.rc == 0 {
+            Ok(())
+        } else {
+            Err(self.classify(ctx, outcome.rc, &outcome.stderr))
+        }
+    }
+}
+
+/// §5.3：提取冲突相关行给人看（这是冲突提取，不是空结果判定）
+fn print_conflict_detail(cleaned: &str) {
+    let mut n = 0;
+    for line in cleaned.lines() {
+        let lower = line.to_lowercase();
+        if !(lower.contains("conflict")
+            || lower.contains("breaks dependency")
+            || lower.contains("depends on")
+            || lower.contains("required by")
+            || lower.contains("failed to commit"))
+        {
+            continue;
+        }
+        out::raw_err(format!("    | {}", line.trim_end()));
+        n += 1;
+        if n >= 8 {
+            break;
+        }
+    }
+}
+
+/// §5.3：从 pacman 输出里解析出冲突包名
+fn extract_conflicting_pkgs(cleaned: &str) -> Vec<String> {
+    let mut out: Vec<String> = Vec::new();
+    let mut push = |s: String| {
+        if !s.is_empty() && !out.contains(&s) {
+            out.push(s);
+        }
+    };
+    for line in cleaned.lines() {
+        let line = line.trim();
+        // `foo conflicts with package 'bar'`
+        if let Some(idx) = line.find("conflicts with package") {
+            if let Some(name) = quoted_after(line, idx) {
+                push(name);
+            }
+        }
+        // `'foo' and 'bar' are in conflict`
+        if line.contains("are in conflict") {
+            for name in all_quoted(line) {
+                push(name);
+            }
+        }
+        // `'foo' breaks dependency`
+        if line.contains("breaks dependency") {
+            for name in all_quoted(line) {
+                push(name);
+            }
+        }
+    }
+    out
+}
+
+/// 取 `marker` 之后第一个引号里的内容
+fn quoted_after(line: &str, from: usize) -> Option<String> {
+    let rest = &line[from..];
+    let start = rest.find('\'')?;
+    let rest2 = &rest[start + 1..];
+    let end = rest2.find('\'')?;
+    Some(rest2[..end].to_string())
+}
+
+/// 取一行里所有单引号包裹的内容
+fn all_quoted(line: &str) -> Vec<String> {
+    let mut res = Vec::new();
+    let mut chars = line.chars();
+    while let Some(c) = chars.next() {
+        if c == '\'' {
+            let mut s = String::new();
+            for c2 in chars.by_ref() {
+                if c2 == '\'' {
+                    break;
+                }
+                s.push(c2);
+            }
+            if !s.is_empty() {
+                res.push(s);
+            }
+        }
+    }
+    res
+}
+
+/// 把 stderr 上下文挂到错误上（§5.1 层3 事后解析）
+pub(crate) trait WithContext {
+    fn with_context(self, stderr: &str) -> LpmError;
+}
+
+impl WithContext for LpmError {
+    fn with_context(self, stderr: &str) -> LpmError {
+        let cleaned = stderr.trim();
+        if cleaned.is_empty() {
+            return self;
+        }
+        let snippet: Vec<&str> = cleaned.lines().take(8).collect();
+        let detail = snippet.join("\n    | ");
+        match self {
+            LpmError::Backend { msg, hint } => LpmError::Backend {
+                msg: format!("{msg}\n    | {detail}"),
+                hint,
+            },
+            LpmError::NotFound { msg, hint } => LpmError::NotFound {
+                msg: format!("{msg}\n    | {detail}"),
+                hint,
+            },
+            other => other,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn detects_conflict_kind() {
+        let s = "error: foo conflicts with bar (1.0-1)";
+        assert_eq!(FailKind::detect(s), FailKind::Conflict);
+    }
+
+    #[test]
+    fn detects_not_found_kind() {
+        let s = "error: target not found: nosuchpkg";
+        assert_eq!(FailKind::detect(s), FailKind::NotFound);
+    }
+
+    #[test]
+    fn detects_locked_kind() {
+        let s = "error: failed to init transaction (unable to lock database)";
+        assert_eq!(FailKind::detect(s), FailKind::Locked);
+    }
+
+    #[test]
+    fn extracts_conflicting_package_names() {
+        let s = "error: 'foo' and 'bar' are in conflict\nerror: foo conflicts with package 'baz'";
+        let v = extract_conflicting_pkgs(s);
+        assert!(v.contains(&"foo".to_string()));
+        assert!(v.contains(&"bar".to_string()));
+        assert!(v.contains(&"baz".to_string()));
+    }
+}

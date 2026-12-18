@@ -1,1 +1,91 @@
-Ly8hIOehruiupOS6pOS6ku+8iMKnOCBzaGVsbCDop4TojIMgOSDnmoQgUnVzdCDokL3ngrnvvIkKLy8hCi8vISAtIOWFvOWuuSBgeWAgLyBgWWAgLyBgeWVzYCAvIGBZRVNgCi8vISAtIEVPRiDop4bkuLoqKuWPlua2iCoq77yM57ud5LiN5b2T5ZCM5oSPCi8vISAtIOmdniBUVFkg5LiU5rKh5pyJIGAtLXllc2Ag4oaSIOehrOmUmeivr++8iOe7neS4jemdmem7mOaUvuihjO+8iQovLyEgLSBgLS15ZXNgIOWPqui3s+i/hyBscG0g6Ieq6Lqr55qE56Gu6K6k77yM57ud5LiN5pig5bCE5ZCO56uvIGAteWDvvIjCpzIuMiDnuqLnur/vvIkKCnVzZSBjcmF0ZTo6ZXJyb3I6OntMcG1FcnJvciwgUmVzdWx0fTsKdXNlIGNyYXRlOjpvdXQ7CnVzZSBzdGQ6OmlvOjpCdWZSZWFkOwoKLy8vIOivoumXruehruiupAovLy8KLy8vIOi/lOWbniBgT2sodHJ1ZSlgID0g56Gu6K6k77yMYE9rKGZhbHNlKWAgPSDnlKjmiLflj5bmtojjgIIKcHViIGZuIGNvbmZpcm0ocHJvbXB0OiBpbXBsIEFzUmVmPHN0cj4sIHNraXA6IGJvb2wpIC0+IFJlc3VsdDxib29sPiB7CiAgICBsZXQgcHJvbXB0ID0gcHJvbXB0LmFzX3JlZigpOwogICAgaWYgc2tpcCB7CiAgICAgICAgb3V0OjpoaW50KGZvcm1hdCEoIuW3sueUqCAtLXllcyDot7Pov4cgbHBtIOiHqui6q+ehruiupDoge3Byb21wdH0iKSk7CiAgICAgICAgcmV0dXJuIE9rKHRydWUpOwogICAgfQogICAgaWYgIWNyYXRlOjp0ZXJtOjpzdGRpbl9pc190dHkoKSB7CiAgICAgICAgcmV0dXJuIEVycihMcG1FcnJvcjo6VXNhZ2UgewogICAgICAgICAgICBtc2c6ICLpnIDopoHkuqTkupLnoa7orqTvvIzkvYbmoIflh4bovpPlhaXkuI3mmK/nu4jnq6/jgIIiLnRvX3N0cmluZygpLAogICAgICAgICAgICBoaW50OgogICAgICAgICAgICAgICAgIuivt+WcqOS6pOS6kue7iOerr+mHjei3ke+8jOaIluaYvuW8j+WKoCAtLXllc++8iOWPqui3s+i/hyBscG0g56Gu6K6k77yM5LiN5Lya5pu/5ZCO56uv5bqU562UIHNvbHZlci9HUEfvvInjgIIiCiAgICAgICAgICAgICAgICAgICAgLnRvX3N0cmluZygpLAogICAgICAgIH0pOwogICAgfQogICAgcHJpbnQhKCJ7cHJvbXB0fSBbeS9OXTogIik7CiAgICB1c2Ugc3RkOjppbzo6V3JpdGU7CiAgICBsZXQgXyA9IHN0ZDo6aW86OnN0ZG91dCgpLmZsdXNoKCk7CgogICAgbGV0IG11dCBsaW5lID0gU3RyaW5nOjpuZXcoKTsKICAgIGxldCByZWFkID0gc3RkOjppbzo6c3RkaW4oKS5sb2NrKCkucmVhZF9saW5lKCZtdXQgbGluZSk7CiAgICBtYXRjaCByZWFkIHsKICAgICAgICBPaygwKSA9PiB7CiAgICAgICAgICAgIC8vIEVPRu+8muinhuS4uuWPlua2iO+8jOe7neS4jeW9k+WQjOaEjwogICAgICAgICAgICBwcmludGxuISgpOwogICAgICAgICAgICBvdXQ6OmVycm9yKCLor7vlj5bnoa7orqTovpPlhaXlpLHotKXvvIhFT0bvvInvvIzmjInlj5bmtojlpITnkIbjgIIiKTsKICAgICAgICAgICAgT2soZmFsc2UpCiAgICAgICAgfQogICAgICAgIE9rKF8pID0+IHsKICAgICAgICAgICAgbGV0IGFucyA9IGxpbmUudHJpbSgpOwogICAgICAgICAgICBPayhtYXRjaGVzIShhbnMsICJ5IiB8ICJZIiB8ICJ5ZXMiIHwgIllFUyIgfCAiWWVzIikpCiAgICAgICAgfQogICAgICAgIEVycihlKSBpZiBlLmtpbmQoKSA9PSBzdGQ6OmlvOjpFcnJvcktpbmQ6OkludGVycnVwdGVkID0+IE9rKGZhbHNlKSwKICAgICAgICBFcnIoZSkgPT4gRXJyKExwbUVycm9yOjpJbyB7CiAgICAgICAgICAgIG1zZzogZm9ybWF0ISgi6K+75Y+W56Gu6K6k6L6T5YWl5aSx6LSlOiB7ZX0iKSwKICAgICAgICB9KSwKICAgIH0KfQoKLy8vIOivu+WPluS4gOihjOaZrumAmui+k+WFpe+8iOWQjuerr+mAieaLqeiPnOWNleetieS6pOS6kueUqO+8iQpwdWIgZm4gcmVhZF9saW5lKHByb21wdDogJnN0cikgLT4gUmVzdWx0PE9wdGlvbjxTdHJpbmc+PiB7CiAgICBwcmludCEoIntwcm9tcHR9Iik7CiAgICB1c2Ugc3RkOjppbzo6V3JpdGU7CiAgICBsZXQgXyA9IHN0ZDo6aW86OnN0ZG91dCgpLmZsdXNoKCk7CiAgICBsZXQgbXV0IGxpbmUgPSBTdHJpbmc6Om5ldygpOwogICAgbWF0Y2ggc3RkOjppbzo6c3RkaW4oKS5sb2NrKCkucmVhZF9saW5lKCZtdXQgbGluZSkgewogICAgICAgIE9rKDApID0+IE9rKE5vbmUpLAogICAgICAgIE9rKF8pID0+IE9rKFNvbWUobGluZS50cmltKCkudG9fc3RyaW5nKCkpKSwKICAgICAgICBFcnIoZSkgaWYgZS5raW5kKCkgPT0gc3RkOjppbzo6RXJyb3JLaW5kOjpJbnRlcnJ1cHRlZCA9PiBPayhOb25lKSwKICAgICAgICBFcnIoZSkgPT4gRXJyKExwbUVycm9yOjpJbyB7CiAgICAgICAgICAgIG1zZzogZm9ybWF0ISgi6K+75Y+W6L6T5YWl5aSx6LSlOiB7ZX0iKSwKICAgICAgICB9KSwKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICAvLy8g56Gu6K6k6K+N55qE5Yik5a6a6YC76L6R5Y2V54us5oq95Ye65p2l5L6/5LqO5rWL6K+VCiAgICBwdWIgZm4gaXNfeWVzKGFuczogJnN0cikgLT4gYm9vbCB7CiAgICAgICAgbWF0Y2hlcyEoYW5zLnRyaW0oKSwgInkiIHwgIlkiIHwgInllcyIgfCAiWUVTIiB8ICJZZXMiKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFjY2VwdHNfdmFyaWFudHMoKSB7CiAgICAgICAgYXNzZXJ0IShpc195ZXMoInkiKSk7CiAgICAgICAgYXNzZXJ0IShpc195ZXMoIlkiKSk7CiAgICAgICAgYXNzZXJ0IShpc195ZXMoInllcyIpKTsKICAgICAgICBhc3NlcnQhKGlzX3llcygiWUVTIikpOwogICAgICAgIGFzc2VydCEoaXNfeWVzKCIgWWVzICIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWplY3RzX2V2ZXJ5dGhpbmdfZWxzZSgpIHsKICAgICAgICBmb3IgcyBpbiBbIiIsICJuIiwgIk4iLCAibm8iLCAieWUiLCAieWVzIHBsZWFzZSIsICIxIl0gewogICAgICAgICAgICBhc3NlcnQhKCFpc195ZXMocyksICJ7c30g5LiN5bqU6KKr5b2T5oiQ5ZCM5oSPIik7CiAgICAgICAgfQogICAgfQp9Cg==
+//! 确认交互（§8 shell 规范 9 的 Rust 落点）
+//!
+//! - 兼容 `y` / `Y` / `yes` / `YES`
+//! - EOF 视为**取消**，绝不当同意
+//! - 非 TTY 且没有 `--yes` → 硬错误（绝不静默放行）
+//! - `--yes` 只跳过 lpm 自身的确认，绝不映射后端 `-y`（§2.2 红线）
+
+use crate::error::{LpmError, Result};
+use crate::out;
+use std::io::BufRead;
+
+/// 询问确认
+///
+/// 返回 `Ok(true)` = 确认，`Ok(false)` = 用户取消。
+pub fn confirm(prompt: impl AsRef<str>, skip: bool) -> Result<bool> {
+    let prompt = prompt.as_ref();
+    if skip {
+        out::hint(format!("已用 --yes 跳过 lpm 自身确认: {prompt}"));
+        return Ok(true);
+    }
+    if !crate::term::stdin_is_tty() {
+        return Err(LpmError::Usage {
+            msg: "需要交互确认，但标准输入不是终端。".to_string(),
+            hint:
+                "请在交互终端重跑，或显式加 --yes（只跳过 lpm 确认，不会替后端应答 solver/GPG）。"
+                    .to_string(),
+        });
+    }
+    print!("{prompt} [y/N]: ");
+    use std::io::Write;
+    let _ = std::io::stdout().flush();
+
+    let mut line = String::new();
+    let read = std::io::stdin().lock().read_line(&mut line);
+    match read {
+        Ok(0) => {
+            // EOF：视为取消，绝不当同意
+            println!();
+            out::error("读取确认输入失败（EOF），按取消处理。");
+            Ok(false)
+        }
+        Ok(_) => {
+            let ans = line.trim();
+            Ok(matches!(ans, "y" | "Y" | "yes" | "YES" | "Yes"))
+        }
+        Err(e) if e.kind() == std::io::ErrorKind::Interrupted => Ok(false),
+        Err(e) => Err(LpmError::Io {
+            msg: format!("读取确认输入失败: {e}"),
+        }),
+    }
+}
+
+/// 读取一行普通输入（后端选择菜单等交互用）
+pub fn read_line(prompt: &str) -> Result<Option<String>> {
+    print!("{prompt}");
+    use std::io::Write;
+    let _ = std::io::stdout().flush();
+    let mut line = String::new();
+    match std::io::stdin().lock().read_line(&mut line) {
+        Ok(0) => Ok(None),
+        Ok(_) => Ok(Some(line.trim().to_string())),
+        Err(e) if e.kind() == std::io::ErrorKind::Interrupted => Ok(None),
+        Err(e) => Err(LpmError::Io {
+            msg: format!("读取输入失败: {e}"),
+        }),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    /// 确认词的判定逻辑单独抽出来便于测试
+    pub fn is_yes(ans: &str) -> bool {
+        matches!(ans.trim(), "y" | "Y" | "yes" | "YES" | "Yes")
+    }
+
+    #[test]
+    fn accepts_variants() {
+        assert!(is_yes("y"));
+        assert!(is_yes("Y"));
+        assert!(is_yes("yes"));
+        assert!(is_yes("YES"));
+        assert!(is_yes(" Yes "));
+    }
+
+    #[test]
+    fn rejects_everything_else() {
+        for s in ["", "n", "N", "no", "ye", "yes please", "1"] {
+            assert!(!is_yes(s), "{s} 不应被当成同意");
+        }
+    }
+}

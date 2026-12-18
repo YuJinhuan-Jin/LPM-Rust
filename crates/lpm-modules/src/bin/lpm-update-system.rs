@@ -1,1 +1,22 @@
-Ly8hIGBscG0tdXBkYXRlLXN5c3RlbWAg5qih5Z2X77yawqcyLjEgdXBkYXRlLXN5c3RlbSAvIHVw77yI5Zu65a6a5Y+R6KGM54mI5ZCM54mI5pys5pu05paw77yJCgp1c2UgbHBtX2NvcmU6Om9wczsKdXNlIGxwbV9tb2R1bGVzOjp7YXBwbHlfZmxhZ3MsIHBhcnNlX2FyZ3MsIHJ1bl9tb2R1bGV9OwoKZm4gbWFpbigpIHsKICAgIHJ1bl9tb2R1bGUofGN0eHwgewogICAgICAgIGxldCBhcmd2OiBWZWM8U3RyaW5nPiA9IHN0ZDo6ZW52OjphcmdzKCkuc2tpcCgxKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IGFyZ3MgPSBwYXJzZV9hcmdzKCZhcmd2KT87CiAgICAgICAgaWYgYXJncy5mbGFncy5oZWxwIHsKICAgICAgICAgICAgbHBtX2NvcmU6Om91dDo6cmF3KCLnlKjms5U6IGxwbSB1cGRhdGUtc3lzdGVtIik7CiAgICAgICAgICAgIGxwbV9jb3JlOjpvdXQ6OnJhdygKICAgICAgICAgICAgICAgICIgICAg5Zu65a6a5Y+R6KGM54mI55qE5ZCM54mI5pys5pu05paw44CC5rua5Yqo5Y+R6KGM54mI5Lya6KKr5pWZ6IKy5byP5ouS57ud5bm25oyH6LevIGxwbSByb2zjgIIiLAogICAgICAgICAgICApOwogICAgICAgICAgICBscG1fY29yZTo6b3V0OjpyYXcoIiAgICDnrYnku7fljp/nlJ/lkb3ku6Q6IHp5cHBlciB1cCAgIC8gICBwYWNtYW4gLVN5dSIpOwogICAgICAgICAgICByZXR1cm4gT2soKCkpOwogICAgICAgIH0KICAgICAgICBsZXQgbXV0IGN0eCA9IGN0eC5jbG9uZSgpOwogICAgICAgIGFwcGx5X2ZsYWdzKCZtdXQgY3R4LCAmYXJncy5mbGFncyk7CiAgICAgICAgb3BzOjp1cGRhdGVfc3lzdGVtKCZjdHgpCiAgICB9KTsKfQo=
+//! `lpm-update-system` 模块：§2.1 update-system / up（固定发行版同版本更新）
+
+use lpm_core::ops;
+use lpm_modules::{apply_flags, parse_args, run_module};
+
+fn main() {
+    run_module(|ctx| {
+        let argv: Vec<String> = std::env::args().skip(1).collect();
+        let args = parse_args(&argv)?;
+        if args.flags.help {
+            lpm_core::out::raw("用法: lpm update-system");
+            lpm_core::out::raw(
+                "    固定发行版的同版本更新。滚动发行版会被教育式拒绝并指路 lpm rol。",
+            );
+            lpm_core::out::raw("    等价原生命令: zypper up   /   pacman -Syu");
+            return Ok(());
+        }
+        let mut ctx = ctx.clone();
+        apply_flags(&mut ctx, &args.flags);
+        ops::update_system(&ctx)
+    });
+}

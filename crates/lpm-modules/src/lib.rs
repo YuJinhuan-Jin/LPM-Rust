@@ -1,1 +1,127 @@
-Ly8hIGxwbS1ycyDlip/og73mqKHlnZflhazlhbHlupMKLy8hCi8vISDCpzcuMiDnm67lvZXluIPlsYDvvJrmr4/kuKrmoLjlv4Pliqjor43mmK/kuIDkuKrni6znq4sgRUxG77yM55Sx5Li756iL5bqP55SoIFVuaXggYGV4ZWNgIOS6pOaOpQovLyEg77yI5Y+C5pWwIC8gc3RkaW8gLyDpgIDlh7rnoIHvvInjgILmqKHlnZfkuYvpl7TkuI3lhbHkuqvov5vnqIvnirbmgIHvvIzlj6rpgJrov4fnjq/looPlj5jph4/kvKDpgJLkuIrkuIvmlofjgIIKCnVzZSBscG1fY29yZTo6Y3R4OjpDdHg7CnVzZSBscG1fY29yZTo6ZXJyb3I6Ont1c2FnZSwgUmVzdWx0fTsKdXNlIGxwbV9jb3JlOjpvdXQ7CgovLy8g5qih5Z2X57qn5peX5qCHCiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgRGVmYXVsdCldCnB1YiBzdHJ1Y3QgTW9kdWxlRmxhZ3MgewogICAgcHViIGRyeV9ydW46IGJvb2wsCiAgICBwdWIgeWVzOiBib29sLAogICAgcHViIHZlcmJvc2U6IGJvb2wsCiAgICBwdWIgaGVscDogYm9vbCwKfQoKLy8vIOaooeWdl+WPguaVsOino+aekOe7k+aenAojW2Rlcml2ZShEZWJ1ZywgQ2xvbmUsIERlZmF1bHQpXQpwdWIgc3RydWN0IE1vZHVsZUFyZ3MgewogICAgLy8vIOS9jee9ruWPguaVsO+8iOWMheWQjSAvIOWFs+mUruWtl++8iQogICAgcHViIHBvc2l0aW9uYWw6IFZlYzxTdHJpbmc+LAogICAgLy8vIOaXl+aghwogICAgcHViIGZsYWdzOiBNb2R1bGVGbGFncywKfQoKLy8vIOino+aekOaooeWdl+WPguaVsAovLy8KLy8vIOWFgeiuuOWRveS7pOe6p+mHjeWkjeWFqOWxgOaXl+agh++8iGBscG0gaW5zdGFsbCBmb28gLS1kcnktcnVuYCDov5nnsbvluLjop4Hlhpnms5XvvInvvIwKLy8vIOS9hioq5LiN6K6k6K+GKirnmoTml5fmoIfkuIDlvovmiqXplJkg4oCU4oCUIOe7neS4jemdmem7mOW/veeVpeOAggpwdWIgZm4gcGFyc2VfYXJncyhhcmd2OiAmW1N0cmluZ10pIC0+IFJlc3VsdDxNb2R1bGVBcmdzPiB7CiAgICBsZXQgbXV0IG91dF9hcmdzID0gTW9kdWxlQXJnczo6ZGVmYXVsdCgpOwogICAgbGV0IG11dCBvbmx5X3Bvc2l0aW9uYWwgPSBmYWxzZTsKICAgIGZvciBhIGluIGFyZ3YgewogICAgICAgIGlmIG9ubHlfcG9zaXRpb25hbCB7CiAgICAgICAgICAgIG91dF9hcmdzLnBvc2l0aW9uYWwucHVzaChhLmNsb25lKCkpOwogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgbWF0Y2ggYS5hc19zdHIoKSB7CiAgICAgICAgICAgICItLSIgPT4gb25seV9wb3NpdGlvbmFsID0gdHJ1ZSwKICAgICAgICAgICAgIi0tZHJ5LXJ1biIgPT4gb3V0X2FyZ3MuZmxhZ3MuZHJ5X3J1biA9IHRydWUsCiAgICAgICAgICAgICItLXllcyIgPT4gb3V0X2FyZ3MuZmxhZ3MueWVzID0gdHJ1ZSwKICAgICAgICAgICAgIi0tdmVyYm9zZSIgPT4gb3V0X2FyZ3MuZmxhZ3MudmVyYm9zZSA9IHRydWUsCiAgICAgICAgICAgICItaCIgfCAiLS1oZWxwIiA9PiBvdXRfYXJncy5mbGFncy5oZWxwID0gdHJ1ZSwKICAgICAgICAgICAgIi0tY29sb3IiIHwgIi0tbm8tY29sb3IiID0+IHt9CiAgICAgICAgICAgIF8gaWYgYS5zdGFydHNfd2l0aCgnLScpICYmIGEubGVuKCkgPiAxID0+IHsKICAgICAgICAgICAgICAgIHJldHVybiBFcnIodXNhZ2UoCiAgICAgICAgICAgICAgICAgICAgZm9ybWF0ISgi5pyq55+l5peX5qCHOiB7YX0iKSwKICAgICAgICAgICAgICAgICAgICAi6K+l5ZG95Luk5LiN6K6k6K+G6L+Z5Liq5peX5qCH77ybbHBtIC0taGVscCDmn6XnnIvlhajlsYDml5fmoIfjgIIiLAogICAgICAgICAgICAgICAgKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiBvdXRfYXJncy5wb3NpdGlvbmFsLnB1c2goYS5jbG9uZSgpKSwKICAgICAgICB9CiAgICB9CiAgICBPayhvdXRfYXJncykKfQoKLy8vIOino+aekCBgcm9sbGluZ2Ag5qih5Z2X55qE5peX5qCHCnB1YiBmbiBwYXJzZV9yb2xsaW5nX2FyZ3MoYXJndjogJltTdHJpbmddKSAtPiBSZXN1bHQ8KE1vZHVsZUFyZ3MsIGxwbV9jb3JlOjpiYWNrZW5kOjpSb2xsT3B0cyk+IHsKICAgIGxldCBtdXQgb3B0cyA9IGxwbV9jb3JlOjpiYWNrZW5kOjpSb2xsT3B0czo6ZGVmYXVsdCgpOwogICAgbGV0IG11dCByZXN0ID0gTW9kdWxlQXJnczo6ZGVmYXVsdCgpOwogICAgbGV0IG11dCBvbmx5X3Bvc2l0aW9uYWwgPSBmYWxzZTsKICAgIGZvciBhIGluIGFyZ3YgewogICAgICAgIGlmIG9ubHlfcG9zaXRpb25hbCB7CiAgICAgICAgICAgIHJlc3QucG9zaXRpb25hbC5wdXNoKGEuY2xvbmUoKSk7CiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIH0KICAgICAgICBtYXRjaCBhLmFzX3N0cigpIHsKICAgICAgICAgICAgIi0tIiA9PiBvbmx5X3Bvc2l0aW9uYWwgPSB0cnVlLAogICAgICAgICAgICAiLXUiIHwgIi0tdXBkYXRlIiA9PiBvcHRzLnVwZGF0ZSA9IHRydWUsCiAgICAgICAgICAgICItLXVzZXIiID0+IG9wdHMudXNlciA9IHRydWUsCiAgICAgICAgICAgICItLXJlYnVpbGQiID0+IG9wdHMucmVidWlsZCA9IHRydWUsCiAgICAgICAgICAgICItLWRyeS1ydW4iID0+IHJlc3QuZmxhZ3MuZHJ5X3J1biA9IHRydWUsCiAgICAgICAgICAgICItLXllcyIgPT4gcmVzdC5mbGFncy55ZXMgPSB0cnVlLAogICAgICAgICAgICAiLS12ZXJib3NlIiA9PiByZXN0LmZsYWdzLnZlcmJvc2UgPSB0cnVlLAogICAgICAgICAgICAiLWgiIHwgIi0taGVscCIgPT4gcmVzdC5mbGFncy5oZWxwID0gdHJ1ZSwKICAgICAgICAgICAgIi0tY29sb3IiIHwgIi0tbm8tY29sb3IiID0+IHt9CiAgICAgICAgICAgIF8gaWYgYS5zdGFydHNfd2l0aCgnLScpICYmIGEubGVuKCkgPiAxID0+IHsKICAgICAgICAgICAgICAgIHJldHVybiBFcnIodXNhZ2UoCiAgICAgICAgICAgICAgICAgICAgZm9ybWF0ISgi5pyq55+l5peX5qCHOiB7YX0iKSwKICAgICAgICAgICAgICAgICAgICAicm9sbGluZyDlj6rorqTor4YgLXUvLS11cGRhdGXjgIEtLXVzZXLjgIEtLXJlYnVpbGTjgIIiLAogICAgICAgICAgICAgICAgKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiByZXN0LnBvc2l0aW9uYWwucHVzaChhLmNsb25lKCkpLAogICAgICAgIH0KICAgIH0KICAgIE9rKChyZXN0LCBvcHRzKSkKfQoKLy8vIOaooeWdl+WFpeWPo++8muijhemFjeS4iuS4i+aWhyDihpIg5omn6KGMIOKGkiDmmKDlsITpgIDlh7rnoIEKcHViIGZuIHJ1bl9tb2R1bGU8Rj4oZjogRikgLT4gIQp3aGVyZQogICAgRjogRm5PbmNlKCZDdHgpIC0+IFJlc3VsdDwoKT4sCnsKICAgIC8vIOS/oeWPt+WFnOW6le+8muiiqyBTSUdJTlQvU0lHVEVSTSDmiZPmlq3ml7blhYjmgaLlpI3nu4jnq6/vvIzlho3ku6UgMTMwIC8gMTQzIOmAgOWHugogICAgLy8g77yI5bGCIDEg6LWwIFBUWSDmoaXmnJ/pl7Tnu4jnq6/mmK/lvLEgcmF3IOaooeW8j++8jOW/hemhu+i/mOWOn++8iQogICAgbHBtX2NvcmU6OnRlcm06Omluc3RhbGxfc2lnbmFsX2d1YXJkKCk7CiAgICBsZXQgY3R4ID0gbWF0Y2ggQ3R4Ojpmcm9tX2VudigpIHsKICAgICAgICBPayhjKSA9PiBjLAogICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgIG91dDo6cmVwb3J0X2Vycm9yKCZlKTsKICAgICAgICAgICAgc3RkOjpwcm9jZXNzOjpleGl0KGUuZXhpdF9jb2RlKCkpOwogICAgICAgIH0KICAgIH07CiAgICBtYXRjaCBmKCZjdHgpIHsKICAgICAgICBPaygoKSkgPT4gc3RkOjpwcm9jZXNzOjpleGl0KDApLAogICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgIG91dDo6cmVwb3J0X2Vycm9yKCZlKTsKICAgICAgICAgICAgc3RkOjpwcm9jZXNzOjpleGl0KGUuZXhpdF9jb2RlKCkpOwogICAgICAgIH0KICAgIH0KfQoKLy8vIOaKiuaooeWdl+e6p+aXl+agh+WQiOW5tui/m+S4iuS4i+aWhwpwdWIgZm4gYXBwbHlfZmxhZ3MoY3R4OiAmbXV0IEN0eCwgZmxhZ3M6ICZNb2R1bGVGbGFncykgewogICAgaWYgZmxhZ3MuZHJ5X3J1biB7CiAgICAgICAgY3R4LmRyeV9ydW4gPSB0cnVlOwogICAgfQogICAgaWYgZmxhZ3MueWVzIHsKICAgICAgICBjdHgueWVzID0gdHJ1ZTsKICAgIH0KICAgIGlmIGZsYWdzLnZlcmJvc2UgewogICAgICAgIGN0eC52ZXJib3NlID0gdHJ1ZTsKICAgICAgICBvdXQ6OnNldF92ZXJib3NlKHRydWUpOwogICAgfQp9Cg==
+//! lpm-rs 功能模块公共库
+//!
+//! §7.2 目录布局：每个核心动词是一个独立 ELF，由主程序用 Unix `exec` 交接
+//! （参数 / stdio / 退出码）。模块之间不共享进程状态，只通过环境变量传递上下文。
+
+use lpm_core::ctx::Ctx;
+use lpm_core::error::{usage, Result};
+use lpm_core::out;
+
+/// 模块级旗标
+#[derive(Debug, Clone, Default)]
+pub struct ModuleFlags {
+    pub dry_run: bool,
+    pub yes: bool,
+    pub verbose: bool,
+    pub help: bool,
+}
+
+/// 模块参数解析结果
+#[derive(Debug, Clone, Default)]
+pub struct ModuleArgs {
+    /// 位置参数（包名 / 关键字）
+    pub positional: Vec<String>,
+    /// 旗标
+    pub flags: ModuleFlags,
+}
+
+/// 解析模块参数
+///
+/// 允许命令级重复全局旗标（`lpm install foo --dry-run` 这类常见写法），
+/// 但**不认识**的旗标一律报错 —— 绝不静默忽略。
+pub fn parse_args(argv: &[String]) -> Result<ModuleArgs> {
+    let mut out_args = ModuleArgs::default();
+    let mut only_positional = false;
+    for a in argv {
+        if only_positional {
+            out_args.positional.push(a.clone());
+            continue;
+        }
+        match a.as_str() {
+            "--" => only_positional = true,
+            "--dry-run" => out_args.flags.dry_run = true,
+            "--yes" => out_args.flags.yes = true,
+            "--verbose" => out_args.flags.verbose = true,
+            "-h" | "--help" => out_args.flags.help = true,
+            "--color" | "--no-color" => {}
+            _ if a.starts_with('-') && a.len() > 1 => {
+                return Err(usage(
+                    format!("未知旗标: {a}"),
+                    "该命令不认识这个旗标；lpm --help 查看全局旗标。",
+                ));
+            }
+            _ => out_args.positional.push(a.clone()),
+        }
+    }
+    Ok(out_args)
+}
+
+/// 解析 `rolling` 模块的旗标
+pub fn parse_rolling_args(argv: &[String]) -> Result<(ModuleArgs, lpm_core::backend::RollOpts)> {
+    let mut opts = lpm_core::backend::RollOpts::default();
+    let mut rest = ModuleArgs::default();
+    let mut only_positional = false;
+    for a in argv {
+        if only_positional {
+            rest.positional.push(a.clone());
+            continue;
+        }
+        match a.as_str() {
+            "--" => only_positional = true,
+            "-u" | "--update" => opts.update = true,
+            "--user" => opts.user = true,
+            "--rebuild" => opts.rebuild = true,
+            "--dry-run" => rest.flags.dry_run = true,
+            "--yes" => rest.flags.yes = true,
+            "--verbose" => rest.flags.verbose = true,
+            "-h" | "--help" => rest.flags.help = true,
+            "--color" | "--no-color" => {}
+            _ if a.starts_with('-') && a.len() > 1 => {
+                return Err(usage(
+                    format!("未知旗标: {a}"),
+                    "rolling 只认识 -u/--update、--user、--rebuild。",
+                ));
+            }
+            _ => rest.positional.push(a.clone()),
+        }
+    }
+    Ok((rest, opts))
+}
+
+/// 模块入口：装配上下文 → 执行 → 映射退出码
+pub fn run_module<F>(f: F) -> !
+where
+    F: FnOnce(&Ctx) -> Result<()>,
+{
+    // 信号兜底：被 SIGINT/SIGTERM 打断时先恢复终端，再以 130 / 143 退出
+    // （层 1 走 PTY 桥期间终端是弱 raw 模式，必须还原）
+    lpm_core::term::install_signal_guard();
+    let ctx = match Ctx::from_env() {
+        Ok(c) => c,
+        Err(e) => {
+            out::report_error(&e);
+            std::process::exit(e.exit_code());
+        }
+    };
+    match f(&ctx) {
+        Ok(()) => std::process::exit(0),
+        Err(e) => {
+            out::report_error(&e);
+            std::process::exit(e.exit_code());
+        }
+    }
+}
+
+/// 把模块级旗标合并进上下文
+pub fn apply_flags(ctx: &mut Ctx, flags: &ModuleFlags) {
+    if flags.dry_run {
+        ctx.dry_run = true;
+    }
+    if flags.yes {
+        ctx.yes = true;
+    }
+    if flags.verbose {
+        ctx.verbose = true;
+        out::set_verbose(true);
+    }
+}

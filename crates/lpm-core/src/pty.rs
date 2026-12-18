@@ -1,1 +1,348 @@
-Ly8hIFBUWSDmoaXvvJrlsYIx44CM5YmN5Y+w55u0IGV4ZWPjgI3nmoTokL3lnLDnu4boioIKLy8hCi8vISDkuLrku4DkuYjopoEgUFRZ77yaCi8vISAtIOWQjuerr+WOn+eUnyBVSe+8iHp5cHBlciDnmoQgc29sdmVyIOiPnOWNleOAgXBhY21hbiDnmoQgYDo6IFByb2NlZWQgd2l0aCBpbnN0YWxsYXRpb24/YO+8iQovLyEgICAqKuW/hemhuyoq6Z2i5a+555yf57uI56uv77yM5ZCm5YiZ5Lya6YCA5YyW5oiQ6Z2e5Lqk5LqS5qih5byP77ybCi8vISAtIOS9hiBscG0g5Y+I6KaB5oqK6L+Z5LiA6L2u6L6T5Ye655WZ5qGj5YiwIGAvdmFyL2xwbS9sb2cvYO+8iMKnMi4xIOaTjeS9nOeVmeeXle+8ieOAggovLyEKLy8hIOWBmuazleS4jiBgc2NyaXB0KDEpYCDlkIzmnoTvvJoKLy8hIDEuIGBwb3NpeF9vcGVucHRgIOW8gOS4gOWvueS8que7iOerr++8jOaKiuecn+Wunue7iOerr+eahOeql+WPo+WwuuWvuOWkjeWItui/h+WOu++8mwovLyEgMi4g5a2Q6L+b56iLIGBzZXRzaWQoKWAgKyBgVElPQ1NDVFRZYO+8jOS7pSBQVFkg5LuO56uv5L2c5Li6IDAvMS8yIOS4juaOp+WItue7iOerr++8mwovLyEgMy4g54i26L+b56iL6K+7IFBUWSDkuLvnq68g4oaSIOWunuaXtuWbnuaYvuWIsOiHquW3seeahCBzdGRvdXTvvIjnlKjmiLfnnIvlvpfop4HvvIkrIOaUtumbhuaIkOaXpeW/l++8mwovLyEgNC4g54i26L+b56iL5oqK6Ieq5bex55qE57uI56uv5Li05pe25YiH5Yiw44CM5byxIHJhd+OAje+8iOWFs+WbnuaYviAvIOWFs+inhOiMg+aooeW8jyAvIOWFsyBJU0lH77yJ77yMCi8vISAgICDmiorplK7nm5jovpPlhaXovazlj5Hnu5kgUFRZIOS4u+erryDigJTigJQg5a2Q6L+b56iL5Zug5q2k54Wn5qC36IO95pS25Yiw5Lqk5LqS6L6T5YWl77ybCi8vISAgICBDdHJsLUMg55SxIFBUWSDnmoTooYzop4TnqIvovazmiJAgU0lHSU5UIOmAgee7meWtkOi/m+eoi++8iOeItui/m+eoi+S4jeWQg+i/meS4quS/oeWPt++8ieOAggovLyEKLy8hIOe6puadn++8mgovLyEgLSDnu53kuI3nlKggYHNoIC1jYCDmi7zmjqXlkb3ku6TvvIjCpzcuMu+8ie+8mwovLyEgLSBQVFkg5omT5byA5aSx6LSl5pe25Zue6YCA5Yiw44CM55u06L+e5omn6KGM44CN77yM57ud5LiN5Zug5Li655WZ5qGj5aSx6LSl6ICM5oyh5L2P5pON5L2c5pys6Lqr77ybCi8vISAtIOmdniBUVFkg546v5aKD77yI6ISa5pysIC8gQ0nvvInkuI3liqjnu4jnq6/mqKHlvI/vvIzlj6rlgZrljZXlkJHovazlj5HjgIIKCnVzZSBjcmF0ZTo6ZXJyb3I6OntMcG1FcnJvciwgUmVzdWx0fTsKdXNlIHN0ZDo6b3M6OnVuaXg6OmlvOjpSYXdGZDsKdXNlIHN0ZDo6b3M6OnVuaXg6OnByb2Nlc3M6OkNvbW1hbmRFeHQ7CnVzZSBzdGQ6OnByb2Nlc3M6OntDaGlsZCwgQ29tbWFuZH07CgovLy8g5LiA5a+55Lyq57uI56uvCnB1YiBzdHJ1Y3QgUHR5IHsKICAgIC8vLyDkuLvnq6/vvIjniLbov5vnqIvor7vvvIkKICAgIG1hc3RlcjogUmF3RmQsCiAgICAvLy8g5LuO56uv77yI5a2Q6L+b56iL55So77yb54i26L+b56iLIHNwYXduIOWQjueri+WIu+WFs+mXreiHquW3seeahOWJr+acrO+8iQogICAgc2xhdmU6IE9wdGlvbjxSYXdGZD4sCn0KCi8vLyBQVFkg6L+Q6KGM55qE57uT5bGACiNbZGVyaXZlKERlYnVnLCBDbG9uZSwgRGVmYXVsdCldCnB1YiBzdHJ1Y3QgUHR5T3V0Y29tZSB7CiAgICAvLy8g5a2Q6L+b56iL6YCA5Ye656CBCiAgICBwdWIgcmM6IGkzMiwKICAgIC8vLyDmlLbpm4bliLDnmoTovpPlh7rvvIjljp/lp4vlrZfoioLvvJrlkKsgYFxyXG5gIOS4jiBBTlNJ77yJCiAgICBwdWIgb3V0cHV0OiBTdHJpbmcsCn0KCmZuIGlvX2Vycih3aGF0OiAmc3RyKSAtPiBMcG1FcnJvciB7CiAgICBMcG1FcnJvcjo6SW8gewogICAgICAgIG1zZzogZm9ybWF0ISgie3doYXR9IOWksei0pToge30iLCBzdGQ6OmlvOjpFcnJvcjo6bGFzdF9vc19lcnJvcigpKSwKICAgIH0KfQoKaW1wbCBQdHkgewogICAgLy8vIOaJk+W8gOS4gOWvueS8que7iOerr++8jOW5tuaKiueql+WPo+WwuuWvuOiuvuS4uiBgY29sc2Agw5cgYHJvd3NgCiAgICBwdWIgZm4gb3Blbihjb2xzOiB1MTYsIHJvd3M6IHUxNikgLT4gUmVzdWx0PFB0eT4gewogICAgICAgIC8vIFNBRkVUWTog5YWo6YOo5pivIFBPU0lYIOiwg+eUqO+8jOi/lOWbnuWAvOWdh+W3suajgOafpQogICAgICAgIGxldCBtYXN0ZXIgPSB1bnNhZmUgeyBsaWJjOjpwb3NpeF9vcGVucHQobGliYzo6T19SRFdSIHwgbGliYzo6T19OT0NUVFkpIH07CiAgICAgICAgaWYgbWFzdGVyIDwgMCB7CiAgICAgICAgICAgIHJldHVybiBFcnIoaW9fZXJyKCJwb3NpeF9vcGVucHQiKSk7CiAgICAgICAgfQogICAgICAgIGlmIHVuc2FmZSB7IGxpYmM6OmdyYW50cHQobWFzdGVyKSB9ICE9IDAgewogICAgICAgICAgICBsZXQgZSA9IGlvX2VycigiZ3JhbnRwdCIpOwogICAgICAgICAgICB1bnNhZmUgeyBsaWJjOjpjbG9zZShtYXN0ZXIpIH07CiAgICAgICAgICAgIHJldHVybiBFcnIoZSk7CiAgICAgICAgfQogICAgICAgIGlmIHVuc2FmZSB7IGxpYmM6OnVubG9ja3B0KG1hc3RlcikgfSAhPSAwIHsKICAgICAgICAgICAgbGV0IGUgPSBpb19lcnIoInVubG9ja3B0Iik7CiAgICAgICAgICAgIHVuc2FmZSB7IGxpYmM6OmNsb3NlKG1hc3RlcikgfTsKICAgICAgICAgICAgcmV0dXJuIEVycihlKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBuYW1lID0gWzAgYXMgbGliYzo6Y19jaGFyOyAxMjhdOwogICAgICAgIGlmIHVuc2FmZSB7IGxpYmM6OnB0c25hbWVfcihtYXN0ZXIsIG5hbWUuYXNfbXV0X3B0cigpLCBuYW1lLmxlbigpKSB9ICE9IDAgewogICAgICAgICAgICBsZXQgZSA9IGlvX2VycigicHRzbmFtZV9yIik7CiAgICAgICAgICAgIHVuc2FmZSB7IGxpYmM6OmNsb3NlKG1hc3RlcikgfTsKICAgICAgICAgICAgcmV0dXJuIEVycihlKTsKICAgICAgICB9CiAgICAgICAgLy8gU0FGRVRZOiBuYW1lIOS7pSBOVUwg57uT5bC+77yIcHRzbmFtZV9yIOS/neivge+8iQogICAgICAgIGxldCBzbGF2ZSA9IHVuc2FmZSB7CiAgICAgICAgICAgIGxpYmM6Om9wZW4oCiAgICAgICAgICAgICAgICBuYW1lLmFzX3B0cigpIGFzICpjb25zdCBsaWJjOjpjX2NoYXIsCiAgICAgICAgICAgICAgICBsaWJjOjpPX1JEV1IgfCBsaWJjOjpPX05PQ1RUWSwKICAgICAgICAgICAgKQogICAgICAgIH07CiAgICAgICAgaWYgc2xhdmUgPCAwIHsKICAgICAgICAgICAgbGV0IGUgPSBpb19lcnIoIm9wZW4ocHR5IHNsYXZlKSIpOwogICAgICAgICAgICB1bnNhZmUgeyBsaWJjOjpjbG9zZShtYXN0ZXIpIH07CiAgICAgICAgICAgIHJldHVybiBFcnIoZSk7CiAgICAgICAgfQogICAgICAgIC8vIOeql+WPo+WwuuWvuOW/hemhu+S4juecn+Wunue7iOerr+S4gOiHtO+8jOWQpuWImeWQjuerryBVSSDkvJrplJnkvY0KICAgICAgICBsZXQgd3MgPSBsaWJjOjp3aW5zaXplIHsKICAgICAgICAgICAgd3Nfcm93OiByb3dzLAogICAgICAgICAgICB3c19jb2w6IGNvbHMsCiAgICAgICAgICAgIHdzX3hwaXhlbDogMCwKICAgICAgICAgICAgd3NfeXBpeGVsOiAwLAogICAgICAgIH07CiAgICAgICAgLy8gU0FGRVRZOiB3cyDlsLrlr7jlkIjms5XvvIxzbGF2ZSDmmK/mnInmlYggZmQKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsaWJjOjppb2N0bChzbGF2ZSwgbGliYzo6VElPQ1NXSU5TWiwgJndzKTsKICAgICAgICB9CiAgICAgICAgT2soUHR5IHsKICAgICAgICAgICAgbWFzdGVyLAogICAgICAgICAgICBzbGF2ZTogU29tZShzbGF2ZSksCiAgICAgICAgfSkKICAgIH0KCiAgICAvLy8g5ZyoIFBUWSDkuK3lkK/liqjlkb3ku6QKICAgIC8vLwogICAgLy8vIOWtkOi/m+eoi+aIkOS4uuaWsOS8muivneeahOmmlui/m+eoi++8jFBUWSDku47nq6/mmK/lroPnmoTmjqfliLbnu4jnq6/kuI4gMC8xLzLjgIIKICAgIGZuIHNwYXduKCZzZWxmLCBjbWQ6ICZtdXQgQ29tbWFuZCkgLT4gUmVzdWx0PENoaWxkPiB7CiAgICAgICAgbGV0IHNsYXZlID0gc2VsZi5zbGF2ZS51bndyYXBfb3IoLTEpOwogICAgICAgIC8vIFNBRkVUWTogcHJlX2V4ZWMg6Zet5YyF5Y+q6LCD55SoIGFzeW5jLXNpZ25hbC1zYWZlIOeahOezu+e7n+iwg+eUqAogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGNtZC5wcmVfZXhlYyhtb3ZlIHx8IHsKICAgICAgICAgICAgICAgIGlmIGxpYmM6OnNldHNpZCgpIDwgMCB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIEVycihzdGQ6OmlvOjpFcnJvcjo6bGFzdF9vc19lcnJvcigpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIGxpYmM6OmlvY3RsKHNsYXZlLCBsaWJjOjpUSU9DU0NUVFksIDApIDwgMCB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIEVycihzdGQ6OmlvOjpFcnJvcjo6bGFzdF9vc19lcnJvcigpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIGxpYmM6OmR1cDIoc2xhdmUsIDApIDwgMCB8fCBsaWJjOjpkdXAyKHNsYXZlLCAxKSA8IDAgfHwgbGliYzo6ZHVwMihzbGF2ZSwgMikgPCAwCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIEVycihzdGQ6OmlvOjpFcnJvcjo6bGFzdF9vc19lcnJvcigpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIHNsYXZlID4gMiB7CiAgICAgICAgICAgICAgICAgICAgbGliYzo6Y2xvc2Uoc2xhdmUpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgT2soKCkpCiAgICAgICAgICAgIH0pOwogICAgICAgIH0KICAgICAgICBjbWQuc3Bhd24oKS5tYXBfZXJyKHxlfCBMcG1FcnJvcjo6SW8gewogICAgICAgICAgICBtc2c6IGZvcm1hdCEoIuWQr+WKqOWtkOi/m+eoi+Wksei0pToge2V9IiksCiAgICAgICAgfSkKICAgIH0KCiAgICAvLy8g54i26L+b56iL5YWz6Zet5LuO56uv5Ymv5pys77yI5a2Q6L+b56iL6YCA5Ye65ZCO5Li756uv5omN5Lya6K+75YiwIEVPRu+8iQogICAgZm4gY2xvc2Vfc2xhdmUoJm11dCBzZWxmKSB7CiAgICAgICAgaWYgbGV0IFNvbWUoZmQpID0gc2VsZi5zbGF2ZS50YWtlKCkgewogICAgICAgICAgICAvLyBTQUZFVFk6IGZkIOacieaViOS4lOWPquWFs+mXreS4gOasoQogICAgICAgICAgICB1bnNhZmUgeyBsaWJjOjpjbG9zZShmZCkgfTsKICAgICAgICB9CiAgICB9Cn0KCmltcGwgRHJvcCBmb3IgUHR5IHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgc2VsZi5jbG9zZV9zbGF2ZSgpOwogICAgICAgIC8vIFNBRkVUWTogbWFzdGVyIOWPquWcqCBEcm9wIOmHjOWFs+mXreS4gOasoQogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxpYmM6OmNsb3NlKHNlbGYubWFzdGVyKTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyDlnKggUFRZIOS4rei/kOihjOWRveS7pO+8jOi+k+WHuuWunuaXtuWbnuiwgwovLy8KLy8vIGBvbl9vdXRgIOaUtuWIsOeahOaYr+WOn+Wni+Wtl+iKgu+8iOWQqyBgXHJcbmAg5LiOIEFOU0nvvInvvIzosIPnlKjmlrnotJ/otKPlm57mmL7kuI7nlZnmoaPjgIIKcHViIGZuIHJ1bigKICAgIGNtZDogJm11dCBDb21tYW5kLAogICAgY29sczogdTE2LAogICAgcm93czogdTE2LAogICAgbXV0IG9uX291dDogaW1wbCBGbk11dCgmW3U4XSksCikgLT4gUmVzdWx0PFB0eU91dGNvbWU+IHsKICAgIGxldCBtdXQgcHR5ID0gUHR5OjpvcGVuKGNvbHMsIHJvd3MpPzsKICAgIGxldCBtdXQgY2hpbGQgPSBwdHkuc3Bhd24oY21kKT87CiAgICAvLyDniLbov5vnqIvkuI3lho3mjIHmnInku47nq6/vvJrlrZDov5vnqIvpgIDlh7rlkI7kuLvnq6/or7vliLDnmoTlsLHmmK8gRU9GL0VJTwogICAgcHR5LmNsb3NlX3NsYXZlKCk7CgogICAgLy8g57uI56uv6L+b5YWl44CM5byxIHJhd+OAje+8muacrOWcsOS4jeWbnuaYvuOAgeS4jeWBmuihjOinhOeoi++8jOmUruebmOi+k+WFpeWOn+agt+i9rOWPkee7meWtkOi/m+eoiwogICAgbGV0IHJhd19ndWFyZCA9IFJhd0d1YXJkOjplbnRlcigpOwoKICAgIGxldCByZXN1bHQgPSBwdW1wKHB0eS5tYXN0ZXIsICZtdXQgY2hpbGQsICZtdXQgb25fb3V0KTsKCiAgICAvLyDmgaLlpI3nu4jnq6/vvIjmraPluLjov5Tlm54gLyDplJnor6/ov5Tlm57pg73kvJrotbDliLDov5nph4zvvIkKICAgIGRyb3AocmF3X2d1YXJkKTsKICAgIHJlc3VsdAp9CgovLy8g5byxIHJhdyDlrojljavvvJpEcm9wIOaXtuaBouWkjeWOn+Wni+e7iOerr+eKtuaAgQpzdHJ1Y3QgUmF3R3VhcmQoT3B0aW9uPGxpYmM6OnRlcm1pb3M+KTsKCmltcGwgUmF3R3VhcmQgewogICAgZm4gZW50ZXIoKSAtPiBSYXdHdWFyZCB7CiAgICAgICAgUmF3R3VhcmQoY3JhdGU6OnRlcm06OndlYWtfcmF3X29uKCkpCiAgICB9Cn0KCmltcGwgRHJvcCBmb3IgUmF3R3VhcmQgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICBpZiBsZXQgU29tZSh0KSA9IHNlbGYuMCB7CiAgICAgICAgICAgIGNyYXRlOjp0ZXJtOjpyZXN0b3JlKCZ0KTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyDkuLvlvqrnjq/vvJpQVFkg5Li756uvIOKGkiDlm57osIPvvJtzdGRpbiDihpIgUFRZIOS4u+err++8m+mhuuW4puaUtumAgOWHuueggQpmbiBwdW1wKG1hc3RlcjogUmF3RmQsIGNoaWxkOiAmbXV0IENoaWxkLCBvbl9vdXQ6ICZtdXQgaW1wbCBGbk11dCgmW3U4XSkpIC0+IFJlc3VsdDxQdHlPdXRjb21lPiB7CiAgICBsZXQgbXV0IGNvbGxlY3RlZDogVmVjPHU4PiA9IFZlYzo6bmV3KCk7CiAgICBsZXQgbXV0IGJ1ZiA9IFswdTg7IDgxOTJdOwogICAgbGV0IG11dCBzdGRpbl9lb2YgPSBmYWxzZTsKICAgIGxldCBtdXQgcmM6IE9wdGlvbjxpMzI+ID0gTm9uZTsKCiAgICBsb29wIHsKICAgICAgICBsZXQgbXV0IGZkcyA9IFsKICAgICAgICAgICAgbGliYzo6cG9sbGZkIHsKICAgICAgICAgICAgICAgIGZkOiBtYXN0ZXIsCiAgICAgICAgICAgICAgICBldmVudHM6IGxpYmM6OlBPTExJTiwKICAgICAgICAgICAgICAgIHJldmVudHM6IDAsCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGxpYmM6OnBvbGxmZCB7CiAgICAgICAgICAgICAgICBmZDogbGliYzo6U1RESU5fRklMRU5PLAogICAgICAgICAgICAgICAgZXZlbnRzOiBsaWJjOjpQT0xMSU4sCiAgICAgICAgICAgICAgICByZXZlbnRzOiAwLAogICAgICAgICAgICB9LAogICAgICAgIF07CiAgICAgICAgbGV0IG5mZHM6IGxpYmM6Om5mZHNfdCA9IGlmIHN0ZGluX2VvZiB7IDEgfSBlbHNlIHsgMiB9OwogICAgICAgIC8vIFNBRkVUWTogZmRzIOaYr+WQiOazleeahCBwb2xsZmQg5pWw57uECiAgICAgICAgbGV0IG4gPSB1bnNhZmUgeyBsaWJjOjpwb2xsKGZkcy5hc19tdXRfcHRyKCksIG5mZHMsIDEwMCkgfTsKICAgICAgICBpZiBuIDwgMCB7CiAgICAgICAgICAgIGxldCBlcnIgPSBzdGQ6OmlvOjpFcnJvcjo6bGFzdF9vc19lcnJvcigpOwogICAgICAgICAgICBpZiBlcnIua2luZCgpID09IHN0ZDo6aW86OkVycm9yS2luZDo6SW50ZXJydXB0ZWQgewogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfQoKICAgICAgICAvLyDkuLvnq6/lj6/or7sg4oaSIOWbnuaYviArIOaUtumbhgogICAgICAgIGlmIGZkc1swXS5yZXZlbnRzICYgKGxpYmM6OlBPTExJTiB8IGxpYmM6OlBPTExIVVAgfCBsaWJjOjpQT0xMRVJSKSAhPSAwIHsKICAgICAgICAgICAgLy8gU0FGRVRZOiBidWYg6ZW/5bqm5ZCI5rOVCiAgICAgICAgICAgIGxldCByID0gdW5zYWZlIHsgbGliYzo6cmVhZChtYXN0ZXIsIGJ1Zi5hc19tdXRfcHRyKCkgYXMgKm11dCBsaWJjOjpjX3ZvaWQsIGJ1Zi5sZW4oKSkgfTsKICAgICAgICAgICAgaWYgciA+IDAgewogICAgICAgICAgICAgICAgbGV0IGJ5dGVzID0gJmJ1ZlsuLnIgYXMgdXNpemVdOwogICAgICAgICAgICAgICAgY29sbGVjdGVkLmV4dGVuZF9mcm9tX3NsaWNlKGJ5dGVzKTsKICAgICAgICAgICAgICAgIG9uX291dChieXRlcyk7CiAgICAgICAgICAgIH0gZWxzZSBpZiByID09IDAgewogICAgICAgICAgICAgICAgLy8gRU9G77ya5LuO56uv5YWo6YOo5YWz6ZetCiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGxldCBlcnIgPSBzdGQ6OmlvOjpFcnJvcjo6bGFzdF9vc19lcnJvcigpOwogICAgICAgICAgICAgICAgbWF0Y2ggZXJyLnJhd19vc19lcnJvcigpIHsKICAgICAgICAgICAgICAgICAgICBTb21lKGxpYmM6OkVBR0FJTikgfCBTb21lKGxpYmM6OkVJTlRSKSA9PiB7fQogICAgICAgICAgICAgICAgICAgIC8vIOS7juerr+WFs+mXreWQjuivu+S4u+err+i/lOWbniBFSU8g4oCU4oCUIOi/meaYr+ato+W4uOaUtuWwvgogICAgICAgICAgICAgICAgICAgIF8gPT4gYnJlYWssCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIC8vIHN0ZGluIOKGkiBQVFkg5Li756uv77yI5oqK6ZSu55uY6L6T5YWl5Lqk57uZ5a2Q6L+b56iL77yJCiAgICAgICAgaWYgIXN0ZGluX2VvZiAmJiBmZHNbMV0ucmV2ZW50cyAmIChsaWJjOjpQT0xMSU4gfCBsaWJjOjpQT0xMSFVQKSAhPSAwIHsKICAgICAgICAgICAgLy8gU0FGRVRZOiBidWYg6ZW/5bqm5ZCI5rOVCiAgICAgICAgICAgIGxldCByID0gdW5zYWZlIHsKICAgICAgICAgICAgICAgIGxpYmM6OnJlYWQoCiAgICAgICAgICAgICAgICAgICAgbGliYzo6U1RESU5fRklMRU5PLAogICAgICAgICAgICAgICAgICAgIGJ1Zi5hc19tdXRfcHRyKCkgYXMgKm11dCBsaWJjOjpjX3ZvaWQsCiAgICAgICAgICAgICAgICAgICAgYnVmLmxlbigpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9OwogICAgICAgICAgICBpZiByID4gMCB7CiAgICAgICAgICAgICAgICBsZXQgbXV0IG9mZiA9IDB1c2l6ZTsKICAgICAgICAgICAgICAgIGxldCB3YW50ID0gciBhcyB1c2l6ZTsKICAgICAgICAgICAgICAgIHdoaWxlIG9mZiA8IHdhbnQgewogICAgICAgICAgICAgICAgICAgIC8vIFNBRkVUWTog57yT5Yay5Yy65pyJ5pWICiAgICAgICAgICAgICAgICAgICAgbGV0IHcgPSB1bnNhZmUgewogICAgICAgICAgICAgICAgICAgICAgICBsaWJjOjp3cml0ZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1hc3RlciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJ1ZltvZmYuLl0uYXNfcHRyKCkgYXMgKmNvbnN0IGxpYmM6OmNfdm9pZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdhbnQgLSBvZmYsCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9OwogICAgICAgICAgICAgICAgICAgIGlmIHcgPCAwIHsKICAgICAgICAgICAgICAgICAgICAgICAgbGV0IGVyciA9IHN0ZDo6aW86OkVycm9yOjpsYXN0X29zX2Vycm9yKCk7CiAgICAgICAgICAgICAgICAgICAgICAgIG1hdGNoIGVyci5yYXdfb3NfZXJyb3IoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTb21lKGxpYmM6OkVJTlRSKSA9PiBjb250aW51ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIF8gPT4gYnJlYWssCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgdyA9PSAwIHsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIG9mZiArPSB3IGFzIHVzaXplOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgaWYgciA9PSAwIHsKICAgICAgICAgICAgICAgIHN0ZGluX2VvZiA9IHRydWU7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBsZXQgZXJyID0gc3RkOjppbzo6RXJyb3I6Omxhc3Rfb3NfZXJyb3IoKTsKICAgICAgICAgICAgICAgIGlmIGVyci5raW5kKCkgIT0gc3RkOjppbzo6RXJyb3JLaW5kOjpJbnRlcnJ1cHRlZCB7CiAgICAgICAgICAgICAgICAgICAgc3RkaW5fZW9mID0gdHJ1ZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgLy8g5a2Q6L+b56iL5piv5ZCm5bey6YCA5Ye6CiAgICAgICAgaWYgcmMuaXNfbm9uZSgpIHsKICAgICAgICAgICAgbWF0Y2ggY2hpbGQudHJ5X3dhaXQoKSB7CiAgICAgICAgICAgICAgICBPayhTb21lKHN0YXR1cykpID0+IHJjID0gc3RhdHVzLmNvZGUoKSwKICAgICAgICAgICAgICAgIE9rKE5vbmUpID0+IHt9CiAgICAgICAgICAgICAgICBFcnIoXykgPT4gYnJlYWssCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgbGV0IHJjID0gbWF0Y2ggcmMgewogICAgICAgIFNvbWUoYykgPT4gYywKICAgICAgICBOb25lID0+IG1hdGNoIGNoaWxkLndhaXQoKSB7CiAgICAgICAgICAgIE9rKHN0YXR1cykgPT4gc3RhdHVzLmNvZGUoKS51bndyYXBfb3IoLTEpLAogICAgICAgICAgICBFcnIoXykgPT4gLTEsCiAgICAgICAgfSwKICAgIH07CgogICAgT2soUHR5T3V0Y29tZSB7CiAgICAgICAgcmMsCiAgICAgICAgb3V0cHV0OiBTdHJpbmc6OmZyb21fdXRmOF9sb3NzeSgmY29sbGVjdGVkKS50b19zdHJpbmcoKSwKICAgIH0pCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIC8vLyBQVFkg5Zue546v77ya5a2Q6L+b56iL5YaZ55qE5YaF5a655b+F6aG76IO96KKr54i26L+b56iL5Y6f5qC36K+75YiwCiAgICAjW3Rlc3RdCiAgICBmbiBwdHlfcm91bmRfdHJpcF9jYXB0dXJlc19vdXRwdXQoKSB7CiAgICAgICAgbGV0IG11dCBjbWQgPSBDb21tYW5kOjpuZXcoIi9iaW4vc2giKTsKICAgICAgICBjbWQuYXJnKCItYyIpLmFyZygicHJpbnRmICdoZWxsby1wdHlcXG4nIik7CiAgICAgICAgbGV0IG91dGNvbWUgPSBydW4oJm11dCBjbWQsIDgwLCAyNCwgfF98IHt9KS5leHBlY3QoIlBUWSDov5DooYzlpLHotKUiKTsKICAgICAgICBhc3NlcnRfZXEhKG91dGNvbWUucmMsIDApOwogICAgICAgIGFzc2VydCEoCiAgICAgICAgICAgIG91dGNvbWUub3V0cHV0LmNvbnRhaW5zKCJoZWxsby1wdHkiKSwKICAgICAgICAgICAgIlBUWSDovpPlh7rnvLrlpLE6IHs6P30iLAogICAgICAgICAgICBvdXRjb21lLm91dHB1dAogICAgICAgICk7CiAgICB9CgogICAgLy8vIOmAgOWHuueggeW/hemhu+WmguWunumAj+S8oAogICAgI1t0ZXN0XQogICAgZm4gcHR5X3Byb3BhZ2F0ZXNfZXhpdF9jb2RlKCkgewogICAgICAgIGxldCBtdXQgY21kID0gQ29tbWFuZDo6bmV3KCIvYmluL3NoIik7CiAgICAgICAgY21kLmFyZygiLWMiKS5hcmcoImV4aXQgNyIpOwogICAgICAgIGxldCBvdXRjb21lID0gcnVuKCZtdXQgY21kLCA4MCwgMjQsIHxffCB7fSkuZXhwZWN0KCJQVFkg6L+Q6KGM5aSx6LSlIik7CiAgICAgICAgYXNzZXJ0X2VxIShvdXRjb21lLnJjLCA3KTsKICAgIH0KCiAgICAvLy8g5Zue6LCD5b+F6aG75a6e5pe25ou/5Yiw6L6T5Ye65a2X6IqCCiAgICAjW3Rlc3RdCiAgICBmbiBwdHlfc3RyZWFtc19ieXRlc190b19jYWxsYmFjaygpIHsKICAgICAgICBsZXQgbXV0IGNtZCA9IENvbW1hbmQ6Om5ldygiL2Jpbi9zaCIpOwogICAgICAgIGNtZC5hcmcoIi1jIikuYXJnKCJwcmludGYgJ2FiYyciKTsKICAgICAgICBsZXQgbXV0IHNlZW4gPSBWZWM6Om5ldygpOwogICAgICAgIGxldCBvdXRjb21lID0gcnVuKCZtdXQgY21kLCA4MCwgMjQsIHxifCBzZWVuLmV4dGVuZF9mcm9tX3NsaWNlKGIpKS5leHBlY3QoIlBUWSDov5DooYzlpLHotKUiKTsKICAgICAgICBhc3NlcnRfZXEhKG91dGNvbWUucmMsIDApOwogICAgICAgIGFzc2VydCEoU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJnNlZW4pLmNvbnRhaW5zKCJhYmMiKSk7CiAgICB9Cn0K
+//! PTY 桥：层1「前台直 exec」的落地细节
+//!
+//! 为什么要 PTY：
+//! - 后端原生 UI（zypper 的 solver 菜单、pacman 的 `:: Proceed with installation?`）
+//!   **必须**面对真终端，否则会退化成非交互模式；
+//! - 但 lpm 又要把这一轮输出留档到 `/var/lpm/log/`（§2.1 操作留痕）。
+//!
+//! 做法与 `script(1)` 同构：
+//! 1. `posix_openpt` 开一对伪终端，把真实终端的窗口尺寸复制过去；
+//! 2. 子进程 `setsid()` + `TIOCSCTTY`，以 PTY 从端作为 0/1/2 与控制终端；
+//! 3. 父进程读 PTY 主端 → 实时回显到自己的 stdout（用户看得见）+ 收集成日志；
+//! 4. 父进程把自己的终端临时切到「弱 raw」（关回显 / 关规范模式 / 关 ISIG），
+//!    把键盘输入转发给 PTY 主端 —— 子进程因此照样能收到交互输入；
+//!    Ctrl-C 由 PTY 的行规程转成 SIGINT 送给子进程（父进程不吃这个信号）。
+//!
+//! 约束：
+//! - 绝不用 `sh -c` 拼接命令（§7.2）；
+//! - PTY 打开失败时回退到「直连执行」，绝不因为留档失败而挡住操作本身；
+//! - 非 TTY 环境（脚本 / CI）不动终端模式，只做单向转发。
+
+use crate::error::{LpmError, Result};
+use std::os::unix::io::RawFd;
+use std::os::unix::process::CommandExt;
+use std::process::{Child, Command};
+
+/// 一对伪终端
+pub struct Pty {
+    /// 主端（父进程读）
+    master: RawFd,
+    /// 从端（子进程用；父进程 spawn 后立刻关闭自己的副本）
+    slave: Option<RawFd>,
+}
+
+/// PTY 运行的结局
+#[derive(Debug, Clone, Default)]
+pub struct PtyOutcome {
+    /// 子进程退出码
+    pub rc: i32,
+    /// 收集到的输出（原始字节：含 `\r\n` 与 ANSI）
+    pub output: String,
+}
+
+fn io_err(what: &str) -> LpmError {
+    LpmError::Io {
+        msg: format!("{what} 失败: {}", std::io::Error::last_os_error()),
+    }
+}
+
+impl Pty {
+    /// 打开一对伪终端，并把窗口尺寸设为 `cols` × `rows`
+    pub fn open(cols: u16, rows: u16) -> Result<Pty> {
+        // SAFETY: 全部是 POSIX 调用，返回值均已检查
+        let master = unsafe { libc::posix_openpt(libc::O_RDWR | libc::O_NOCTTY) };
+        if master < 0 {
+            return Err(io_err("posix_openpt"));
+        }
+        if unsafe { libc::grantpt(master) } != 0 {
+            let e = io_err("grantpt");
+            unsafe { libc::close(master) };
+            return Err(e);
+        }
+        if unsafe { libc::unlockpt(master) } != 0 {
+            let e = io_err("unlockpt");
+            unsafe { libc::close(master) };
+            return Err(e);
+        }
+        let mut name = [0 as libc::c_char; 128];
+        if unsafe { libc::ptsname_r(master, name.as_mut_ptr(), name.len()) } != 0 {
+            let e = io_err("ptsname_r");
+            unsafe { libc::close(master) };
+            return Err(e);
+        }
+        // SAFETY: name 以 NUL 结尾（ptsname_r 保证）
+        let slave = unsafe {
+            libc::open(
+                name.as_ptr() as *const libc::c_char,
+                libc::O_RDWR | libc::O_NOCTTY,
+            )
+        };
+        if slave < 0 {
+            let e = io_err("open(pty slave)");
+            unsafe { libc::close(master) };
+            return Err(e);
+        }
+        // 窗口尺寸必须与真实终端一致，否则后端 UI 会错位
+        let ws = libc::winsize {
+            ws_row: rows,
+            ws_col: cols,
+            ws_xpixel: 0,
+            ws_ypixel: 0,
+        };
+        // SAFETY: ws 尺寸合法，slave 是有效 fd
+        unsafe {
+            libc::ioctl(slave, libc::TIOCSWINSZ, &ws);
+        }
+        Ok(Pty {
+            master,
+            slave: Some(slave),
+        })
+    }
+
+    /// 在 PTY 中启动命令
+    ///
+    /// 子进程成为新会话的首进程，PTY 从端是它的控制终端与 0/1/2。
+    fn spawn(&self, cmd: &mut Command) -> Result<Child> {
+        let slave = self.slave.unwrap_or(-1);
+        // SAFETY: pre_exec 闭包只调用 async-signal-safe 的系统调用
+        unsafe {
+            cmd.pre_exec(move || {
+                if libc::setsid() < 0 {
+                    return Err(std::io::Error::last_os_error());
+                }
+                if libc::ioctl(slave, libc::TIOCSCTTY, 0) < 0 {
+                    return Err(std::io::Error::last_os_error());
+                }
+                if libc::dup2(slave, 0) < 0 || libc::dup2(slave, 1) < 0 || libc::dup2(slave, 2) < 0
+                {
+                    return Err(std::io::Error::last_os_error());
+                }
+                if slave > 2 {
+                    libc::close(slave);
+                }
+                Ok(())
+            });
+        }
+        cmd.spawn().map_err(|e| LpmError::Io {
+            msg: format!("启动子进程失败: {e}"),
+        })
+    }
+
+    /// 父进程关闭从端副本（子进程退出后主端才会读到 EOF）
+    fn close_slave(&mut self) {
+        if let Some(fd) = self.slave.take() {
+            // SAFETY: fd 有效且只关闭一次
+            unsafe { libc::close(fd) };
+        }
+    }
+}
+
+impl Drop for Pty {
+    fn drop(&mut self) {
+        self.close_slave();
+        // SAFETY: master 只在 Drop 里关闭一次
+        unsafe {
+            libc::close(self.master);
+        }
+    }
+}
+
+/// 在 PTY 中运行命令，输出实时回调
+///
+/// `on_out` 收到的是原始字节（含 `\r\n` 与 ANSI），调用方负责回显与留档。
+pub fn run(
+    cmd: &mut Command,
+    cols: u16,
+    rows: u16,
+    mut on_out: impl FnMut(&[u8]),
+) -> Result<PtyOutcome> {
+    let mut pty = Pty::open(cols, rows)?;
+    let mut child = pty.spawn(cmd)?;
+    // 父进程不再持有从端：子进程退出后主端读到的就是 EOF/EIO
+    pty.close_slave();
+
+    // 终端进入「弱 raw」：本地不回显、不做行规程，键盘输入原样转发给子进程
+    let raw_guard = RawGuard::enter();
+
+    let result = pump(pty.master, &mut child, &mut on_out);
+
+    // 恢复终端（正常返回 / 错误返回都会走到这里）
+    drop(raw_guard);
+    result
+}
+
+/// 弱 raw 守卫：Drop 时恢复原始终端状态
+struct RawGuard(Option<libc::termios>);
+
+impl RawGuard {
+    fn enter() -> RawGuard {
+        RawGuard(crate::term::weak_raw_on())
+    }
+}
+
+impl Drop for RawGuard {
+    fn drop(&mut self) {
+        if let Some(t) = self.0 {
+            crate::term::restore(&t);
+        }
+    }
+}
+
+/// 主循环：PTY 主端 → 回调；stdin → PTY 主端；顺带收退出码
+fn pump(master: RawFd, child: &mut Child, on_out: &mut impl FnMut(&[u8])) -> Result<PtyOutcome> {
+    let mut collected: Vec<u8> = Vec::new();
+    let mut buf = [0u8; 8192];
+    let mut stdin_eof = false;
+    let mut rc: Option<i32> = None;
+
+    loop {
+        let mut fds = [
+            libc::pollfd {
+                fd: master,
+                events: libc::POLLIN,
+                revents: 0,
+            },
+            libc::pollfd {
+                fd: libc::STDIN_FILENO,
+                events: libc::POLLIN,
+                revents: 0,
+            },
+        ];
+        let nfds: libc::nfds_t = if stdin_eof { 1 } else { 2 };
+        // SAFETY: fds 是合法的 pollfd 数组
+        let n = unsafe { libc::poll(fds.as_mut_ptr(), nfds, 100) };
+        if n < 0 {
+            let err = std::io::Error::last_os_error();
+            if err.kind() == std::io::ErrorKind::Interrupted {
+                continue;
+            }
+            break;
+        }
+
+        // 主端可读 → 回显 + 收集
+        if fds[0].revents & (libc::POLLIN | libc::POLLHUP | libc::POLLERR) != 0 {
+            // SAFETY: buf 长度合法
+            let r = unsafe { libc::read(master, buf.as_mut_ptr() as *mut libc::c_void, buf.len()) };
+            if r > 0 {
+                let bytes = &buf[..r as usize];
+                collected.extend_from_slice(bytes);
+                on_out(bytes);
+            } else if r == 0 {
+                // EOF：从端全部关闭
+                break;
+            } else {
+                let err = std::io::Error::last_os_error();
+                match err.raw_os_error() {
+                    Some(libc::EAGAIN) | Some(libc::EINTR) => {}
+                    // 从端关闭后读主端返回 EIO —— 这是正常收尾
+                    _ => break,
+                }
+            }
+        }
+
+        // stdin → PTY 主端（把键盘输入交给子进程）
+        if !stdin_eof && fds[1].revents & (libc::POLLIN | libc::POLLHUP) != 0 {
+            // SAFETY: buf 长度合法
+            let r = unsafe {
+                libc::read(
+                    libc::STDIN_FILENO,
+                    buf.as_mut_ptr() as *mut libc::c_void,
+                    buf.len(),
+                )
+            };
+            if r > 0 {
+                let mut off = 0usize;
+                let want = r as usize;
+                while off < want {
+                    // SAFETY: 缓冲区有效
+                    let w = unsafe {
+                        libc::write(
+                            master,
+                            buf[off..].as_ptr() as *const libc::c_void,
+                            want - off,
+                        )
+                    };
+                    if w < 0 {
+                        let err = std::io::Error::last_os_error();
+                        match err.raw_os_error() {
+                            Some(libc::EINTR) => continue,
+                            _ => break,
+                        }
+                    }
+                    if w == 0 {
+                        break;
+                    }
+                    off += w as usize;
+                }
+            } else if r == 0 {
+                stdin_eof = true;
+            } else {
+                let err = std::io::Error::last_os_error();
+                if err.kind() != std::io::ErrorKind::Interrupted {
+                    stdin_eof = true;
+                }
+            }
+        }
+
+        // 子进程是否已退出
+        if rc.is_none() {
+            match child.try_wait() {
+                Ok(Some(status)) => rc = status.code(),
+                Ok(None) => {}
+                Err(_) => break,
+            }
+        }
+    }
+
+    let rc = match rc {
+        Some(c) => c,
+        None => match child.wait() {
+            Ok(status) => status.code().unwrap_or(-1),
+            Err(_) => -1,
+        },
+    };
+
+    Ok(PtyOutcome {
+        rc,
+        output: String::from_utf8_lossy(&collected).to_string(),
+    })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// PTY 回环：子进程写的内容必须能被父进程原样读到
+    #[test]
+    fn pty_round_trip_captures_output() {
+        let mut cmd = Command::new("/bin/sh");
+        cmd.arg("-c").arg("printf 'hello-pty\\n'");
+        let outcome = run(&mut cmd, 80, 24, |_| {}).expect("PTY 运行失败");
+        assert_eq!(outcome.rc, 0);
+        assert!(
+            outcome.output.contains("hello-pty"),
+            "PTY 输出缺失: {:?}",
+            outcome.output
+        );
+    }
+
+    /// 退出码必须如实透传
+    #[test]
+    fn pty_propagates_exit_code() {
+        let mut cmd = Command::new("/bin/sh");
+        cmd.arg("-c").arg("exit 7");
+        let outcome = run(&mut cmd, 80, 24, |_| {}).expect("PTY 运行失败");
+        assert_eq!(outcome.rc, 7);
+    }
+
+    /// 回调必须实时拿到输出字节
+    #[test]
+    fn pty_streams_bytes_to_callback() {
+        let mut cmd = Command::new("/bin/sh");
+        cmd.arg("-c").arg("printf 'abc'");
+        let mut seen = Vec::new();
+        let outcome = run(&mut cmd, 80, 24, |b| seen.extend_from_slice(b)).expect("PTY 运行失败");
+        assert_eq!(outcome.rc, 0);
+        assert!(String::from_utf8_lossy(&seen).contains("abc"));
+    }
+}

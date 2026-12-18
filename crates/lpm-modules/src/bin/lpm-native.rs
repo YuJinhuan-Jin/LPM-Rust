@@ -1,1 +1,22 @@
-Ly8hIGBscG0tbmF0aXZlYCDmqKHlnZfvvJrCpzIuNCDpgI/kvKDmp70KLy8hCi8vISDimqDvuI8g5pys5qih5Z2XKirkuI3lgZrku7vkvZXml5fmoIfop6PmnpAqKu+8iOetieS7t+S6jiBjbGFwIOeahCBgdHJhaWxpbmdfdmFyX2FyZ2AgKwovLyEgYGFsbG93X2h5cGhlbl92YWx1ZXNg77yJ77yaYGxwbSBuYXRpdmUgLVN5dSAtLWRiYXNlIC90bXBgIOmHjOeahOavj+S4gOS4quWPguaVsAovLyEg6YO95b+F6aG75Y6f5qC36L2s5Y+R57uZ5ZCO56uv5Y6f55Sf5YyF566h55CG5Zmo44CCCgp1c2UgbHBtX2NvcmU6Om9wczsKdXNlIGxwbV9tb2R1bGVzOjpydW5fbW9kdWxlOwoKZm4gbWFpbigpIHsKICAgIHJ1bl9tb2R1bGUofGN0eHwgewogICAgICAgIGxldCBhcmd2OiBWZWM8U3RyaW5nPiA9IHN0ZDo6ZW52OjphcmdzKCkuc2tpcCgxKS5jb2xsZWN0KCk7CiAgICAgICAgaWYgYXJndi5pdGVyKCkuYW55KHxhfCBhID09ICItLWhlbHAiIHx8IGEgPT0gIi1oIikgJiYgYXJndi5sZW4oKSA9PSAxIHsKICAgICAgICAgICAgbHBtX2NvcmU6Om91dDo6cmF3KCLnlKjms5U6IGxwbSBuYXRpdmUgPGFyZ3MuLi4+Iik7CiAgICAgICAgICAgIGxwbV9jb3JlOjpvdXQ6OnJhdygiICAgIOmAj+S8oOanve+8muaKiuWPguaVsOWOn+agt+i9rOWPkee7meW9k+WJjeWQjuerr+eahOWOn+eUn+WMheeuoeeQhuWZqOOAgiIpOwogICAgICAgICAgICBscG1fY29yZTo6b3V0OjpyYXcoIiAgICDkvos6IGxwbSBuYXRpdmUgcHMgICAgICAgIOKGkiB6eXBwZXIgcHMiKTsKICAgICAgICAgICAgbHBtX2NvcmU6Om91dDo6cmF3KCIgICAgICAgIGxwbSBuYXRpdmUgLVN5dSAgICAgIOKGkiBwYWNtYW4gLVN5dSIpOwogICAgICAgICAgICByZXR1cm4gT2soKCkpOwogICAgICAgIH0KICAgICAgICBvcHM6Om5hdGl2ZShjdHgsIGFyZ3YpCiAgICB9KTsKfQo=
+//! `lpm-native` 模块：§2.4 透传槽
+//!
+//! ⚠️ 本模块**不做任何旗标解析**（等价于 clap 的 `trailing_var_arg` +
+//! `allow_hyphen_values`）：`lpm native -Syu --dbase /tmp` 里的每一个参数
+//! 都必须原样转发给后端原生包管理器。
+
+use lpm_core::ops;
+use lpm_modules::run_module;
+
+fn main() {
+    run_module(|ctx| {
+        let argv: Vec<String> = std::env::args().skip(1).collect();
+        if argv.iter().any(|a| a == "--help" || a == "-h") && argv.len() == 1 {
+            lpm_core::out::raw("用法: lpm native <args...>");
+            lpm_core::out::raw("    透传槽：把参数原样转发给当前后端的原生包管理器。");
+            lpm_core::out::raw("    例: lpm native ps        → zypper ps");
+            lpm_core::out::raw("        lpm native -Syu      → pacman -Syu");
+            return Ok(());
+        }
+        ops::native(ctx, argv)
+    });
+}
